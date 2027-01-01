@@ -1,0 +1,20 @@
+{
+ "face_down_one": {
+  "seconds": 1817.89,
+  "grams": 14.14,
+  "changes": 5,
+  "layers": 8,
+  "swap_layers": 3,
+  "wasted_g": 2.1,
+  "alerts": []
+ },
+ "face_down_two": {
+  "seconds": 3350.79,
+  "grams": 28.39,
+  "changes": 12,
+  "layers": 8,
+  "swap_layers": 8,
+  "wasted_g": 4.31,
+  "alerts": []
+ }
+}

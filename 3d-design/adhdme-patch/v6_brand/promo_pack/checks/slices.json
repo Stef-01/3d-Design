@@ -1,0 +1,65 @@
+{
+ "1": {
+  "hours": 0.98,
+  "grams": 26.9,
+  "waste_g": 4.01,
+  "changes": 11,
+  "swap_layers": 8,
+  "layers": 8,
+  "alerts": [],
+  "per_spool_g": {
+   "custard": 16.7,
+   "lilac": 7.1,
+   "plum": 2.7,
+   "purple": 0.4
+  },
+  "tower_xy": [
+   285,
+   313,
+   220,
+   247
+  ]
+ },
+ "2": {
+  "hours": 2.93,
+  "grams": 112.7,
+  "waste_g": 3.61,
+  "changes": 10,
+  "swap_layers": 8,
+  "layers": 8,
+  "alerts": [],
+  "per_spool_g": {
+   "custard": 54.8,
+   "lilac": 48.6,
+   "plum": 7.7,
+   "purple": 1.5
+  },
+  "tower_xy": [
+   285,
+   313,
+   220,
+   247
+  ]
+ },
+ "3": {
+  "hours": 2.69,
+  "grams": 114.7,
+  "waste_g": 4.26,
+  "changes": 12,
+  "swap_layers": 8,
+  "layers": 8,
+  "alerts": [],
+  "per_spool_g": {
+   "custard": 53.7,
+   "lilac": 49.4,
+   "plum": 10.4,
+   "purple": 1.2
+  },
+  "tower_xy": [
+   285,
+   318,
+   220,
+   252
+  ]
+ }
+}

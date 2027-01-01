@@ -1,0 +1,83 @@
+{
+ "file": "/mnt/project-files/3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_multicolour.3mf",
+ "material": "PLA",
+ "lines": [
+  {
+   "n": 1,
+   "name": "Fits the A2L",
+   "status": "PASS",
+   "text": "304 x 294 x 42 mm on 330 x 320 x 325, with room for the purge tower",
+   "tool": "Bambu A2L preset, shapely"
+  },
+  {
+   "n": 2,
+   "name": "Closed mesh",
+   "status": "PASS",
+   "text": "2 parts, 458,396 faces, closed, no parts overlapping",
+   "tool": "trimesh, PyMeshLab, manifold3d, lib3mf"
+  },
+  {
+   "n": 3,
+   "name": "Walls and overhangs",
+   "status": "PASS",
+   "text": "102.2 cm2 of steep overhang, sliced with supports",
+   "tool": "shapely, PrusaSlicer"
+  },
+  {
+   "n": 4,
+   "name": "Strong at its weak point",
+   "status": "FAIL",
+   "text": "20 N along x: weakest 27 mm in, 35.3 MPa, 1.1x margin, needs 2x",
+   "tool": "beam sections, 2 walls + 15% infill"
+  },
+  {
+   "n": 5,
+   "name": "Stays up on the moving bed",
+   "status": "PASS",
+   "text": "42 mm tall on a 169 mm base with its supports, bed slows to 6.7 m/s2 up there, 228 g",
+   "tool": "Bambu A2L preset, height rule"
+  },
+  {
+   "n": 6,
+   "name": "Colour, time and waste",
+   "status": "FAIL",
+   "text": "11 h 52 min, 228 g, 208 layers, 2 colours, 203 changes on 203 layers, 74.2 g purged. One colour: 7 h 13 min, 142 g. purge is over half the weight of the part: print several at once or cut the colour layers",
+   "tool": "PrusaSlicer with A2L settings, Bambu purge data"
+  },
+  {
+   "n": 7,
+   "name": "Looks right (person)",
+   "status": "NOT RUN",
+   "text": "open look.png, judge it, then rerun with --looked",
+   "tool": "Blender Cycles picture + a person"
+  },
+  {
+   "n": 8,
+   "name": "Test piece printed (person)",
+   "status": "NOT RUN",
+   "text": "piece slices: 12 min, 6 g. Print it, then rerun with --printed",
+   "tool": "a real print"
+  }
+ ],
+ "notes": [],
+ "slice": {
+  "seconds": 42779,
+  "grams": 228.26,
+  "changes": 203,
+  "layers": 208,
+  "swap_layers": 203,
+  "purge_mm3": 58915,
+  "alerts": [],
+  "ok": true
+ },
+ "one_colour": {
+  "seconds": 26034,
+  "grams": 142.23,
+  "changes": 0,
+  "layers": 208,
+  "swap_layers": 0,
+  "purge_mm3": 0,
+  "alerts": [],
+  "ok": true
+ }
+}

@@ -1,0 +1,7 @@
+$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py ADHDme_PROMO_PACK_custard_lilac_A2L.3mf /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca; grep -s error_string /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca/result.json
+
+; model printing time: 53m 37s; total estimated time: 1h 0m 30s
+; filament used [g] = 17.40, 7.81, 2.53, 0.45
+	"error_string": "Success.",
+
+[exit 0, 9 s]

@@ -1,0 +1,157 @@
+{
+ "name": "AirPods Max strap fit set",
+ "route": "clip",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "--hold 165,178.3,5,12 --push 206.5,191.4,5>3.65,0,0 --push 123.5,191.4,5>-3.65,0,0",
+  "ncol": "4",
+  "src": "src/fit_set.py",
+  "stl": "stl/strap_3.stl",
+  "step": "step/strap_3.step",
+  "old": "step/strap_v4.step",
+  "cq": "src/strap_cq.py",
+  "p3d": "src/strap_p3d.py",
+  "study": "src/study.json",
+  "plate": "AirPods_strap_fit_set_A2L.3mf"
+ },
+ "steps": {
+  "cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/cad/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "src": "a7ac06e4707f"
+   }
+  },
+  "b123d-modeling": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/b123d-modeling/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "step": "d4cdc33150b8"
+   }
+  },
+  "cadquery": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/cadquery/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "cq": "0b49c7af9102"
+   }
+  },
+  "dfm": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/dfm/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "step": "d4cdc33150b8"
+   }
+  },
+  "fea": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/fea/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "step": "d4cdc33150b8",
+    "study": "5172a1798bd0"
+   }
+  },
+  "p3d": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/p3d/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "p3d": "f72bf231361c"
+   }
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "stl": "5979f5a7094b"
+   }
+  },
+  "analyze": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "stl": "5979f5a7094b"
+   }
+  },
+  "preview": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/preview/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "stl": "5979f5a7094b"
+   }
+  },
+  "check-design": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-design/output.txt",
+   "at": "2026-12-28 05:49",
+   "inputs": {
+    "plate": "c81a0ac87c1e"
+   }
+  },
+  "orca": {
+   "result": "pass",
+   "note": "-1% hours against Bambu Studio",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 08:01",
+   "inputs": {
+    "plate": "c81a0ac87c1e"
+   }
+  },
+  "b123d-edit": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/b123d-edit/output.txt",
+   "at": "2026-12-28 05:50",
+   "inputs": {
+    "old": "ac82f386c494",
+    "step": "d4cdc33150b8"
+   }
+  },
+  "brief": {
+   "result": "pass",
+   "note": "Claude: A2L Combo, worn on the cup, grip held only by bending, 86 x 15 x 10 mm, same shape as v4, any PLA, v4 file opened today",
+   "proof": "",
+   "at": "2026-12-28 05:50"
+  },
+  "find": {
+   "result": "pass",
+   "note": "Claude: web search, MakerWorld page opened. Clip-on cup covers exist, one gives no cup sizes, so a fit set is still needed",
+   "proof": "",
+   "at": "2026-12-28 05:50"
+  },
+  "look": {
+   "result": "pass",
+   "note": "Claude: opened the four-view picture. Plain strap, 1 to 3 small ribs on one clip, nothing else added",
+   "proof": "proof/preview/preview.png",
+   "at": "2026-12-28 05:50"
+  },
+  "one-file": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/one-file/output.txt",
+   "at": "2026-12-28 08:01",
+   "inputs": {
+    "plate": "c81a0ac87c1e"
+   }
+  }
+ }
+}

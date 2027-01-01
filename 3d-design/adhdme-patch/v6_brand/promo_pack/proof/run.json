@@ -1,0 +1,118 @@
+{
+ "name": "ADHDme promo pack and dog badge",
+ "route": "badge",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "--colours #FFFFBA,#AE96D4,#482960,#5E43B7",
+  "ncol": "4",
+  "stl": "stl/dog_squircle_220x150_custard_all_colours.stl",
+  "ref": "ref.png",
+  "colours": "custard=450,270,500,300 lilac=40,360,90,380 plum=28,34,34,40 purple=536,492,542,498",
+  "scad": "dog_badge.scad",
+  "plate": "ADHDme_PROMO_PACK_custard_lilac_A2L.3mf",
+  "find": "ADHD badge logo patch multicolor"
+ },
+ "steps": {
+  "find": {
+   "result": "pass",
+   "note": "Claude: bambu-studio-ai search can't reach MakerWorld or Printables from here (blocked). A web search listed MakerWorld multicolour badge models, but none could be opened or checked; none found that I could vouch for. The Dec 23 patch research (real patch shapes) still stands",
+   "proof": "",
+   "at": "2026-12-28 06:16"
+  },
+  "match-colour": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/match-colour/output.txt",
+   "at": "2026-12-28 06:09",
+   "inputs": {
+    "ref": "168833c9086f"
+   }
+  },
+  "bosl2": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/bosl2/output.txt",
+   "at": "2026-12-28 06:09",
+   "inputs": {
+    "scad": "a5dce77578d5"
+   }
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 06:10",
+   "inputs": {
+    "stl": "cc79bd06d823"
+   }
+  },
+  "analyze": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 06:10",
+   "inputs": {
+    "stl": "cc79bd06d823"
+   }
+  },
+  "preview": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/preview/output.txt",
+   "at": "2026-12-28 06:10",
+   "inputs": {
+    "stl": "cc79bd06d823"
+   }
+  },
+  "check-design": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-design/output.txt",
+   "at": "2026-12-28 06:13",
+   "inputs": {
+    "plate": "5eff863b4252"
+   }
+  },
+  "orca": {
+   "result": "pass",
+   "note": "+2% hours against Bambu Studio",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 06:13",
+   "inputs": {
+    "plate": "5eff863b4252"
+   }
+  },
+  "likeness": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/likeness/output.txt",
+   "at": "2026-12-28 06:15",
+   "inputs": {}
+  },
+  "brief": {
+   "result": "pass",
+   "note": "Claude: all seven written at the top of v6_brand/README.md; live site opened Dec 28",
+   "proof": "../README.md",
+   "at": "2026-12-28 06:16"
+  },
+  "look": {
+   "result": "pass",
+   "note": "Claude: one subject per badge, logo centred by box and nudged by weight on stacked logos, even rims, nothing else on the face; impeccable and taste read by hand",
+   "proof": "5_promo_pack_plates.png",
+   "at": "2026-12-28 06:16"
+  },
+  "kromacut": {
+   "result": "skipped",
+   "note": "the live logo is flat colours, no shading: likeness on the logo.svg covers what kromacut would check",
+   "proof": "",
+   "at": "2026-12-28 06:16"
+  },
+  "picture": {
+   "result": "pass",
+   "note": "Stefan: picked custard and lilac for all badges and the squircle for the dog badge on Dec 28; spool picks still with him",
+   "proof": "3_dog_squircles_custard.png",
+   "at": "2026-12-28 06:16"
+  }
+ }
+}

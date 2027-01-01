@@ -1,0 +1,244 @@
+{
+ "ok": true,
+ "path": "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/step/strap_3.step",
+ "findings": [
+  {
+   "severity": "warning",
+   "code": "solver_note",
+   "message": "151917 degrees of freedom: expect a slow solve; a larger mesh.size_mm is usually enough",
+   "location": null,
+   "hint": null,
+   "items": [],
+   "rule": null,
+   "value": null,
+   "limit": null,
+   "unit": null,
+   "op": null,
+   "source": null,
+   "refs": []
+  },
+  {
+   "severity": "warning",
+   "code": "solver_note",
+   "message": "the automatic finer check used 195324 degrees of freedom, so this study took longer",
+   "location": null,
+   "hint": null,
+   "items": [],
+   "rule": null,
+   "value": null,
+   "limit": null,
+   "unit": null,
+   "op": null,
+   "source": null,
+   "refs": []
+  },
+  {
+   "severity": "warning",
+   "code": "solver_note",
+   "message": "no pictures were drawn (no X display for OpenGL: OCP's Linux build draws through GLX on an X server, and neither the request (DISPLAY) nor the engine has one: install Xvfb and Mesa's OpenGL (Debian, Ubuntu: sudo apt-get install xvfb libgl1 libgl1-mesa-dri; Fedora: sudo dnf install xorg-x11-server-Xvfb mesa-libGL mesa-dri-drivers), and the engine starts Xvfb itself (run cad stop, then try again); or set DISPLAY); result.glb and the numbers are written",
+   "location": null,
+   "hint": null,
+   "items": [],
+   "rule": null,
+   "value": null,
+   "limit": null,
+   "unit": null,
+   "op": null,
+   "source": null,
+   "refs": []
+  }
+ ],
+ "summary": "solved strap_3 of strap_3.step: peak 15.8395 MPa, safety factor 2.841",
+ "measurements": {
+  "max_von_mises_MPa": 15.8395,
+  "max_von_mises_gauss_MPa": 14.5113,
+  "max_von_mises_at_mm": [
+   41.8,
+   3.0,
+   5.938
+  ],
+  "yield_MPa": 45.0,
+  "max_displacement_mm": 0.488652,
+  "max_displacement_at_mm": [
+   -43.0,
+   14.0,
+   5.0
+  ],
+  "applied_force_N": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "reaction_force_N": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "deformation_scale": 9.0,
+  "safety_factor": 2.841,
+  "checks": [
+   {
+    "kind": "displacement",
+    "label": "bead",
+    "value": 0.449589,
+    "limit": 0.46,
+    "unit": "mm",
+    "ratio": 0.977368,
+    "close_at": 0.9,
+    "status": "close",
+    "where": {
+     "ref": "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p",
+     "at": [
+      -41.8,
+      13.287,
+      5.025
+     ]
+    },
+    "faces": [
+     "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p"
+    ]
+   }
+  ],
+  "mesh": {
+   "elements": 36132,
+   "straightened": 0,
+   "nodes": 65108,
+   "dofs": 195324,
+   "size_mm": 0.6141,
+   "order": 2,
+   "mesher": "netgen",
+   "solver": "calculix 2.23 (C3D10)"
+  },
+  "timings": {
+   "mesh_s": 3.167,
+   "solve_s": 9.068,
+   "stress_s": 0.046
+  },
+  "study": {
+   "material": {
+    "name": "PLA along layers",
+    "E_MPa": 3000,
+    "nu": 0.35,
+    "yield_MPa": 45
+   },
+   "fixtures": [
+    {
+     "faces": [
+      "strap_3/f:strap.outer~9cfaf8395cc9;Ge:strap.p"
+     ]
+    }
+   ],
+   "loads": [
+    {
+     "faces": [
+      "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p"
+     ],
+     "type": "force",
+     "vector_N": [
+      -3.65,
+      0,
+      0
+     ]
+    },
+    {
+     "faces": [
+      "strap_3/f:strap.p_fuse1~65004800f5b7;Ge:strap.p"
+     ],
+     "type": "force",
+     "vector_N": [
+      3.65,
+      0,
+      0
+     ]
+    }
+   ],
+   "margin": 2,
+   "mesh": {
+    "size_mm": 0.7
+   },
+   "checks": [
+    {
+     "kind": "displacement",
+     "limit_mm": 0.46,
+     "faces": [
+      "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p"
+     ],
+     "label": "bead"
+    }
+   ]
+  },
+  "material": {
+   "name": "PLA along layers",
+   "E_MPa": 3000.0,
+   "nu": 0.35,
+   "yield_MPa": 45.0,
+   "density_t_per_mm3": 0.0,
+   "source": "study"
+  },
+  "fixtures": [
+   {
+    "faces": [
+     "strap_3/f:strap.outer~9cfaf8395cc9;Ge:strap.p"
+    ],
+    "type": "fixed",
+    "reaction_N": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "connections": [],
+  "overlaps": [],
+  "refined": {
+   "from_size_mm": 0.7,
+   "from_max_von_mises_MPa": 15.7541,
+   "size_mm": 0.6141,
+   "max_von_mises_MPa": 15.8395
+  },
+  "named_faces": {
+   "strap_3/f:strap.outer~9cfaf8395cc9;Ge:strap.p": {
+    "ref": "strap_3/f:strap.outer~9cfaf8395cc9;Ge:strap.p",
+    "ordinal": 6,
+    "area": 795.9999999999998,
+    "center": [
+     6.66133814775094e-16,
+     0.0,
+     5.0
+    ]
+   },
+   "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p": {
+    "ref": "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p",
+    "ordinal": 3,
+    "area": 25.260268456350005,
+    "center": [
+     -41.31764664865021,
+     12.400000000000105,
+     5.0
+    ]
+   },
+   "strap_3/f:strap.p_fuse1~65004800f5b7;Ge:strap.p": {
+    "ref": "strap_3/f:strap.p_fuse1~65004800f5b7;Ge:strap.p",
+    "ordinal": 9,
+    "area": 25.26026845635,
+    "center": [
+     41.31764664865021,
+     12.399999999999869,
+     5.0
+    ]
+   }
+  }
+ },
+ "status": "ok",
+ "reason": null,
+ "occurrence": "strap_3",
+ "written": [
+  "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/fea/fea/result.json",
+  "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/fea/fea/result.glb",
+  "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/fea/fea/result.vtu"
+ ],
+ "contact_tolerance_mm": null,
+ "parts": [],
+ "pairs": [],
+ "faces": []
+}

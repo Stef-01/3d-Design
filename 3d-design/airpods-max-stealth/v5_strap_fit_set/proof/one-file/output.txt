@@ -1,0 +1,12 @@
+$ python /mnt/project-files/skills/3d-design/one_file.py check AirPods_strap_fit_set_A2L.3mf 
+
+PASS  One file: AirPods_strap_fit_set_A2L.3mf
+PASS  Set up for the A2L: 0.20mm Standard @BBL A2L, 1 filament saved inside
+PASS  Plates named and numbered: one plate
+PASS  Test piece on plate 1: yes
+PASS  Every part on a plate: 3 parts on 1 plates
+PASS  Opens and slices in Bambu Studio: all 1 plates, no warnings, 0 h 21 and 6 g. 1: 0.4 h 6 g
+PASS  Fewest plates: 1, and no layout tried does it on fewer
+ONE FILE: READY
+
+[exit 0, 2 s]

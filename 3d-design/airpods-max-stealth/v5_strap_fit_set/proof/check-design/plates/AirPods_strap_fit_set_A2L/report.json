@@ -1,0 +1,109 @@
+{
+ "file": "AirPods_strap_fit_set_A2L.3mf",
+ "plate": 0,
+ "material": "PLA",
+ "lines": [
+  {
+   "n": 1,
+   "name": "Fits the A2L",
+   "status": "PASS",
+   "text": "86 x 59 x 10 mm on 330 x 320 x 325",
+   "tool": "Bambu A2L preset, shapely"
+  },
+  {
+   "n": 2,
+   "name": "Closed mesh",
+   "status": "PASS",
+   "text": "3 parts, 740 faces, closed, no parts overlapping",
+   "tool": "trimesh, PyMeshLab, manifold3d, lib3mf"
+  },
+  {
+   "n": 3,
+   "name": "Walls and overhangs",
+   "status": "PASS",
+   "text": "no supports needed",
+   "tool": "shapely, Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 4,
+   "name": "Strong at its weak point",
+   "status": "PASS",
+   "text": "held at 165,178.3,5,12, pushed 206.5,191.4,5>3.65,0,0 and 123.5,191.4,5>-3.65,0,0 N: 4.5 MPa pulling the layers apart and 15.6 MPa in all, worst at 123, 182, 5. 2.5x margin, moves 2.3 mm",
+   "tool": "small cubes of 0.6 mm, elastic, within about 15% on plain bars"
+  },
+  {
+   "n": 5,
+   "name": "Stays up on the moving bed",
+   "status": "PASS",
+   "text": "10 mm tall on a 15 mm base, bed slows to 7.7 m/s2 up there, 6 g",
+   "tool": "Bambu A2L preset, height rule"
+  },
+  {
+   "n": 6,
+   "name": "Colour, time and waste",
+   "status": "PASS",
+   "text": "21 min, 6 g, 50 layers",
+   "tool": "Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 7,
+   "name": "Looks right (person)",
+   "status": "NOT RUN",
+   "text": "open look.png, judge it, then rerun with --looked [no picture: skipped]",
+   "tool": "Blender Cycles picture + a person"
+  },
+  {
+   "n": 8,
+   "name": "Test piece printed (person)",
+   "status": "NOT RUN",
+   "text": "make a small piece of the riskiest joint, clip or letter and pass it with --test-piece",
+   "tool": "a real print"
+  },
+  {
+   "n": 9,
+   "name": "Saved for the A2L",
+   "status": "PASS",
+   "text": "Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PLA Basic @BBL A2L 0.4 nozzle",
+   "tool": "the file's own settings"
+  }
+ ],
+ "notes": [],
+ "slice": {
+  "seconds": 1301.0712890625,
+  "grams": 5.614772796630859,
+  "changes": 0,
+  "layers": 50,
+  "swap_layers": 0,
+  "wasted_g": 0.0,
+  "minutes": {
+   "Custom": 6.8,
+   "Gap infill": 2.1,
+   "Inner wall": 1.7,
+   "Internal solid infill": 0.7,
+   "Outer wall": 4.6,
+   "Travel": 5.6
+  },
+  "alerts": [],
+  "ok": true,
+  "by": "Bambu Studio"
+ },
+ "one_colour": {
+  "seconds": 1301.0712890625,
+  "grams": 5.614772796630859,
+  "changes": 0,
+  "layers": 50,
+  "swap_layers": 0,
+  "wasted_g": 0.0,
+  "minutes": {
+   "Custom": 6.8,
+   "Gap infill": 2.1,
+   "Inner wall": 1.7,
+   "Internal solid infill": 0.7,
+   "Outer wall": 4.6,
+   "Travel": 5.6
+  },
+  "alerts": [],
+  "ok": true,
+  "by": "Bambu Studio"
+ }
+}

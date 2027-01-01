@@ -1,0 +1,115 @@
+{
+ "file": "ADHDme_PROMO_PACK_custard_lilac_A2L.3mf",
+ "plate": 2,
+ "material": "PLA",
+ "lines": [
+  {
+   "n": 1,
+   "name": "Fits the A2L",
+   "status": "PASS",
+   "text": "317 x 307 x 2 mm on 330 x 320 x 325, with room for the purge tower",
+   "tool": "Bambu A2L preset, shapely"
+  },
+  {
+   "n": 2,
+   "name": "Closed mesh",
+   "status": "PASS",
+   "text": "55 parts, 645,930 faces, closed, no parts overlapping",
+   "tool": "trimesh, PyMeshLab, manifold3d, lib3mf"
+  },
+  {
+   "n": 3,
+   "name": "Walls and overhangs",
+   "status": "PASS",
+   "text": "no supports needed",
+   "tool": "shapely, Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 4,
+   "name": "Strong at its weak point",
+   "status": "PASS",
+   "text": "10 N along z: weakest 1 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)",
+   "tool": "beam sections, 2 walls + 15% infill"
+  },
+  {
+   "n": 5,
+   "name": "Stays up on the moving bed",
+   "status": "PASS",
+   "text": "2 mm tall on a 23 mm base, bed slows to 8.0 m/s2 up there, 113 g",
+   "tool": "Bambu A2L preset, height rule"
+  },
+  {
+   "n": 6,
+   "name": "Colour, time and waste",
+   "status": "PASS",
+   "text": "2 h 56 min, 113 g, 8 layers, 4 colours, 10 changes on 8 layers, 3.6 g wasted on colour changes. One colour: 2 h 42 min, 109 g",
+   "tool": "Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 7,
+   "name": "Looks right (person)",
+   "status": "NOT RUN",
+   "text": "open look.png, judge it, then rerun with --looked [no picture: skipped]",
+   "tool": "Blender Cycles picture + a person"
+  },
+  {
+   "n": 8,
+   "name": "Test piece printed (person)",
+   "status": "NOT RUN",
+   "text": "make a small piece of the riskiest joint, clip or letter and pass it with --test-piece",
+   "tool": "a real print"
+  },
+  {
+   "n": 9,
+   "name": "Saved for the A2L",
+   "status": "PASS",
+   "text": "Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PLA Basic @BBL A2L 0.4 nozzle",
+   "tool": "the file's own settings"
+  }
+ ],
+ "notes": [],
+ "slice": {
+  "seconds": 10565.873046875,
+  "grams": 112.6630688905716,
+  "changes": 10,
+  "layers": 8,
+  "swap_layers": 8,
+  "wasted_g": 3.6129870414733887,
+  "minutes": {
+   "Bottom surface": 31.4,
+   "Custom": 6.7,
+   "Flush": 11.7,
+   "Gap infill": 2.4,
+   "Inner wall": 4.5,
+   "Internal solid infill": 62.6,
+   "Outer wall": 9.5,
+   "Prime tower": 1.9,
+   "Top surface": 31.2,
+   "Travel": 14.1
+  },
+  "alerts": [],
+  "ok": true,
+  "by": "Bambu Studio"
+ },
+ "one_colour": {
+  "seconds": 9772.62109375,
+  "grams": 109.05781555175781,
+  "changes": 0,
+  "layers": 8,
+  "swap_layers": 0,
+  "wasted_g": 0.0,
+  "minutes": {
+   "Bottom surface": 31.4,
+   "Custom": 6.8,
+   "Gap infill": 2.4,
+   "Inner wall": 4.6,
+   "Internal solid infill": 62.8,
+   "Outer wall": 9.5,
+   "Top surface": 31.4,
+   "Travel": 13.9
+  },
+  "alerts": [],
+  "ok": true,
+  "by": "Bambu Studio"
+ }
+}

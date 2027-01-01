@@ -1,0 +1,12 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/preview.py stl/strap_3.stl -o /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/preview/preview.png --views all
+
+📸 perspective, front, side, top rendered with Blender in 9.1 s
+Size: 86.5 × 15.4 × 10.0 mm (X × Y × Z, as Bambu Studio reads the file) · 316 triangles · colour: preview
+➡️ Use this file: /mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/preview/preview.png
+Rendering all with Blender…
+  frame 1/4 (1.5 s)
+  frame 2/4 (1.2 s)
+  frame 3/4 (3.3 s)
+  frame 4/4 (1.0 s)
+
+[exit 0, 10 s]

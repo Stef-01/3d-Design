@@ -1,0 +1,36 @@
+{
+ "strap": {
+  "size_mm": [
+   86.0,
+   15.4,
+   10.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.58
+ },
+ "jet_left": {
+  "size_mm": [
+   89.9,
+   110.3,
+   9.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 27.23
+ },
+ "jet_right": {
+  "size_mm": [
+   89.9,
+   110.3,
+   9.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 27.23
+ },
+ "strap_touches_cup_face_pct": 11.8,
+ "tail_past_bottom_edge_mm": 17.3,
+ "jet_height_above_cup_mm": 10.4,
+ "jet_gap_over_cup_face_mm": 0.9
+}

@@ -1,0 +1,30 @@
+{
+  "views": {
+    "top": {
+      "photo": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/likeness/live_logo.png",
+      "look": "-z",
+      "up": "+y",
+      "scale": {
+        "ref": "62.0",
+        "ref_mm": 62.0,
+        "ref_tolerance_mm": 0.0,
+        "points": [
+          [
+            18.0,
+            500.0
+          ],
+          [
+            1860.0,
+            500.0
+          ]
+        ],
+        "ref_px": 1842.0,
+        "mm_per_px": 0.033659066232356136
+      },
+      "assumes": "The reference lies in the same plane as what is measured, and the photo is taken square-on from a distance.",
+      "mask": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/likeness/live_logo_mask.png"
+    }
+  },
+  "dims": {},
+  "unknowns": []
+}

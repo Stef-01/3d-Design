@@ -1,0 +1,16 @@
+$ cad run src/fit_set.py
+
+took src/fit_set.py::strap_1 warm in 0.04s: its document in memory holds the model's key, 1 body loaded, nothing ran
+  parts 1 · bounds 86.5 × 15.4 × 10 mm · joints 0 · sequences 0
+  id: 9584731e-c58e-5811-a0e5-030ac43588a7
+took src/fit_set.py::strap_2 warm in 0.01s: its document in memory holds the model's key, 1 body loaded, nothing ran
+  parts 1 · bounds 86.5 × 15.4 × 10 mm · joints 0 · sequences 0
+  id: 1466de24-e85d-59b5-afd4-157f00de06d8
+took src/fit_set.py::strap_3 warm in 0.01s: its document in memory holds the model's key, 1 body loaded, nothing ran
+  parts 1 · bounds 86.5 × 15.4 × 10 mm · joints 0 · sequences 0
+  id: 1130b208-6ee7-5e91-8b82-411bb86a6bee
+took src/fit_set.py::strap_v4 warm in 0.01s: its document in memory holds the model's key, 1 body loaded, nothing ran
+  parts 1 · bounds 86 × 15.4 × 10 mm · joints 0 · sequences 0
+  id: a569fca9-9070-52fa-afe9-b8517ce6b1ba
+
+[exit 0, 0 s]
