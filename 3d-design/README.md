@@ -7,8 +7,8 @@ Every design in one place, with its current print file. **No print has been reco
 | [ADHDme badges](adhdme-patch/v6_brand) | [ADHDme_PROMO_PACK_custard_lilac_A2L.3mf](adhdme-patch/v6_brand/promo_pack/ADHDme_PROMO_PACK_custard_lilac_A2L.3mf) | Plate 1, the test piece. The closest filaments are in its README |
 | [AirPods Max jet](airpods-max-stealth) | [AirPods_Max_jet_A2L.3mf](airpods-max-stealth/print_file/AirPods_Max_jet_A2L.3mf) | The [strap fit set](airpods-max-stealth/v5_strap_fit_set), 22 min |
 | [Bathroom station](bathroom-station) | [Bathroom_station_A2L.3mf](bathroom-station/dune/print_file/Bathroom_station_A2L.3mf) | Plate 1, the fit test |
-| [Biscoff sign and tags](biscoff-sign-and-tags) | [1_full_plate.3mf](biscoff-sign-and-tags/print_files/1_full_plate.3mf) | The Dec 28 audit found faults still to fix in these files, the test piece included, so hold off printing |
-| [Doberman hanger](doberman) | [Doberman_Biscoff_A2L_92pct_onecolour.3mf](doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_onecolour.3mf) | The [test hook](doberman/a2l_combo/test_hook_92pct.stl), 12 min. The Dec 28 audit found faults still to fix in this file |
+| [Biscoff sign and tags](biscoff-sign-and-tags) | [Bone tag](biscoff-sign-and-tags/print_files/2_bone_tag_only.3mf) and [paw tag](biscoff-sign-and-tags/print_files/3_paw_tag_only.3mf) | Both tags slice with no warning. Hold off on the sign (0_test_piece and 1_full_plate): Bambu Studio warns that part of its joint hangs in mid air |
+| [Doberman hanger](doberman) | [Doberman_Biscoff_A2L_92pct_onecolour.3mf](doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_onecolour.3mf) | The [test hook](doberman/a2l_combo/test_hook_92pct.stl), 12 min. Bambu Studio still warns about one overhang that its supports can't reach |
 | [Grow tower on a PVC pipe](aeroponic-tower) | The plates in [5_pipe_tower_v2](aeroponic-tower/print_files/5_pipe_tower_v2) | The two files that start with 00. Not for sale, see its licence note |
 | [Jet rain planter](jet-rain-planter) | [Jet_rain_planter_A2L.3mf](jet-rain-planter/print_file/Jet_rain_planter_A2L.3mf) | Plate 1, the test kit |
 | [Mary and Jesus statue](mary-and-jesus) | The plates in [print_files](mary-and-jesus/print_files) | 0_face_test |
@@ -17,7 +17,7 @@ Every design in one place, with its current print file. **No print has been reco
 | [Skincare station](skincare-station) | [Skincare_dune_A2L.3mf](skincare-station/print_files/Skincare_dune_A2L.3mf) | Measure the bottles first. It is one long print with no fit test |
 | [Sample cable clip](sample-cable-clip) | [cable_clip.3mf](sample-cable-clip/cable_clip.3mf) | The first test part, made for an X2D |
 
-Files named X2D are for a Bambu Lab X2D. Don't use them on the A2L.
+Files named X2D are for a Bambu Lab X2D. Don't use them on the A2L. `adhdme-patch/a2l/` is an old logo, kept here only because the checker tests itself on it.
 
 ## Other folders
 - `audit-2026-12-28/`: every problem found so far, and what catches it now
@@ -34,7 +34,7 @@ They are on the [`older-versions`](../../../tree/older-versions) branch, zipped 
 - Only Python caches and build leftovers are not here. The tools make them again.
 
 ## Paths
-Scripts and notes that say `/mnt/project-files/` mean the top of this repository.
+Scripts and notes that say `/mnt/project-files/` mean the top of this repository. Run `python3 3d-design/set_paths.py` once after cloning to point the scripts at your copy, and `--undo` before you commit.
 
 ## Credits
 - Doberman hanger: Stefan's own model.

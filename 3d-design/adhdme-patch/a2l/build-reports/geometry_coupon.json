@@ -1,0 +1,34 @@
+{
+ "mode": "coupon",
+ "tile_mm": [
+  76.0,
+  16.0,
+  1.6
+ ],
+ "shape": "stadium",
+ "lockup_mm": [
+  66.27,
+  8.47
+ ],
+ "mm_per_masthead_px": 0.4172,
+ "adhd_cap_height_mm": 7.47,
+ "logo_inside_flat_top": true,
+ "min_clearance_to_edge_mm": 3.5,
+ "ink_thinnest_stroke_mm": 0.76,
+ "ink_lost_at_0.42mm_pct": 0.15,
+ "narrowest_yellow_gap_mm": 1.36,
+ "parts": {
+  "base": {
+   "watertight": true,
+   "volume_mm3": 1361.6
+  },
+  "ink": {
+   "watertight": true,
+   "volume_mm3": 44.3
+  },
+  "dot": {
+   "watertight": true,
+   "volume_mm3": 18.9
+  }
+ }
+}
