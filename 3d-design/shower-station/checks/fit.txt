@@ -1,0 +1,13 @@
+size [-87.8 -86.4 -75.  448.9   0.  272.5] cm3 2953
+Shampoo: overlap 0.0, lifts straight up 0.0, front wall 9.0 mm, over the pump blocked 0, next bottle 24 mm, rests on 23 cm2
+Conditioner: overlap 0.0, lifts straight up 0.0, front wall 9.0 mm, over the pump blocked 0, next bottle 22 mm, rests on 23 cm2
+Body wash: overlap -0.0, lifts straight up -0.0, front wall 9.0 mm, over the pump blocked 0, next bottle 22 mm, rests on 21 cm2
+Face cleanser: overlap 0.0, lifts straight up 0.0, front wall 9.0 mm, over the pump blocked 0, next bottle 29 mm, rests on 6 cm2
+hair rests 1.2 mm above seat, comes off after a lift of 4 mm
+body rests 2.0 mm above seat, comes off after a lift of 2 mm
+mitt cuff at z 65 body under it reaches 64 146
+Shampoo cross-section pieces [np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(1), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2)] (2 or more: the drain runs right through)
+Conditioner cross-section pieces [np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(1), np.int64(2), np.int64(2), np.int64(2), np.int64(2), np.int64(2)] (2 or more: the drain runs right through)
+Body wash cross-section pieces [np.int64(2), np.int64(2)] (2 or more: the drain runs right through)
+Face cleanser cross-section pieces [np.int64(2), np.int64(2)] (2 or more: the drain runs right through)
+glue face 386 cm2

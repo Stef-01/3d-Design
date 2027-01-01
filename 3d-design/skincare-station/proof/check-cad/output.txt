@@ -1,0 +1,55 @@
+$ mesh-repair check stl/body.stl
+
+{
+  "input_path": "/mnt/attach/project-files/3d-design/skincare-station/stl/body.stl",
+  "status": "needs_review",
+  "fingerprint": "3646e41ca188089bf75aa42858a155b38f8016820fbcc70572849d1481482d76",
+  "checks": {
+    "topology": {
+      "status": "pass",
+      "coverage": "combinatorial_float",
+      "details": "Degenerate/duplicate faces, manifold incidence, orientability and consistent winding checked."
+    },
+    "self_intersections": {
+      "status": "unknown",
+      "coverage": "limited",
+      "details": "Includes triangles sharing vertex indices; normal shared geometry is excluded after clipping."
+    },
+    "closed": {
+      "status": "pass",
+      "boundary_edges": 0,
+      "coverage": "combinatorial"
+    }
+  },
+  "failed_checks": [],
+  "unknown_checks": [
+    "self_intersections"
+  ],
+  "review_reasons": [
+    "self-intersection check is unavailable or has limited coverage"
+  ],
+  "topology": {
+    "num_vertices": 141953,
+    "num_faces": 283926,
+    "num_components": 1,
+    "is_closed": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "inward_components": 0,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "winding_consistent": true,
+    "genus": 6,
+    "euler_characteristic": -10
+  },
+  "coverage": {
+    "intersection_search": "limited",
+    "surface_distance": "not_requested",
+    "thickness": "not_requested"
+  },
+  "next_step": "Inspect the review reasons and any incomplete checks before delivery.",
+  "scope": "geometry_only"
+}
+
+[exit 3, 19 s]

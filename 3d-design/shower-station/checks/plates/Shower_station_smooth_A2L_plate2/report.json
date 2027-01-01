@@ -1,0 +1,123 @@
+{
+ "file": "print_files/Shower_station_smooth_A2L.3mf",
+ "plate": 2,
+ "material": "PETG",
+ "lines": [
+  {
+   "n": 1,
+   "name": "Fits the A2L",
+   "status": "PASS",
+   "text": "300 x 290 x 87 mm on 330 x 320 x 325, with room for the purge tower",
+   "tool": "Bambu A2L preset, shapely"
+  },
+  {
+   "n": 2,
+   "name": "Closed mesh",
+   "status": "PASS",
+   "text": "4 parts, 152,068 faces, closed, no parts overlapping",
+   "tool": "trimesh, PyMeshLab, manifold3d, lib3mf"
+  },
+  {
+   "n": 3,
+   "name": "Walls and overhangs",
+   "status": "FAIL",
+   "text": "1.8 cm2 hangs flatter than 30 degrees: turn it, or rerun with --supports; a 43 mm wide flat ceiling at 77.5 mm up is too far to bridge",
+   "tool": "shapely, Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 4,
+   "name": "Strong at its weak point",
+   "status": "PASS",
+   "text": "10 N along z: weakest 40 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)",
+   "tool": "beam sections, 3 walls + 8% infill"
+  },
+  {
+   "n": 5,
+   "name": "Stays up on the moving bed",
+   "status": "PASS",
+   "text": "87 mm tall on a 164 mm base, bed slows to 5.3 m/s2 up there, 600 g",
+   "tool": "Bambu A2L preset, height rule"
+  },
+  {
+   "n": 6,
+   "name": "Colour, time and waste",
+   "status": "PASS",
+   "text": "17 h 39 min, 600 g, 445 layers, 2 colours, 1 changes on 1 layers, 15.8 g wasted on colour changes. One colour: 17 h 16 min, 589 g",
+   "tool": "Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 7,
+   "name": "Looks right (person)",
+   "status": "NOT RUN",
+   "text": "open look.png, judge it, then rerun with --looked [no picture: skipped]",
+   "tool": "Blender Cycles picture + a person"
+  },
+  {
+   "n": 8,
+   "name": "Test piece printed (person)",
+   "status": "NOT RUN",
+   "text": "make a small piece of the riskiest joint, clip or letter and pass it with --test-piece",
+   "tool": "a real print"
+  },
+  {
+   "n": 9,
+   "name": "Saved for the A2L",
+   "status": "PASS",
+   "text": "Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PETG Basic @BBL A2L 0.4 nozzle",
+   "tool": "the file's own settings"
+  }
+ ],
+ "notes": [],
+ "slice": {
+  "seconds": 63593.67578125,
+  "grams": 599.9044036865234,
+  "changes": 1,
+  "layers": 445,
+  "swap_layers": 1,
+  "wasted_g": 15.764477550983429,
+  "minutes": {
+   "Bottom surface": 25.3,
+   "Bridge": 69.7,
+   "Brim": 5.6,
+   "Custom": 6.8,
+   "Flush": 0.9,
+   "Gap infill": 11.3,
+   "Inner wall": 196.8,
+   "Internal solid infill": 191.7,
+   "Outer wall": 141.8,
+   "Overhang wall": 1.1,
+   "Prime tower": 29.9,
+   "Sparse infill": 243.2,
+   "Top surface": 21.9,
+   "Travel": 114.1
+  },
+  "alerts": [],
+  "ok": true,
+  "by": "Bambu Studio"
+ },
+ "one_colour": {
+  "seconds": 62212.3828125,
+  "grams": 588.7943115234375,
+  "changes": 0,
+  "layers": 445,
+  "swap_layers": 0,
+  "wasted_g": 0.0,
+  "minutes": {
+   "Bottom surface": 25.3,
+   "Bridge": 74.0,
+   "Brim": 5.6,
+   "Custom": 6.8,
+   "Gap infill": 11.4,
+   "Inner wall": 196.7,
+   "Internal solid infill": 201.5,
+   "Outer wall": 143.8,
+   "Overhang wall": 1.1,
+   "Sparse infill": 242.3,
+   "Top surface": 21.8,
+   "Travel": 106.4
+  },
+  "alerts": [],
+  "ok": true,
+  "by": "Bambu Studio"
+ }
+}

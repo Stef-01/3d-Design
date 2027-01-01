@@ -1,0 +1,46 @@
+PASS Glycolic acid: water runs out through its hole, 14% downhill, blocked 0.00 mm3
+PASS Toner: water runs out through its hole, 15% downhill, blocked 0.00 mm3
+PASS Face cream: water runs out through its hole, 15% downhill, blocked 0.00 mm3
+PASS Body cream: water runs out through its hole, 15% downhill, blocked 0.00 mm3
+PASS Sunscreen: water runs out through its hole, 13% downhill, blocked 0.00 mm3
+PASS Glycolic acid: sleeve sits free in its seat and lifts out (0.00, 0.00 mm3)
+PASS Toner: sleeve sits free in its seat and lifts out (0.00, 0.00 mm3)
+PASS Toner: grip on a bottle 0.5 mm thinner, as assumed, 0.3 mm thicker: [0.5, 1.1, 1.5] N, finger stress [3, 7, 9] MPa before the corners, of about 31 across the layers; magnets keep the sleeve down with about 9 N
+PASS Face cream: sleeve sits free in its seat and lifts out (0.00, 0.00 mm3)
+PASS Face cream: grip on a bottle 0.5 mm thinner, as assumed, 0.3 mm thicker: [0.5, 1.1, 1.5] N, finger stress [3, 7, 9] MPa before the corners, of about 31 across the layers; magnets keep the sleeve down with about 9 N
+PASS Body cream: sleeve sits free in its seat and lifts out (0.00, 0.00 mm3)
+PASS Body cream: grip on a bottle 0.5 mm thinner, as assumed, 0.3 mm thicker: [0.5, 1.1, 1.5] N, finger stress [3, 7, 9] MPa before the corners, of about 31 across the layers; magnets keep the sleeve down with about 9 N
+PASS Sunscreen: sleeve sits free in its seat and lifts out (0.00, 0.00 mm3)
+PASS Sunscreen: grip on a bottle 0.5 mm thinner, as assumed, 0.3 mm thicker: [0.5, 1.1, 1.5] N, finger stress [3, 7, 9] MPa before the corners, of about 31 across the layers; magnets keep the sleeve down with about 9 N
+PASS room 1: at least 3.2 mm of floor under the glycolic acid seat
+PASS room 1: at least 3.2 mm of floor under the toner seat
+PASS room 1: at least 3.2 mm of floor under the face cream seat
+PASS room 1: at least 3.2 mm of floor under the body cream seat
+PASS room 1: at least 3.2 mm of floor under the sunscreen seat
+PASS room 1: 2 mm or more to the Kiehl's seat
+PASS room 1: 2 mm or more to the Vaseline seat
+PASS room 1: clear of the magnet pockets
+PASS room 2: at least 3.2 mm of floor under the glycolic acid seat
+PASS room 2: at least 3.2 mm of floor under the toner seat
+PASS room 2: at least 3.2 mm of floor under the face cream seat
+PASS room 2: at least 3.2 mm of floor under the body cream seat
+PASS room 2: at least 3.2 mm of floor under the sunscreen seat
+PASS room 2: 2 mm or more to the Kiehl's seat
+PASS room 2: 2 mm or more to the Vaseline seat
+PASS room 2: clear of the magnet pockets
+PASS room 3: at least 3.2 mm of floor under the glycolic acid seat
+PASS room 3: at least 3.2 mm of floor under the toner seat
+PASS room 3: at least 3.2 mm of floor under the face cream seat
+PASS room 3: at least 3.2 mm of floor under the body cream seat
+PASS room 3: at least 3.2 mm of floor under the sunscreen seat
+PASS room 3: 2 mm or more to the Kiehl's seat
+PASS room 3: 2 mm or more to the Vaseline seat
+PASS room 3: clear of the magnet pockets
+PASS the three steel rooms stay apart
+PASS lid 1: goes in (0.0), slides (0.0), then cannot drop out (240 mm3 in the way), end piece overlap 0.0
+PASS end piece 1 fits
+PASS lid 2: goes in (0.0), slides (0.0), then cannot drop out (320 mm3 in the way), end piece overlap 0.0
+PASS end piece 2 fits
+PASS lid 3: goes in (0.0), slides (0.0), then cannot drop out (160 mm3 in the way), end piece overlap 0.0
+PASS end piece 3 fits
+ALL PASS

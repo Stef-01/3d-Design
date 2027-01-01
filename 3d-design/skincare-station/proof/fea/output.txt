@@ -1,0 +1,16 @@
+$ cad step solve step/sleeve_exact.step --study flow/src/study.json --out /mnt/attach/project-files/3d-design/skincare-station/proof/fea/fea
+
+solved sleeve_exact of step/sleeve_exact.step: 39807 tets, 220197 DOF, 1.0709 mm elements; solver calculix 2.23 (C3D10)
+max von Mises 12.5703 MPa (Gauss 10.7435 MPa), yield 31.0 MPa, safety factor 2.4
+check 'Strength': 12.5703 MPa against a 31 MPa limit, 0.41× it, passes
+check 'finger pad': 0.508408 mm against a 1.2 mm limit, 0.42× it, passes
+max displacement 0.557667 mm at [17.952, 10.406, 29.0]
+applied [0.87, 0.5, 0.0] N, reactions [-0.87, -0.5, -0.0] N
+wrote result.json, result.glb, result.vtu into proof/fea/fea (deformation x6.0 in result.glb and the pictures)
+warning: solver_note: 159930 degrees of freedom: expect a slow solve; a larger mesh.size_mm is usually enough
+warning: solver_note: the automatic finer check used 220197 degrees of freedom, so this study took longer
+warning: solver_note: no pictures were drawn (no X display for OpenGL: OCP's Linux build draws through GLX on an X server, and neither the request (DISPLAY) nor the engine has one: install Xvfb and Mesa's OpenGL (Debian, Ubuntu: sudo apt-get install xvfb libgl1 libgl1-mesa-dri; Fedora: sudo dnf install xorg-x11-server-Xvfb mesa-libGL mesa-dri-drivers), and the engine starts Xvfb itself (run cad stop, then try again); or set DISPLAY); result.glb and the numbers are written
+[fea] solved with calculix 2.23 (C3D10) in 10.1s
+[fea] solved with calculix 2.23 (C3D10) in 15.9s
+
+[exit 0, 38 s]

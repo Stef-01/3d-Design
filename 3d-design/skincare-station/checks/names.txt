@@ -1,0 +1,14 @@
+PASS Glycolic acid: 38.5 wide, off centre +0.00 mm, cut off 0.00 mm, from z 59.5 to 67.1, depth change over the word 2.9 mm, 14 pieces
+PASS Toner: 17.0 wide, off centre +0.00 mm, cut off 0.00 mm, from z 61.0 to 66.9, depth change over the word 1.8 mm, 5 pieces
+PASS Face cream: 35.2 wide, off centre +0.00 mm, cut off 0.00 mm, from z 61.0 to 66.9, depth change over the word 2.1 mm, 9 pieces
+PASS Body cream: 35.7 wide, off centre +0.00 mm, cut off 0.00 mm, from z 59.5 to 66.9, depth change over the word 3.3 mm, 9 pieces
+PASS Kiehl's: 19.5 wide, off centre +0.00 mm, cut off -0.00 mm, from z 8.4 to 14.5, depth change over the word 2.9 mm, 8 pieces
+PASS Vaseline: 25.6 wide, off centre +0.00 mm, cut off 0.00 mm, from z 8.4 to 14.5, depth change over the word 1.4 mm, 9 pieces
+PASS Sunscreen: 31.9 wide, off centre +0.00 mm, cut off 0.00 mm, from z 8.4 to 14.4, depth change over the word 4.3 mm, 9 pieces
+gaps in the row [17.5, 19.5, 40.7] to the ends of the station 8.9 50.2
+gaps in the row [67.7, 61.6] to the ends of the station 45.0 11.8
+PASS Glycolic acid seen from straight in front, hidden by nothing
+PASS Toner seen from straight in front, hidden by nothing
+PASS Face cream seen from straight in front, hidden by nothing
+PASS Body cream seen from straight in front, hidden by nothing
+NAMES PASS

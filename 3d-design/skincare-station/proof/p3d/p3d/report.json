@@ -1,0 +1,45 @@
+{
+  "name": "jar_ring",
+  "printer": {
+    "name": "custom 330x320x325",
+    "bed": [
+      330.0,
+      320.0,
+      325.0
+    ],
+    "nozzle": 0.4
+  },
+  "ok": true,
+  "parts": [
+    {
+      "name": "result",
+      "dimensions": [
+        70.4,
+        70.38,
+        11.0
+      ],
+      "volume_mm3": 3802.5,
+      "mass_g_solid": 4.7,
+      "triangles": 1008,
+      "findings": [],
+      "metrics": {
+        "wall_min_mm": 1.6,
+        "wall_min_at": [
+          32.41,
+          8.83,
+          7.33
+        ],
+        "wall_p5_mm": 1.6,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 345.7
+      },
+      "ok": true
+    }
+  ],
+  "files": [
+    "/mnt/attach/project-files/3d-design/skincare-station/proof/p3d/p3d/jar_ring.stl",
+    "/mnt/attach/project-files/3d-design/skincare-station/proof/p3d/p3d/jar_ring.3mf",
+    "/mnt/attach/project-files/3d-design/skincare-station/proof/p3d/p3d/jar_ring.step",
+    "/mnt/attach/project-files/3d-design/skincare-station/proof/p3d/p3d/preview.png"
+  ]
+}

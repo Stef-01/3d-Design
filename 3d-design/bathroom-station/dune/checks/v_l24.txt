@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/w/e/vary.py", line 9, in <module>
+    z = zipfile.ZipFile(out+'/s.gcode.3mf'); g = z.read('Metadata/plate_1.gcode').decode(); s = j['sliced_plates'][0]; feat = {}; 
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 1372, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/w/e/v/l24/s.gcode.3mf'

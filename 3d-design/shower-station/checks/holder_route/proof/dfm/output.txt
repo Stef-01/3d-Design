@@ -1,0 +1,32 @@
+$ cad $([[ /mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl == *.stl ]] && echo stl || echo step) dfm /mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl --process printing --material petg --technology fdm --build-volume 330x320x325 --layer-height 0.2 --nozzle 0.4
+
+error: printing.wall_supported at 7.884, 22.8242, 20.9909: supported wall thickness 0.46 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given) Hint: thicken it to at least 0.8 mm. Source: cad, its own figure: no published guide states one.
+error: printing.wall_unsupported at 135.73, 18.8997, 21.1309: unsupported wall thickness 0.46 mm is under the 0.8 mm minimum (2 beads of the 0.4 mm nozzle given) Hint: thicken it to at least 0.8 mm, or join it to the part on a second side. Source: cad, its own figure: no published guide states one.
+warning: printing.overhang_angle, 6 place(s). Hint: support it, chamfer it to at least 45 deg from horizontal, or turn the part. Source: Protolabs Network (Hubs), How to design parts for FDM 3D printing.
+  11.435, 15.3436, 77.5: down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum
+  112.565, 32.541, 77.5: down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum
+  -21.6005, -0.2671, 68.4178: down-facing surface angle from horizontal 8.668 deg is under the 45 deg recommended minimum
+  22.3996, -0.2671, 68.4178: down-facing surface angle from horizontal 8.668 deg is under the 45 deg recommended minimum
+  102.401, 4.5351, 68.4279: down-facing surface angle from horizontal 19.83 deg is under the 45 deg recommended minimum
+  146.401, 4.5351, 68.4279: down-facing surface angle from horizontal 19.83 deg is under the 45 deg recommended minimum
+warning: printing.bridge_length, 16 place(s). Hint: add a support or a pillar so no span exceeds 5 mm. Source: Protolabs Network (Hubs), How to design parts for FDM 3D printing.
+  112.604, 5.3333, 77.2141: bridge span 23.37 mm is over the 5 mm recommended maximum
+  152, -12.5501, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  108, -14.31, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  90, -14.7887, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  72, -15.2016, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  46, -14.7979, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  28, -13.4577, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  10, -11.7715, 1: bridge span 12 mm is over the 5 mm recommended maximum
+  and 8 more (--json: measurements.rules lists every one)
+warning: printing.knife_edge, 3 place(s). Hint: blunt it -- a flat or round at least 0.8 mm across -- or open its angle to 45 deg or more. Source: cad, its own figure: no published guide states one.
+  -82, 45.0354, 0.5: material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)
+  -77.2334, -29.8755, 0.5: material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)
+  -82, -25.2156, 0.5: material at a knife edge (a convex edge under 45 deg) 0 mm is under the 0.8 mm recommended minimum (the tip prints rounded)
+info: overhangs at -11.44, 29.69, 77.5: 5882.66 mm2 (3.7% of the surface) faces down at under 45 deg from horizontal, off the plate, 149 triangles: printing.overhang_angle judges each Hint: support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)
+info: mesh_at_limit at mesh: at the limit within the mesh's accuracy, not judged: 2054.8 mm2 of down-facing surface reads under the 45 deg limit by less than the mesh's chords turn from the surface there (up to 83.0682 deg); 2 edge(s), 5.2421 mm, read within 83.9761 deg of a knife edge's 45 deg Hint: check the exact model (its STEP), or export a finer mesh
+info: families_not_measured at rules: pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass Hint: check the part's exact geometry (its STEP or its model) for them
+info: rules_general at rules: the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits Hint: for a named shop, compare the measurements with its own published limits
+FAILED /mnt/attach/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl: 2 error(s), 25 warning(s); printing fdm: 1.38196e+06 mm3, 1 body(ies); overhangs under 45 deg 5882.66 mm2; walls min 0.46, p05 8.9, median 20.5 mm; support ~356833 mm3; not judged on a mesh: holes over 3 mm as holes (their crowns are judged as overhangs), pins' own minima (a pin is judged as a wall), embossed and engraved details (check the STEP or the model for them); failed: printing.wall_supported x1, printing.wall_unsupported x1
+
+[exit 1, 9 s]

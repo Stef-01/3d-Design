@@ -1,0 +1,7 @@
+$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py print_file/Bathroom_station_A2L.3mf /mnt/project-files/3d-design/bathroom-station/dune/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /mnt/project-files/3d-design/bathroom-station/dune/proof/orca/orca.3mf /mnt/project-files/3d-design/bathroom-station/dune/proof/orca/orca 0; grep -s error_string /mnt/project-files/3d-design/bathroom-station/dune/proof/orca/orca/result.json
+
+plate_1.gcode: ; model printing time: 5h 30m 45s; total estimated time: 5h 37m 39s ; filament used [g] = 0.00, 203.90
+plate_2.gcode: ; model printing time: 1d 0h 27m 37s; total estimated time: 1d 0h 34m 30s ; filament used [g] = 683.72, 0.00
+	"error_string": "Success.",
+
+[exit 0, 51 s]

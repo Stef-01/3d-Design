@@ -1,0 +1,28 @@
+{
+	"error_string": "Success.",
+	"export_time": 11,
+	"layer_height": 0.23999999463558197,
+	"plate_index": 0,
+	"prepare_time": 2,
+	"return_code": 0,
+	"sliced_plates": [
+		{
+			"id": 1,
+			"sliced_time": 2,
+			"sliced_time_with_cache": 1,
+			"triangle_count": 118830,
+			"warning_message": ""
+		},
+		{
+			"id": 2,
+			"sliced_time": 34,
+			"sliced_time_with_cache": 8,
+			"triangle_count": 525364,
+			"warning_message": ""
+		}
+	],
+	"sparse_infill_density": 10.0,
+	"strict_mode": false,
+	"wall_loops": 2,
+	"warnings": []
+}

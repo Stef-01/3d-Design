@@ -1,0 +1,245 @@
+{
+ "ok": true,
+ "path": "/mnt/attach/project-files/3d-design/skincare-station/step/sleeve_exact.step",
+ "findings": [
+  {
+   "severity": "warning",
+   "code": "solver_note",
+   "message": "159930 degrees of freedom: expect a slow solve; a larger mesh.size_mm is usually enough",
+   "location": null,
+   "hint": null,
+   "items": [],
+   "rule": null,
+   "value": null,
+   "limit": null,
+   "unit": null,
+   "op": null,
+   "source": null,
+   "refs": []
+  },
+  {
+   "severity": "warning",
+   "code": "solver_note",
+   "message": "the automatic finer check used 220197 degrees of freedom, so this study took longer",
+   "location": null,
+   "hint": null,
+   "items": [],
+   "rule": null,
+   "value": null,
+   "limit": null,
+   "unit": null,
+   "op": null,
+   "source": null,
+   "refs": []
+  },
+  {
+   "severity": "warning",
+   "code": "solver_note",
+   "message": "no pictures were drawn (no X display for OpenGL: OCP's Linux build draws through GLX on an X server, and neither the request (DISPLAY) nor the engine has one: install Xvfb and Mesa's OpenGL (Debian, Ubuntu: sudo apt-get install xvfb libgl1 libgl1-mesa-dri; Fedora: sudo dnf install xorg-x11-server-Xvfb mesa-libGL mesa-dri-drivers), and the engine starts Xvfb itself (run cad stop, then try again); or set DISPLAY); result.glb and the numbers are written",
+   "location": null,
+   "hint": null,
+   "items": [],
+   "rule": null,
+   "value": null,
+   "limit": null,
+   "unit": null,
+   "op": null,
+   "source": null,
+   "refs": []
+  }
+ ],
+ "summary": "solved sleeve_exact of sleeve_exact.step: peak 12.5703 MPa, safety factor 2.466",
+ "measurements": {
+  "max_von_mises_MPa": 12.5703,
+  "max_von_mises_gauss_MPa": 10.7435,
+  "max_von_mises_at_mm": [
+   19.222,
+   4.747,
+   8.522
+  ],
+  "yield_MPa": 31.0,
+  "max_displacement_mm": 0.557667,
+  "max_displacement_at_mm": [
+   17.952,
+   10.406,
+   29.0
+  ],
+  "applied_force_N": [
+   0.87,
+   0.5,
+   0.0
+  ],
+  "reaction_force_N": [
+   -0.87,
+   -0.5,
+   -0.0
+  ],
+  "deformation_scale": 6.0,
+  "safety_factor": 2.466,
+  "checks": [
+   {
+    "kind": "stress",
+    "label": "Strength",
+    "value": 12.5703,
+    "limit": 31.0,
+    "unit": "MPa",
+    "ratio": 0.405515,
+    "close_at": 0.5,
+    "margin": 2.0,
+    "status": "passes",
+    "where": {
+     "ref": "sleeve_exact/f:pump_sleeve.p_fjldel~383e5c0a6522",
+     "at": [
+      19.222,
+      4.747,
+      8.522
+     ]
+    }
+   },
+   {
+    "kind": "displacement",
+    "label": "finger pad",
+    "value": 0.508408,
+    "limit": 1.2,
+    "unit": "mm",
+    "ratio": 0.423674,
+    "close_at": 0.9,
+    "status": "passes",
+    "where": {
+     "ref": "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55",
+     "at": [
+      17.147,
+      9.9,
+      27.571
+     ]
+    },
+    "faces": [
+     "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55"
+    ]
+   }
+  ],
+  "mesh": {
+   "elements": 39807,
+   "straightened": 0,
+   "nodes": 73399,
+   "dofs": 220197,
+   "size_mm": 1.0709,
+   "order": 2,
+   "mesher": "netgen",
+   "solver": "calculix 2.23 (C3D10)"
+  },
+  "timings": {
+   "mesh_s": 4.131,
+   "solve_s": 15.896,
+   "stress_s": 0.07
+  },
+  "study": {
+   "material": {
+    "name": "PLA, pulled across its layers",
+    "E_MPa": 2750,
+    "nu": 0.38,
+    "yield_MPa": 31
+   },
+   "fixtures": [
+    {
+     "faces": [
+      "sleeve_exact/f:lambda.C.3;M:pump_sleeve.p"
+     ]
+    }
+   ],
+   "loads": [
+    {
+     "faces": [
+      "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55"
+     ],
+     "type": "force",
+     "vector_N": [
+      0.87,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "margin": 2,
+   "mesh": {
+    "size_mm": 1.2
+   },
+   "checks": [
+    {
+     "kind": "stress"
+    },
+    {
+     "kind": "displacement",
+     "limit_mm": 1.2,
+     "faces": [
+      "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55"
+     ],
+     "label": "finger pad"
+    }
+   ]
+  },
+  "material": {
+   "name": "PLA, pulled across its layers",
+   "E_MPa": 2750.0,
+   "nu": 0.38,
+   "yield_MPa": 31.0,
+   "density_t_per_mm3": 0.0,
+   "source": "study"
+  },
+  "fixtures": [
+   {
+    "faces": [
+     "sleeve_exact/f:lambda.C.3;M:pump_sleeve.p"
+    ],
+    "type": "fixed",
+    "reaction_N": [
+     -0.87,
+     -0.5,
+     -0.0
+    ]
+   }
+  ],
+  "connections": [],
+  "overlaps": [],
+  "refined": {
+   "from_size_mm": 1.2,
+   "from_max_von_mises_MPa": 12.1781,
+   "size_mm": 1.0709,
+   "max_von_mises_MPa": 12.5703
+  },
+  "named_faces": {
+   "sleeve_exact/f:lambda.C.3;M:pump_sleeve.p": {
+    "ref": "sleeve_exact/f:lambda.C.3;M:pump_sleeve.p",
+    "ordinal": 62,
+    "area": 1393.139262234394,
+    "center": [
+     1.7763568394002505e-15,
+     6.849198685252696e-16,
+     0.0
+    ]
+   },
+   "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55": {
+    "ref": "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55",
+    "ordinal": 68,
+    "area": 17.556660443098053,
+    "center": [
+     16.77427135834281,
+     9.684630084190855,
+     26.094606291634346
+    ]
+   }
+  }
+ },
+ "status": "ok",
+ "reason": null,
+ "occurrence": "sleeve_exact",
+ "written": [
+  "/mnt/attach/project-files/3d-design/skincare-station/proof/fea/fea/result.json",
+  "/mnt/attach/project-files/3d-design/skincare-station/proof/fea/fea/result.glb",
+  "/mnt/attach/project-files/3d-design/skincare-station/proof/fea/fea/result.vtu"
+ ],
+ "contact_tolerance_mm": null,
+ "parts": [],
+ "pairs": [],
+ "faces": []
+}

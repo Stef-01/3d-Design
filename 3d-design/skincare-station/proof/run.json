@@ -1,0 +1,169 @@
+{
+ "name": "Skincare station, the dune",
+ "route": "holder",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "--material PLA --no-render",
+  "why": "--no-test 'Stefan asked for one long print (Dec 28, 10:46pm)'",
+  "ncol": "4",
+  "stl": "stl/body.stl",
+  "step": "step/sleeve_exact.step",
+  "src": "flow/src/dune_exact.py",
+  "p3d": "flow/src/ring_p3d.py",
+  "plate": "print_files/Skincare_dune_A2L.3mf",
+  "assembly": "step/rings_in_place.step",
+  "study": "flow/src/study.json",
+  "moving": "stl/fit_check_sleeve_resting_003mm_up.stl",
+  "fixed": "stl/body.stl",
+  "way": "0,0,1"
+ },
+ "steps": {
+  "cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/cad/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "src": "58ed0516bb32"
+   }
+  },
+  "b123d-modeling": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/b123d-modeling/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "step": "94a7b4ab3e65"
+   }
+  },
+  "dfm": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/dfm/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "step": "94a7b4ab3e65"
+   }
+  },
+  "p3d": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/p3d/output.txt",
+   "at": "2026-12-28 12:18",
+   "inputs": {
+    "p3d": "e4f35b508742"
+   }
+  },
+  "interference": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/interference/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "assembly": "a5069460621b"
+   }
+  },
+  "fea": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/fea/output.txt",
+   "at": "2026-12-28 13:20",
+   "inputs": {
+    "step": "94a7b4ab3e65",
+    "study": "f968e7d72923"
+   }
+  },
+  "fit": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/fit/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "fixed": "0c5622276a2b",
+    "moving": "ad2efd26dc72"
+   }
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 13:16",
+   "inputs": {
+    "stl": "0c5622276a2b"
+   }
+  },
+  "analyze": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 13:16",
+   "inputs": {
+    "stl": "0c5622276a2b"
+   }
+  },
+  "orca": {
+   "result": "pass",
+   "note": "+4% hours against Bambu Studio",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 13:19",
+   "inputs": {
+    "plate": "bc814a31b80f"
+   }
+  },
+  "one-file": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/one-file/output.txt",
+   "at": "2026-12-28 13:13",
+   "inputs": {
+    "plate": "bc814a31b80f"
+   }
+  },
+  "check-design": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-design/output.txt",
+   "at": "2026-12-28 13:15",
+   "inputs": {
+    "plate": "bc814a31b80f"
+   }
+  },
+  "brief": {
+   "result": "pass",
+   "note": "Claude: printer, use and load, size, form, colours, filament and references are all in the README. Bottle sizes are assumed, not measured",
+   "proof": "pictures/Dune_angled.png",
+   "at": "2026-12-28 13:19"
+  },
+  "find": {
+   "result": "pass",
+   "note": "Claude: Skincare holder by Laux (Stefan's base model) and the ribbed pen holder file Stefan sent, studied for ideas only, nothing copied",
+   "proof": "",
+   "at": "2026-12-28 13:19"
+  },
+  "picture": {
+   "result": "pass",
+   "note": "Stefan: turned down the lilies and the ribbon, asked for a more organic form, then asked for the words, order, ribs and print to be finished on the dune",
+   "proof": "pictures/Dune_front.png",
+   "at": "2026-12-28 13:19"
+  },
+  "look": {
+   "result": "pass",
+   "note": "Claude: front, angled and plate pictures looked at. Names level and centred, ribs all round, a dark spot on one sleeve traced to stray skins and fixed. Not seen printed",
+   "proof": "pictures/Dune_one_plate.png",
+   "at": "2026-12-28 13:19"
+  },
+  "trace": {
+   "result": "skipped",
+   "note": "no photo of Stefan's bottles on a mat, so the sizes are assumed and written in the README",
+   "proof": "",
+   "at": "2026-12-28 13:19"
+  },
+  "test-piece": {
+   "result": "skipped",
+   "note": "Stefan asked for one long print instead of a fit test first (Dec 28). If a pump doesn't fit, only its sleeve is reprinted",
+   "proof": "",
+   "at": "2026-12-28 13:20"
+  }
+ }
+}

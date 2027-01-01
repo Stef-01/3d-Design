@@ -1,0 +1,13 @@
+$ python /mnt/project-files/skills/3d-design/one_file.py check print_files/Skincare_dune_A2L.3mf --no-test 'Stefan asked for one long print (Dec 28, 10:46pm)'
+
+PASS  One file: Skincare_dune_A2L.3mf
+PASS  Set up for the A2L: 0.20mm Standard @BBL A2L, 2 filaments saved inside
+PASS  Plates named and numbered: 1 Everything, one long print
+PASS  Test piece on plate 1: Stefan asked for one long print (Dec 28, 10:46pm)
+PASS  Every part on a plate: 14 parts on 1 plates
+PASS  Opens and slices in Bambu Studio: all 1 plates, no warnings, 18 h 41 and 467 g. 1: 18.7 h 467 g
+PASS  Fewest plates: 1, and no layout tried does it on fewer
+note: colour changes only on plate 1
+ONE FILE: READY
+
+[exit 0, 84 s]

@@ -1,0 +1,10 @@
+$ cad run flow/src/dune_exact.py
+
+took flow/src/dune_exact.py::sleeve_exact warm in 0.04s: its document in memory holds the model's key, 1 body loaded, nothing ran
+  parts 1 · bounds 42.6 × 42.6 × 29 mm · joints 0 · sequences 0
+  id: 806c5300-2d4a-50ed-8c21-d0b25adc79a9
+took flow/src/dune_exact.py::rings_in_place warm in 0.01s: its document in memory holds the model's key, 1 body loaded, nothing ran
+  parts 4 · bounds 136.6 × 70.4 × 112 mm · joints 0 · sequences 0
+  id: ad16cf89-b89a-52d0-b02d-8101d66f925c
+
+[exit 0, 4 s]

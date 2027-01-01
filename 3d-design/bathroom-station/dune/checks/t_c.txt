@@ -1,0 +1,9 @@
+PASS 49 mm can: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS 52.8 mm can: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS 55 mm can: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS comb 3 x 23 x 125: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS comb 4 x 31 x 200: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS comb 5.25 x 40 x 185: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS straight razor: goes in and out of a seat printed 0.15 mm tight (overlap 0.00, worst catch 0.00 mm3)
+PASS Mach3 through a slot printed 0.15 mm tight: worst catch 0.01 mm3
+ALL PASS

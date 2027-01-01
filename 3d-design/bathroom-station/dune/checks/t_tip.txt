@@ -1,0 +1,11 @@
+PASS teeth, sand in (500 g), things nearly empty: 1.00 kg; pressing the pump tips it at 1.5x back, 1.9x forward; a push 190 mm up tips it at 1.7 N back, 2.9 N forward, 5.3 N sideways
+PASS teeth, sand in (500 g), things full: 1.43 kg; pressing the pump tips it at 1.7x back, 2.1x forward; a push 190 mm up tips it at 2.6 N back, 4.0 N forward, 7.3 N sideways
+      teeth, no sand (0 g), things nearly empty: 0.50 kg; pressing the pump tips it at 1.4x back, 1.5x forward; a push 190 mm up tips it at 1.0 N back, 1.4 N forward, 2.8 N sideways
+      teeth, no sand (0 g), things full: 0.93 kg; pressing the pump tips it at 1.6x back, 1.8x forward; a push 190 mm up tips it at 1.9 N back, 2.5 N forward, 4.0 N sideways
+PASS shave, sand in (596 g), things nearly empty: 1.38 kg; pressing the pump tips it at 1.6x back, 2.1x forward; a push 190 mm up tips it at 2.4 N back, 4.0 N forward, 8.8 N sideways
+       pulling the razor forward without lifting it, at z 183: tips forward at 4.1 N
+PASS shave, sand in (596 g), things full: 1.88 kg; pressing the pump tips it at 1.9x back, 2.4x forward; a push 190 mm up tips it at 3.4 N back, 5.3 N forward, 13.5 N sideways
+      shave, no sand (0 g), things nearly empty: 0.78 kg; pressing the pump tips it at 1.4x back, 1.7x forward; a push 190 mm up tips it at 1.3 N back, 2.3 N forward, 5.3 N sideways
+       pulling the razor forward without lifting it, at z 183: tips forward at 2.4 N
+      shave, no sand (0 g), things full: 1.28 kg; pressing the pump tips it at 1.6x back, 2.0x forward; a push 190 mm up tips it at 2.3 N back, 3.6 N forward, 8.0 N sideways
+ALL PASS

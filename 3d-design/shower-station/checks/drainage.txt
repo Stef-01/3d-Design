@@ -1,0 +1,7 @@
+d:18: RuntimeWarning: invalid value encountered in subtract
+left water left 0.00 ml, deepest 0.02 mm
+right water left 0.00 ml, deepest 0.40 mm
+   0.000 ml, 0.40 deep x 223..223 y -62..-62 z -34
+   0.000 ml, 0.30 deep x 224..224 y -63..-63 z -34
+   0.000 ml, 0.22 deep x 222..222 y -61..-61 z -35
+post water left 0.00 ml, deepest 0.00 mm

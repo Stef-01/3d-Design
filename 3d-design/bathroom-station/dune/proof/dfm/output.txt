@@ -1,0 +1,25 @@
+$ cad $([[ stl/teeth_body.stl == *.stl ]] && echo stl || echo step) dfm stl/teeth_body.stl --process printing --material petg --technology fdm --build-volume 330x320x325 --layer-height 0.2 --nozzle 0.4
+
+warning: no_bed_contact at bed: nothing flat rests on the plate: the part stands on an edge or a point Hint: add a flat face to stand on, or turn the part
+warning: printing.overhang_angle, 4 place(s). Hint: support it, chamfer it to at least 45 deg from horizontal, or turn the part. Source: Protolabs Network (Hubs), How to design parts for FDM 3D printing.
+  90.8333, 47.4293, 69.5231: down-facing surface angle from horizontal 21.62 deg is under the 45 deg recommended minimum
+  39.6446, 34.8972, 119.789: down-facing surface angle from horizontal 21.95 deg is under the 45 deg recommended minimum
+  33.6663, 14.3901, 112.879: down-facing surface angle from horizontal 23.37 deg is under the 45 deg recommended minimum
+  46.0338, 13.3429, 113.466: down-facing surface angle from horizontal 26.59 deg is under the 45 deg recommended minimum
+warning: printing.bridge_length, 21 place(s). Hint: add a support or a pillar so no span exceeds 5 mm. Source: Protolabs Network (Hubs), How to design parts for FDM 3D printing.
+  178.015, -51.264, 20: bridge span 19.57 mm is over the 5 mm recommended maximum
+  157.8, -51.3693, 20: bridge span 18.89 mm is over the 5 mm recommended maximum
+  199.008, -50.688, 8: bridge span 18.89 mm is over the 5 mm recommended maximum
+  75.6667, -1.6493, 78: bridge span 18.89 mm is over the 5 mm recommended maximum
+  48.508, -46.488, 8: bridge span 18.89 mm is over the 5 mm recommended maximum
+  28.5333, -47.0667, 8: bridge span 18.89 mm is over the 5 mm recommended maximum
+  90.9547, 0.412, 76: bridge span 18.89 mm is over the 5 mm recommended maximum
+  113.612, -49.992, 14: bridge span 18.89 mm is over the 5 mm recommended maximum
+  and 13 more (--json: measurements.rules lists every one)
+info: overhangs at 39.97, 28.03, 119.85: 49.4 mm2 (0% of the surface) faces down at under 45 deg from horizontal, off the plate, 194 triangles: printing.overhang_angle judges each Hint: support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)
+info: mesh_at_limit at mesh: at the limit within the mesh's accuracy, not judged: 2.51 mm2 of down-facing surface reads under the 45 deg limit by less than the mesh's chords turn from the surface there (up to 13.6044 deg) Hint: check the exact model (its STEP), or export a finer mesh
+info: families_not_measured at rules: pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass Hint: check the part's exact geometry (its STEP or its model) for them
+info: rules_general at rules: the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits Hint: for a named shop, compare the measurements with its own published limits
+OK stl/teeth_body.stl: 26 warning(s); printing fdm: 785206 mm3, 1 body(ies); overhangs under 45 deg 49.4 mm2; walls min 2.11, p05 2.196, median 7.064 mm; support ~367562 mm3; not judged on a mesh: holes over 3 mm as holes (their crowns are judged as overhangs), pins' own minima (a pin is judged as a wall), embossed and engraved details (check the STEP or the model for them)
+
+[exit 0, 10 s]

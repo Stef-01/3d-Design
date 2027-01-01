@@ -1,0 +1,21 @@
+dune size [263.1, 158.8, 88.4] pieces 8
+PASS Glycolic acid fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Toner fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Face cream fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Body cream fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Sunscreen fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Kiehl's fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Vaseline fits: 0.0 mm3 in the body, 0.0 in a collar []
+PASS Glycolic acid lifts straight out 
+PASS Toner lifts straight out 
+PASS Face cream lifts straight out 
+PASS Body cream lifts straight out 
+PASS Sunscreen lifts straight out 
+PASS Kiehl's lifts straight out 
+PASS Vaseline lifts straight out 
+steel room 205 ml, about 0.9 kg of small nuts and sand at 4.4 g/ml, centre [19.4 36.9 15.3] feet [[-120.0, 47.0], [38.0, 70.0], [88.0, 70.0], [110.0, 55.0], [118.0, -65.0], [67.0, -70.0], [-98.0, -62.0]]
+about 430 g of plastic (estimate)
+nearly empty 0.77 kg  press {'Toner': np.float64(1.44), 'Face cream': np.float64(1.64), 'Body cream': np.float64(1.36), 'Sunscreen': np.float64(1.23)}  push at the top that tips it, N: back, front, right, left [np.float64(1.9), np.float64(2.6), np.float64(3.6), np.float64(3.9)]
+full 1.61 kg  press {'Toner': np.float64(1.97), 'Face cream': np.float64(2.18), 'Body cream': np.float64(1.72), 'Sunscreen': np.float64(2.35)}  push at the top that tips it, N: back, front, right, left [np.float64(3.6), np.float64(5.9), np.float64(7.2), np.float64(8.4)]
+nearly empty, steel in the base 1.67 kg  press {'Toner': np.float64(1.85), 'Face cream': np.float64(2.05), 'Body cream': np.float64(1.64), 'Sunscreen': np.float64(2.61)}  push at the top that tips it, N: back, front, right, left [np.float64(3.2), np.float64(6.7), np.float64(7.1), np.float64(9.2)]
+worst mix (1.51, 'Body cream', ('Glycolic acid', 'Toner', 'Face cream', 'Sunscreen', "Kiehl's", 'Vaseline'), 0.05)
