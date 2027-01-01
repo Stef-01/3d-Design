@@ -1,0 +1,8 @@
+{"cand": "S", "feed": "top", "tilt": 1.0, "film": "drip", "roots": "seedling", "dry": 0, "cv": 0.346, "worst": 0.54, "hits_per_parcel": 1.95, "outside_pct": 1.42, "stuck_pct": 0.42}
+{"cand": "S", "feed": "top", "tilt": 1.0, "film": "cling", "roots": "seedling", "dry": 0, "cv": 0.338, "worst": 0.54, "hits_per_parcel": 1.9, "outside_pct": 1.5, "stuck_pct": 0.42}
+{"cand": "S", "feed": "top", "tilt": 2.0, "film": "drip", "roots": "seedling", "dry": 0, "cv": 0.644, "worst": 0.38, "hits_per_parcel": 1.95, "outside_pct": 4.75, "stuck_pct": 0.0}
+{"cand": "S", "feed": "top", "tilt": 2.0, "film": "cling", "roots": "seedling", "dry": 0, "cv": 0.621, "worst": 0.4, "hits_per_parcel": 1.96, "outside_pct": 5.33, "stuck_pct": 0.92}
+{"cand": "Sg", "feed": "top", "tilt": 1.0, "film": "drip", "roots": "seedling", "dry": 0, "cv": 0.336, "worst": 0.55, "hits_per_parcel": 1.93, "outside_pct": 0.0, "stuck_pct": 0.5}
+{"cand": "Sg", "feed": "top", "tilt": 1.0, "film": "cling", "roots": "seedling", "dry": 0, "cv": 0.33, "worst": 0.54, "hits_per_parcel": 1.9, "outside_pct": 0.0, "stuck_pct": 0.5}
+{"cand": "Sg", "feed": "top", "tilt": 4.0, "film": "drip", "roots": "seedling", "dry": 8, "cv": 0.968, "worst": 0.01, "hits_per_parcel": 1.79, "outside_pct": 0.0, "stuck_pct": 0.0}
+{"cand": "Sg", "feed": "top", "tilt": 4.0, "film": "cling", "roots": "seedling", "dry": 8, "cv": 0.938, "worst": 0.05, "hits_per_parcel": 1.76, "outside_pct": 0.0, "stuck_pct": 2.08}

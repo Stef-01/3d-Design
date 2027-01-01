@@ -1,0 +1,184 @@
+{
+ "JetRain_v2_plate1_planter": [
+  {
+   "object": "Planter and stream",
+   "bed_x": [
+    57.0,
+    199.0
+   ],
+   "bed_y": [
+    73.0,
+    183.0
+   ],
+   "height": 241.0
+  }
+ ],
+ "JetRain_v2_plate2_jet_and_canopy": [
+  {
+   "object": "Jet",
+   "bed_x": [
+    30.0,
+    226.0
+   ],
+   "bed_y": [
+    56.0,
+    216.0
+   ],
+   "height": 21.0
+  },
+  {
+   "object": "Canopy cap",
+   "bed_x": [
+    110.4,
+    145.6
+   ],
+   "bed_y": [
+    16.0,
+    36.0
+   ],
+   "height": 6.3
+  }
+ ],
+ "JetRain_v2_plate3_drip_tray": [
+  {
+   "object": "Drip tray",
+   "bed_x": [
+    54.0,
+    202.0
+   ],
+   "bed_y": [
+    70.0,
+    186.0
+   ],
+   "height": 12.0
+  }
+ ],
+ "JetRain_v2_A2L_plate1_planter_and_tray": [
+  {
+   "object": "Planter and stream",
+   "bed_x": [
+    13.0,
+    155.0
+   ],
+   "bed_y": [
+    105.0,
+    215.0
+   ],
+   "height": 241.0
+  },
+  {
+   "object": "Drip tray",
+   "bed_x": [
+    172.0,
+    320.0
+   ],
+   "bed_y": [
+    102.0,
+    218.0
+   ],
+   "height": 12.0
+  }
+ ],
+ "JetRain_v2_A2L_plate2_jet_and_canopy_by_object": [
+  {
+   "object": "Canopy cap (prints first)",
+   "bed_x": [
+    288.4,
+    323.6
+   ],
+   "bed_y": [
+    150.0,
+    170.0
+   ],
+   "height": 6.3
+  },
+  {
+   "object": "Jet (prints second)",
+   "bed_x": [
+    18.0,
+    214.0
+   ],
+   "bed_y": [
+    80.0,
+    240.0
+   ],
+   "height": 21.0
+  }
+ ],
+ "JetRain_v2_A2L_test_kit": [
+  {
+   "object": "Kit A pins (stream side)",
+   "bed_x": [
+    46.0,
+    74.0
+   ],
+   "bed_y": [
+    227.0,
+    273.0
+   ],
+   "height": 18.0
+  },
+  {
+   "object": "Kit B sockets 0.15 0.20 0.25",
+   "bed_x": [
+    154.0,
+    246.0
+   ],
+   "bed_y": [
+    227.0,
+    273.0
+   ],
+   "height": 8.0
+  },
+  {
+   "object": "Kit C drip section",
+   "bed_x": [
+    135.8,
+    194.2
+   ],
+   "bed_y": [
+    86.4,
+    133.6
+   ],
+   "height": 64.0
+  }
+ ],
+ "JetRain_v2_test_kit": [
+  {
+   "object": "Kit A pins (stream side)",
+   "bed_x": [
+    38.0,
+    66.0
+   ],
+   "bed_y": [
+    177.0,
+    223.0
+   ],
+   "height": 18.0
+  },
+  {
+   "object": "Kit B sockets 0.15 0.20 0.25",
+   "bed_x": [
+    104.0,
+    196.0
+   ],
+   "bed_y": [
+    177.0,
+    223.0
+   ],
+   "height": 8.0
+  },
+  {
+   "object": "Kit C drip section",
+   "bed_x": [
+    98.8,
+    157.2
+   ],
+   "bed_y": [
+    66.4,
+    113.6
+   ],
+   "height": 64.0
+  }
+ ]
+}

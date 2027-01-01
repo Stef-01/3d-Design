@@ -1,0 +1,86 @@
+{
+ "per_swap": {
+  "g": 0.43,
+  "min": 1.2,
+  "up": 493,
+  "down": 114
+ },
+ "A": {
+  "plates": 9,
+  "grams": 3300.0,
+  "hours": 93.4,
+  "longest": 15.8,
+  "stone_g": 2228.1,
+  "dark_g": 1071.9,
+  "tpu_g": 0,
+  "spools_one_colour": 4,
+  "spools_two_colour": 5
+ },
+ "B": {
+  "plates": 12,
+  "grams": 3620.2,
+  "hours": 93.7,
+  "longest": 15.1,
+  "stone_g": 2618.1,
+  "dark_g": 988.8,
+  "tpu_g": 13.3,
+  "spools_one_colour": 4,
+  "spools_two_colour": 6
+ },
+ "C": {
+  "plates": 12,
+  "grams": 4245.5,
+  "hours": 111.5,
+  "longest": 15.7,
+  "stone_g": 3097.8,
+  "dark_g": 1147.8,
+  "tpu_g": 0,
+  "spools_one_colour": 5,
+  "spools_two_colour": 6
+ },
+ "D": {
+  "plates": 9,
+  "grams": 3293.4,
+  "hours": 87.6,
+  "longest": 14.2,
+  "stone_g": 2164.6,
+  "dark_g": 1128.8,
+  "tpu_g": 0,
+  "spools_one_colour": 4,
+  "spools_two_colour": 5
+ },
+ "options_C": {
+  "whole_parts_dark": {
+   "swaps": 0,
+   "purge_g": 0,
+   "hours": 0.0
+  },
+  "plus_lid_inlay": {
+   "swaps": 4,
+   "purge_g": 2,
+   "hours": 0.1
+  },
+  "plus_band_each_tier": {
+   "swaps": 16,
+   "purge_g": 7,
+   "hours": 0.3
+  },
+  "two_tone_liner": {
+   "swaps": 6964,
+   "purge_g": 2973,
+   "hours": 135.1
+  }
+ },
+ "S": {
+  "plates": 6,
+  "grams": 1055,
+  "hours": 36.4,
+  "longest": 12.2,
+  "note": "net cups bought; printing them adds 1 plate, 11.7 h, 311 g",
+  "tpu_g": 92,
+  "stone_g": 357,
+  "green_g": 606,
+  "swaps": 0,
+  "checker_hours": 43.7
+ }
+}

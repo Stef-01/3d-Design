@@ -1,0 +1,39 @@
+{
+ "planter_body": {
+  "grams": 278.98,
+  "time": "8h 2m 50s",
+  "layers": 1205,
+  "empty_layers": 0,
+  "max_z": 241.0,
+  "warnings": []
+ },
+ "jet": {
+  "grams": 66.14,
+  "time": "2h 16m 41s",
+  "layers": 105,
+  "empty_layers": 0,
+  "max_z": 21.0,
+  "warnings": []
+ },
+ "canopy_cap": {
+  "grams": 1.93,
+  "time": "4m 42s",
+  "layers": 31,
+  "empty_layers": 0,
+  "max_z": 6.2,
+  "warnings": []
+ },
+ "tray": {
+  "grams": 46.13,
+  "time": "1h 12m 15s",
+  "layers": 60,
+  "empty_layers": 0,
+  "max_z": 12.0,
+  "warnings": []
+ },
+ "planter_inlay": {
+  "grams": 0.5,
+  "time": "nozzle swaps only",
+  "note": "inlay is 0.37 cm3; PrusaSlicer is single-extruder here so it was not sliced as a second colour"
+ }
+}
