@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Run a gridfinity-workshop script with this repo's Python, OpenSCAD, library and A2L defaults.
+#   tools/gf make_bin.py cup --width 2 --depth 1 --height 6 --dividers 3x1 --out out/screws
+#   tools/gf --openscad      print the OpenSCAD this would use, or fail
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+if [ $# -eq 0 ]; then
+  echo "usage: tools/gf <script.py> [arguments]" >&2
+  exit 2
+fi
+
+is_new_enough() {
+  command -v "$1" >/dev/null 2>&1 && "$1" --version 2>&1 | grep -qE 'version 20(2[4-9]|[3-9][0-9])'
+}
+found=""
+for c in "${OPENSCAD:-}" /Applications/OpenSCAD.app/Contents/MacOS/OpenSCAD \
+         "$HOME/Applications/OpenSCAD.app/Contents/MacOS/OpenSCAD" openscad-nightly openscad; do
+  if [ -n "$c" ] && is_new_enough "$c"; then found="$c"; break; fi
+done
+if [ "$1" = "--openscad" ]; then
+  [ -n "$found" ] && echo "OpenSCAD: $found"
+  exit
+fi
+
+[ -z "$found" ] || export OPENSCAD="$found"
+export GRIDFINITY_LIB="${GRIDFINITY_LIB:-$ROOT/.tools/gridfinity_extended_openscad}"
+script="$1"
+shift
+case "$script" in      # first, so an explicit --defaults still wins
+  make_bin.py|tool_bin.py|fit_sheet.py) set -- --defaults "$ROOT/gridfinity_defaults.json" "$@" ;;
+esac
+exec "$ROOT/.venv/bin/python" "$ROOT/skills/3d-design/gridfinity-workshop__aaldrich29/scripts/$script" "$@"

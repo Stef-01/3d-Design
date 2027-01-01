@@ -1,0 +1,9 @@
+{
+  "printer_bed_mm": [330, 320],
+  "paper": "a4",
+  "notes": [
+    "Printer is a Bambu Lab A2L, 0.4 mm nozzle, textured PEI.",
+    "foot_style, stacking_lip and magnets are still the built-in defaults (full, yes, none). Confirm them with the user before the first real bin, then record the answers here.",
+    "Bins under 8 units have 0.95 mm walls. Set the slicer's outer and inner wall line width to 0.475 mm so each wall is exactly two lines."
+  ]
+}

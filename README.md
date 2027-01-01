@@ -12,5 +12,13 @@ An independent project log for 3D prints. Drag each illustration horizontally to
 ## DESKÄBILD
 The board records a personal revision of Amethyst3D's lap desk. The rotating illustration is an independent study. No original photographs, derivative model or print profile for this project is distributed here. The two-leg estimate counts plate 1 twice, then plates 2 and 3. Confirm the actual shelf dimensions first.
 
+## Design tools
+Run `tools/setup.sh` once on a Mac. Gridfinity generation also needs the OpenSCAD development snapshot (`brew install --cask openscad@snapshot`).
+
+- [Print playbook](docs/printing-playbook.md). Design, slicing and troubleshooting rules for the A2L, drawn from Alexandre Chappel's [63 tips](https://www.youtube.com/watch?v=gPW_mitgosw) with links to each one.
+- **Printability check.** `tools/py tools/print_check.py part.stl` tests the mesh, build volume, bed contact, overhangs, side holes and bolt holes above nut pockets. It reads geometry only and does not replace the slice preview.
+- **Gridfinity.** [gridfinity-workshop](skills/3d-design/gridfinity-workshop__aaldrich29) v1.3.0 by [aaldrich29](https://github.com/aaldrich29/gridfinity-workshop) (MIT) makes bins, baseplates and tool bins traced from a photo. Ask Claude Code in this folder, or run `tools/gf make_bin.py cup --width 2 --depth 1 --height 6 --out out/screws`. A2L settings are in [gridfinity_defaults.json](gridfinity_defaults.json).
+- **Fit coupon.** `tools/py tools/fit_coupon.py` makes a small test for sliding gaps, side holes and nut pockets. It has not been printed yet.
+
 ## Slicing notes
 Bambu Studio 02.09.02.65 returned success with empty plate warning fields for both projects. The CLI also logged missing machine_full/process_full preset lookups and flagged the stock T65535 AMS unload command in the A2L end routine. These are unsliced 3MF projects. Select the installed A2L profile and actual spool, re-slice, inspect supports and clearances, and resolve any warnings before printing. No print or load test has been performed.

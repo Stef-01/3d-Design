@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# This repo's Python. Example: tools/py tools/print_check.py part.stl
+exec "$(cd "$(dirname "$0")/.." && pwd)/.venv/bin/python" "$@"
