@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDM Mechanical Fit"
+  short_description: "Check dock geometry and printable mesh fit"
+  default_prompt: "Use $fdm-mechanical-fit to verify an edited printable assembly."

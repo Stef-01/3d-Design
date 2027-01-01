@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-01T10:23:03.538354+00:00",
+  "title": "Project index",
+  "extensions": {
+    "colorMeta": {
+      "ice": {
+        "role": "primary",
+        "displayName": "Ice blue",
+        "canonical": "oklch(0.8376 0.0591 222.82)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0591 222.82)",
+          "oklch(0.2643 0.0591 222.82)",
+          "oklch(0.3786 0.0591 222.82)",
+          "oklch(0.4929 0.0591 222.82)",
+          "oklch(0.6071 0.0591 222.82)",
+          "oklch(0.7214 0.0591 222.82)",
+          "oklch(0.8357 0.0591 222.82)",
+          "oklch(0.9500 0.0591 222.82)"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(0.1482 0.0055 247.80)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0055 247.80)",
+          "oklch(0.2643 0.0055 247.80)",
+          "oklch(0.3786 0.0055 247.80)",
+          "oklch(0.4929 0.0055 247.80)",
+          "oklch(0.6071 0.0055 247.80)",
+          "oklch(0.7214 0.0055 247.80)",
+          "oklch(0.8357 0.0055 247.80)",
+          "oklch(0.9500 0.0055 247.80)"
+        ]
+      },
+      "p": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "oklch(0.1848 0.0078 248.25)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0078 248.25)",
+          "oklch(0.2643 0.0078 248.25)",
+          "oklch(0.3786 0.0078 248.25)",
+          "oklch(0.4929 0.0078 248.25)",
+          "oklch(0.6071 0.0078 248.25)",
+          "oklch(0.7214 0.0078 248.25)",
+          "oklch(0.8357 0.0078 248.25)",
+          "oklch(0.9500 0.0078 248.25)"
+        ]
+      },
+      "f": {
+        "role": "neutral",
+        "displayName": "Off-white",
+        "canonical": "oklch(0.9624 0.0042 236.50)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0042 236.50)",
+          "oklch(0.2643 0.0042 236.50)",
+          "oklch(0.3786 0.0042 236.50)",
+          "oklch(0.4929 0.0042 236.50)",
+          "oklch(0.6071 0.0042 236.50)",
+          "oklch(0.7214 0.0042 236.50)",
+          "oklch(0.8357 0.0042 236.50)",
+          "oklch(0.9500 0.0042 236.50)"
+        ]
+      },
+      "mid": {
+        "role": "neutral",
+        "displayName": "Steel",
+        "canonical": "oklch(0.7716 0.0152 244.77)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0152 244.77)",
+          "oklch(0.2643 0.0152 244.77)",
+          "oklch(0.3786 0.0152 244.77)",
+          "oklch(0.4929 0.0152 244.77)",
+          "oklch(0.6071 0.0152 244.77)",
+          "oklch(0.7214 0.0152 244.77)",
+          "oklch(0.8357 0.0152 244.77)",
+          "oklch(0.9500 0.0152 244.77)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted steel",
+        "canonical": "oklch(0.6905 0.0164 241.88)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0164 241.88)",
+          "oklch(0.2643 0.0164 241.88)",
+          "oklch(0.3786 0.0164 241.88)",
+          "oklch(0.4929 0.0164 241.88)",
+          "oklch(0.6071 0.0164 241.88)",
+          "oklch(0.7214 0.0164 241.88)",
+          "oklch(0.8357 0.0164 241.88)",
+          "oklch(0.9500 0.0164 241.88)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Separator",
+        "canonical": "oklch(0.2979 0.0101 242.02)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0101 242.02)",
+          "oklch(0.2643 0.0101 242.02)",
+          "oklch(0.3786 0.0101 242.02)",
+          "oklch(0.4929 0.0101 242.02)",
+          "oklch(0.6071 0.0101 242.02)",
+          "oklch(0.7214 0.0101 242.02)",
+          "oklch(0.8357 0.0101 242.02)",
+          "oklch(0.9500 0.0101 242.02)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Outline",
+        "canonical": "oklch(0.3892 0.0146 240.27)",
+        "tonalRamp": [
+          "oklch(0.1500 0.0146 240.27)",
+          "oklch(0.2643 0.0146 240.27)",
+          "oklch(0.3786 0.0146 240.27)",
+          "oklch(0.4929 0.0146 240.27)",
+          "oklch(0.6071 0.0146 240.27)",
+          "oklch(0.7214 0.0146 240.27)",
+          "oklch(0.8357 0.0146 240.27)",
+          "oklch(0.9500 0.0146 240.27)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "Body",
+        "purpose": "Project and assembly text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Equipment, status and measurements."
+      }
+    },
+    "shadows": [
+      {
+        "name": "model",
+        "value": "2px 17px 9px #0008",
+        "purpose": "Rendered model only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "model",
+        "value": "filter .25s ease-out",
+        "purpose": "Preview hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1030px"
+      },
+      {
+        "name": "stack",
+        "value": "810px"
+      },
+      {
+        "name": "small",
+        "value": "370px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button Primary",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "New project",
+      "html": "<button class=\"ds-button-primary\">New project</button>",
+      "css": ".ds-button-primary{border:0;color:var(--f,#f0f3f5);font:13px Helvetica,sans-serif;border-radius:2px;background:#e6ebef;color:#0a0d10;padding:0 15px;min-height:39px}.ds-button-primary:hover{background:#fff}.ds-button-primary:focus-visible{outline:2px solid var(--ice,#a0d3e6);outline-offset:3px}"
+    },
+    {
+      "name": "Button Secondary",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Edit details",
+      "html": "<button class=\"ds-button-secondary\">Edit details</button>",
+      "css": ".ds-button-secondary{border:0;color:var(--f,#f0f3f5);font:13px Helvetica,sans-serif;border-radius:2px;background:#21262a;padding:0 15px;min-height:39px}.ds-button-secondary:hover{background:#30383d}.ds-button-secondary:focus-visible{outline:2px solid var(--ice,#a0d3e6);outline-offset:3px}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Collection field",
+      "html": "<input class=\"ds-input\">",
+      "css": ".ds-input{border:0;color:var(--f,#f0f3f5);font:13px Helvetica,sans-serif;border-radius:2px;background:#0d1013;padding:9px;border:1px solid var(--rule,#3e464c)}.ds-input:hover{border-color:#a0d3e6}.ds-input:focus-visible{outline:2px solid var(--ice,#a0d3e6);outline-offset:3px}"
+    },
+    {
+      "name": "Nav",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Projects",
+      "html": "<button class=\"ds-nav\">Projects</button>",
+      "css": ".ds-nav{border:0;color:var(--f,#f0f3f5);font:13px Helvetica,sans-serif;border-radius:2px;background:transparent;border-bottom:1px solid currentColor;height:70px}.ds-nav:hover{color:#a0d3e6}.ds-nav:focus-visible{outline:2px solid var(--ice,#a0d3e6);outline-offset:3px}"
+    },
+    {
+      "name": "Filter",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "PETG",
+      "html": "<button class=\"ds-filter\">PETG</button>",
+      "css": ".ds-filter{border:0;color:var(--f,#f0f3f5);font:13px Helvetica,sans-serif;border-radius:2px;background:#1e2529;padding:5px 9px;border-radius:0}.ds-filter:hover{color:#a0d3e6}.ds-filter:focus-visible{outline:2px solid var(--ice,#a0d3e6);outline-offset:3px}"
+    },
+    {
+      "name": "Ticket",
+      "kind": "card",
+      "refersTo": "ticket",
+      "description": "MagSafe 3 dock",
+      "html": "<button class=\"ds-ticket\">MagSafe 3 dock</button>",
+      "css": ".ds-ticket{border:0;color:var(--f,#f0f3f5);font:13px Helvetica,sans-serif;border-radius:2px;border-radius:0;background:#121619;padding:15px;border-top:1px solid #3e464c;cursor:grab}.ds-ticket:hover{color:#a0d3e6}.ds-ticket:focus-visible{outline:2px solid var(--ice,#a0d3e6);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Project index",
+    "overview": "The engineering catalogue is dark, minimal and unbranded. Large model previews share the page with compact controls for filtering and ordering projects.\n\nThin rules separate the tools, project details and next action. Each preview distinguishes a CAD model from an illustration.",
+    "keyCharacteristics": [
+      "Restrained monochrome typography",
+      "Registration marks around the model",
+      "Visible controls for ordering and filtering"
+    ],
+    "rules": [
+      {
+        "name": "The flat surface rule",
+        "body": "Reserve cast shadows for the rendered object. Separate controls and records with tone and hairline rules.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Keep project organisation accessible on mobile.",
+      "Pair status colour with text."
+    ],
+    "donts": [
+      "Avoid logos and decorative orange accents.",
+      "Avoid boxed panels around the full project entry."
+    ]
+  }
+}
