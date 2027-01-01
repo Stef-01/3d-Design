@@ -1,0 +1,11 @@
+0_face_test.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 92 x 79 x 73 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 2 parts, 799,336 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: 19.5 cm2 of steep overhang, sliced with supports
+PASS    4. Strong at its weak point: 3 N along z: weakest 1 mm in, 3.6 MPa, 3.9x margin
+PASS    5. Stays up on the moving bed: 21 mm tall on a 6 mm base with its supports, bed slows to 7.3 m/s2 up there, 38 g
+PASS    6. Colour, time and waste: 2 h 51 min, 38 g, 459 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.16mm High Quality @BBL A2L, Bambu PLA Matte @BBL A2L 0.4 nozzle
+(51 s, report in ck/0_face_test)

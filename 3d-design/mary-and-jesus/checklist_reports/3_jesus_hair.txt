@@ -1,0 +1,11 @@
+3_jesus_hair.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 41 x 38 x 45 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 1 part, 694,006 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: 3.0 cm2 of steep overhang, sliced with supports
+PASS    4. Strong at its weak point: 3 N along z: weakest 2 mm in, 0.4 MPa, 31.7x margin
+PASS    5. Stays up on the moving bed: 45 mm tall on a 38 mm base with its supports, bed slows to 6.6 m/s2 up there, 13 g
+PASS    6. Colour, time and waste: 1 h 24 min, 13 g, 281 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.16mm High Quality @BBL A2L, Bambu PLA Matte @BBL A2L 0.4 nozzle
+(31 s, report in ck/3_jesus_hair)

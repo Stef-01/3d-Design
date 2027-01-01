@@ -1,0 +1,11 @@
+4_gown.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 65 x 70 x 110 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 1 part, 194,834 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: 11.2 cm2 of steep overhang, sliced with supports
+PASS    4. Strong at its weak point: 10 N along z: weakest 6 mm in, 2.1 MPa, 6.7x margin
+PASS    5. Stays up on the moving bed: 110 mm tall on a 50 mm base with its supports, bed slows to 4.6 m/s2 up there, 59 g
+PASS    6. Colour, time and waste: 3 h 36 min, 59 g, 687 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.16mm Standard @BBL A2L, Bambu PLA Matte @BBL A2L 0.4 nozzle
+(51 s, report in ck/4_gown)

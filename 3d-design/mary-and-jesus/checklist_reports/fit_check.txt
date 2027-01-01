@@ -1,0 +1,23 @@
+Each step of the guide, in order: the part is slid out along its path and measured against every part already there. Worked out in the model, nothing printed.
+feet R clear all the way
+feet L clear all the way
+jesus hand clear all the way
+jesus head clear all the way
+jesus hair clear all the way
+dress lower 
+     rust_lower on blue_lower (mm out, mm3, mean depth mm) [(30, 2.6, 0.058), (45, 2.5, 0.059), (60, 2.5, 0.059)]
+dress upper 
+     rust_upper on blue_upper (mm out, mm3, mean depth mm) [(2, 0.1, 0.032), (3, 0.4, 0.05), (5, 0.9, 0.066), (8, 2.5, 0.072), (12, 2.5, 0.063), (20, 3.9, 0.071), (30, 3.8, 0.065), (45, 3.2, 0.062), (60, 3.2, 0.062)]
+     rust_upper on blue_lower (mm out, mm3, mean depth mm) [(20, 0.5, 0.061), (30, 0.6, 0.056), (45, 0.6, 0.056), (60, 0.6, 0.056)]
+base clear all the way
+scarf 
+     gold on rust_upper (mm out, mm3, mean depth mm) [(3, 0.1, 0.053)]
+     gold on blue_upper (mm out, mm3, mean depth mm) [(8, 0.2, 0.067), (12, 0.1, 0.054), (20, 0.1, 0.061)]
+mary hair clear all the way
+mary face 
+     mary_face on mary_hair (mm out, mm3, mean depth mm) [(0.5, 0.1, 0.015), (1, 0.1, 0.015), (2, 0.1, 0.015), (3, 0.1, 0.015)]
+child 
+     gown on rust_upper (mm out, mm3, mean depth mm) [(2, 0.1, 0.061), (3, 0.1, 0.056), (5, 0.2, 0.053), (8, 0.1, 0.017), (12, 0.1, 0.023), (20, 0.1, 0.034), (30, 0.1, 0.033)]
+     gown on blue_upper (mm out, mm3, mean depth mm) [(5, 0.1, 0.065)]
+mary right hand clear all the way
+mary left hand clear all the way
