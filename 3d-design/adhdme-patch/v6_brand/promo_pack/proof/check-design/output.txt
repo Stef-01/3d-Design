@@ -1,8 +1,8 @@
-$ python /mnt/project-files/skills/3d-design/check_all.py /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/check-design/plates ADHDme_PROMO_PACK_custard_lilac_A2L.3mf -- --colours '#FFFFBA,#AE96D4,#482960,#5E43B7'
+$ python /mnt/project-files/skills/3d-design/check_all.py /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/check-design/plates ADHDme_PROMO_PACK_custard_lilac_A2L.3mf -- --colours '#FFFFBA,#CAA7DD,#482960,#6A50A3'
 
 ADHDme_PROMO_PACK_custard_lilac_A2L.3mf plate 1: 7 pass, 0 fail, 2 not run
 ADHDme_PROMO_PACK_custard_lilac_A2L.3mf plate 3: 7 pass, 0 fail, 2 not run
 ADHDme_PROMO_PACK_custard_lilac_A2L.3mf plate 2: 7 pass, 0 fail, 2 not run
 3 plates checked: 3 with no failed line, 0 with at least one. 6.6 h and 255 g in all.
 
-[exit 0, 181 s]
+[exit 0, 165 s]

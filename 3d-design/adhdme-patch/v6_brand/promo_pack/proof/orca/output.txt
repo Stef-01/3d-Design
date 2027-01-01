@@ -1,7 +1,8 @@
-$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py ADHDme_PROMO_PACK_custard_lilac_A2L.3mf /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca; grep -s error_string /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca/result.json
+$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py ADHDme_PROMO_PACK_custard_lilac_A2L.3mf /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca 0; grep -s error_string /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca/result.json
 
-; model printing time: 53m 37s; total estimated time: 1h 0m 30s
-; filament used [g] = 17.40, 7.81, 2.53, 0.45
+plate_1.gcode: ; model printing time: 53m 29s; total estimated time: 1h 0m 22s ; filament used [g] = 17.22, 7.76, 2.30, 0.71
+plate_2.gcode: ; model printing time: 2h 53m 17s; total estimated time: 3h 0m 11s ; filament used [g] = 54.77, 48.71, 7.70, 1.77
+plate_3.gcode: ; model printing time: 2h 35m 16s; total estimated time: 2h 42m 10s ; filament used [g] = 53.64, 49.39, 10.37, 1.45
 	"error_string": "Success.",
 
-[exit 0, 9 s]
+[exit 0, 33 s]

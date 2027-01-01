@@ -70,18 +70,18 @@
    "result": "pass",
    "note": "",
    "proof": "proof/check-design/output.txt",
-   "at": "2026-12-28 06:13",
+   "at": "2027-01-01 10:55",
    "inputs": {
-    "plate": "5eff863b4252"
+    "plate": "593dfbdf1a54"
    }
   },
   "orca": {
    "result": "pass",
    "note": "+2% hours against Bambu Studio",
    "proof": "proof/orca/output.txt",
-   "at": "2026-12-28 06:13",
+   "at": "2027-01-01 10:55",
    "inputs": {
-    "plate": "5eff863b4252"
+    "plate": "593dfbdf1a54"
    }
   },
   "likeness": {
