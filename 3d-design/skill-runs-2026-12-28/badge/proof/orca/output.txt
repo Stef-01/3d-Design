@@ -1,0 +1,8 @@
+$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py plate.3mf /root/work/sr/badge/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /root/work/sr/badge/proof/orca/orca.3mf /root/work/sr/badge/proof/orca/orca; grep -s error_string /root/work/sr/badge/proof/orca/orca/result.json
+
+run found error, return -17, exit...
+	"error_string": "The selected printer is not compatible with the process preset in the 3mf.",
+grep: plate_1.gcode: No such file or directory
+grep: plate_1.gcode: No such file or directory
+
+[exit 0, 1 s]

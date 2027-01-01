@@ -1,0 +1,92 @@
+$ env PRINT3D_JOBS=/root/work/sr/figure/proof/likeness print3d measure job scale front ref.png --ref 382.8 --points 50,560,1726,560 --look=-y --up +z && env PRINT3D_JOBS=/root/work/sr/figure/proof/likeness print3d measure job outline front --mask mask.png && env PRINT3D_JOBS=/root/work/sr/figure/proof/likeness print3d likeness job --mesh dog_up.stl
+
+{
+  "saved": "/root/work/sr/figure/proof/likeness/job/spec.json",
+  "entry": {
+    "photo": "/root/work/sr/figure/ref.png",
+    "look": "-y",
+    "up": "+z",
+    "scale": {
+      "ref": "382.8",
+      "ref_mm": 382.8,
+      "ref_tolerance_mm": 0.0,
+      "points": [
+        [
+          50.0,
+          560.0
+        ],
+        [
+          1726.0,
+          560.0
+        ]
+      ],
+      "ref_px": 1676.0,
+      "mm_per_px": 0.22840095465393795
+    },
+    "assumes": "The reference lies in the same plane as what is measured, and the photo is taken square-on from a distance.",
+    "mask": "/root/work/sr/figure/mask.png"
+  }
+}
+{
+  "saved": "/root/work/sr/figure/proof/likeness/job/spec.json",
+  "entry": {
+    "photo": "/root/work/sr/figure/ref.png",
+    "look": "-y",
+    "up": "+z",
+    "scale": {
+      "ref": "382.8",
+      "ref_mm": 382.8,
+      "ref_tolerance_mm": 0.0,
+      "points": [
+        [
+          50.0,
+          560.0
+        ],
+        [
+          1726.0,
+          560.0
+        ]
+      ],
+      "ref_px": 1676.0,
+      "mm_per_px": 0.22840095465393795
+    },
+    "assumes": "The reference lies in the same plane as what is measured, and the photo is taken square-on from a distance.",
+    "mask": "/root/work/sr/figure/mask.png"
+  }
+}
+{
+  "likeness": [
+    {
+      "view": "front",
+      "look": "-y",
+      "up": "+z",
+      "iou": 0.909,
+      "shape_iou": 0.914,
+      "photo_mm": [
+        383.8,
+        158.81
+      ],
+      "model_mm": [
+        383.61,
+        159.02
+      ],
+      "tolerance_mm": [
+        2.91,
+        2.34
+      ],
+      "tilt_deg": 0.0,
+      "overlay": "/root/work/sr/figure/proof/likeness/job/likeness/front.png"
+    }
+  ],
+  "advice": [
+    {
+      "code": "likeness",
+      "severity": "note",
+      "message": "front view: the model covers the photo's outline 91% (91% on shape alone). Photo 383.8 x 158.8 mm, model 383.6 x 159.0 mm.",
+      "fix": "Matches the photo.",
+      "part": null
+    }
+  ]
+}
+
+[exit 0, 3 s]

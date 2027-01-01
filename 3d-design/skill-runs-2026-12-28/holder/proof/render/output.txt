@@ -1,0 +1,8 @@
+$ cad run ren.py
+
+05:48:24 | INFO: Data are loaded, start creating Blender stuff
+05:48:24 | INFO: Blender create Mesh node strap
+05:48:24 | INFO: glTF import finished in 0.00s
+00:02.128  render           | Saved: '/root/work/sr/holder/out/hero.png'
+
+[exit 0, 3 s]

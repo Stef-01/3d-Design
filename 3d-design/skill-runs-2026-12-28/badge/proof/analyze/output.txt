@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py hang_bone_1.stl --printer A2L --material PLA
+
+🔍 hang_bone_1.stl: A2L, PLA
+Size 42.59 x 82 x 3.4 mm · 8.52 cm3 · 16,364 triangles · 1 body
+Score 8.3/10 (overhangs -1.5; wall_thickness -0.2)
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+⚠️ Overhangs: 7.7 % of the surface (4.9 cm2) overhangs more than 45 deg from vertical. Probably needs supports (tree supports work well).
+✅ Wall thickness: 0.9 % of the surface is thinner than 0.9 mm (thinnest 0.01 mm, 95 % at least 2.8 mm). A small share, typically sharp edges or tips.
+✅ Bed contact: 2101 mm2 lies flat on the plate (60.1 % of the footprint).
+✅ Material: PLA suits the A2L.
+
+Settings: layer height 0.20 mm · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 190-240 C · bed temp 55 C · supports needed for the overhangs
+
+➡️ Use this file: hang_bone_1.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 6 s]

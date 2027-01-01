@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/check_all.py /root/work/sr/figure/proof/check-design/plates plate.3mf -- 
+
+plate.3mf: 5 pass, 2 fail, 2 not run
+1 plates checked: 0 with no failed line, 1 with at least one. 11.7 h and 193 g in all.
+
+[exit 1, 54 s]

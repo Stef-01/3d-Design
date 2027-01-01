@@ -1,0 +1,125 @@
+{
+ "file": "plate.3mf",
+ "plate": 0,
+ "material": "PLA",
+ "lines": [
+  {
+   "n": 1,
+   "name": "Fits the A2L",
+   "status": "PASS",
+   "text": "304 x 294 x 42 mm on 330 x 320 x 325",
+   "tool": "Bambu A2L preset, shapely"
+  },
+  {
+   "n": 2,
+   "name": "Closed mesh",
+   "status": "PASS",
+   "text": "1 part, 385,494 faces, closed, no parts overlapping",
+   "tool": "trimesh, PyMeshLab, manifold3d, lib3mf"
+  },
+  {
+   "n": 3,
+   "name": "Walls and overhangs",
+   "status": "FAIL",
+   "text": "Bambu Studio warns: an overhang that its supports cannot reach. Open the preview to see where; 102.2 cm2 of steep overhang, sliced with supports",
+   "tool": "shapely, Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 4,
+   "name": "Strong at its weak point",
+   "status": "PASS",
+   "text": "10 N along z: weakest 2 mm in, 0.3 MPa, 44.1x margin (assumed knock at the top: give the real load with --load)",
+   "tool": "beam sections, 4 walls + 30% infill"
+  },
+  {
+   "n": 5,
+   "name": "Stays up on the moving bed",
+   "status": "PASS",
+   "text": "42 mm tall on a 169 mm base with its supports, bed slows to 6.7 m/s2 up there, 193 g",
+   "tool": "Bambu A2L preset, height rule"
+  },
+  {
+   "n": 6,
+   "name": "Colour, time and waste",
+   "status": "PASS",
+   "text": "11 h 40 min, 193 g, 208 layers",
+   "tool": "Bambu Studio 02.09.02.65"
+  },
+  {
+   "n": 7,
+   "name": "Looks right (person)",
+   "status": "NOT RUN",
+   "text": "open look.png, judge it, then rerun with --looked [no picture: skipped]",
+   "tool": "Blender Cycles picture + a person"
+  },
+  {
+   "n": 8,
+   "name": "Test piece printed (person)",
+   "status": "NOT RUN",
+   "text": "make a small piece of the riskiest joint, clip or letter and pass it with --test-piece",
+   "tool": "a real print"
+  },
+  {
+   "n": 9,
+   "name": "Saved for the A2L",
+   "status": "FAIL",
+   "text": "the file names another printer: print_compatible_printers = Bambu Lab A1 0.4 nozzle. Build it again from the A2L template",
+   "tool": "the file's own settings"
+  }
+ ],
+ "notes": [],
+ "slice": {
+  "seconds": 42030.11328125,
+  "grams": 193.3450469970703,
+  "changes": 0,
+  "layers": 208,
+  "swap_layers": 0,
+  "wasted_g": 0.0,
+  "minutes": {
+   "Bridge": 6.7,
+   "Custom": 6.7,
+   "Gap infill": 2.2,
+   "Inner wall": 63.1,
+   "Internal solid infill": 38.9,
+   "Outer wall": 39.1,
+   "Overhang wall": 28.1,
+   "Sparse infill": 304.0,
+   "Support": 89.1,
+   "Support interface": 11.6,
+   "Top surface": 10.3,
+   "Travel": 100.4
+  },
+  "alerts": [
+   "an overhang that its supports cannot reach"
+  ],
+  "ok": true,
+  "by": "Bambu Studio"
+ },
+ "one_colour": {
+  "seconds": 42030.11328125,
+  "grams": 193.3450469970703,
+  "changes": 0,
+  "layers": 208,
+  "swap_layers": 0,
+  "wasted_g": 0.0,
+  "minutes": {
+   "Bridge": 6.7,
+   "Custom": 6.7,
+   "Gap infill": 2.2,
+   "Inner wall": 63.1,
+   "Internal solid infill": 38.9,
+   "Outer wall": 39.1,
+   "Overhang wall": 28.1,
+   "Sparse infill": 304.0,
+   "Support": 89.1,
+   "Support interface": 11.6,
+   "Top surface": 10.3,
+   "Travel": 100.4
+  },
+  "alerts": [
+   "an overhang that its supports cannot reach"
+  ],
+  "ok": true,
+  "by": "Bambu Studio"
+ }
+}

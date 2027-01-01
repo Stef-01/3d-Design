@@ -1,0 +1,9 @@
+$ node /mnt/project-files/skills/3d-design/_check/texture_stl.mjs strap.stl tex.png /root/work/sr/holder/proof/bumpmesh/textured.stl --tile 8 --depth 0.3 --mode 6 --keep-top 1
+
+{"triangles":89772,"repair":{"beforeSlivers":7,"open":0,"nonManifold":0,"slivers":0,"tris":89772}}
+(node:16659) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///opt/3d/bumpmesh/js/exportPipeline.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /opt/3d/bumpmesh/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[exit 0, 1 s]

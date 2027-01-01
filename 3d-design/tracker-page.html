@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D design tracker</title>
+<meta name="claude:search" content="A tracker for 3D printing designs, from first idea to printed part. Designs sit on a status board (Idea, Designing, Ready to print, Printing, Printed) and can also be browsed as a picture gallery or a list. Each design keeps its filament, nozzle, layer height, file location, preview image, notes and a log of every print attempt. Works like a Kanban board or Trello for 3D prints.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f2ed,#131315);--col:light-dark(#e9e6df,#1b1b1e);--panel:light-dark(#fff,#222226);
+--ink:light-dark(#18181b,#f1eee8);--mute:light-dark(#5c5a55,#aaa69e);--line:light-dark(#dcd8cf,#313136);
+--acc:light-dark(#c63d17,#ff7a50);--onacc:light-dark(#fff,#1d0c05);--band:light-dark(#c63d17,#9e300f);
+--bad:light-dark(#b42318,#ff8a80);--ok:light-dark(#1d7a4f,#6fd3a1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+::selection{background:color-mix(in srgb,var(--acc) 30%,transparent)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header{background:var(--band);color:#fff;padding:18px max(4vw,16px) 0}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:1400px;margin:auto}
+h1{font-size:34px;line-height:1.05;margin:0;font-weight:700;letter-spacing:-.02em}
+.acts{display:flex;gap:8px;flex-wrap:wrap;flex:1 1 320px;justify-content:flex-end}
+#q{flex:1 1 180px;max-width:320px;height:44px;border-radius:10px;border:1px solid rgb(255 255 255/.35);background:rgb(255 255 255/.14);color:#fff;padding:0 14px;font-size:16px}
+#q::placeholder{color:rgb(255 255 255/.8)}
+#q:focus-visible{outline-color:#fff}
+.btn{height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn:hover{border-color:var(--mute)}
+.btn:disabled{opacity:.55;cursor:default}
+.pri{background:var(--acc);color:var(--onacc);border-color:transparent}
+.pri:hover{filter:brightness(1.08);border-color:transparent}
+header .pri{background:#fff;color:#18181b}
+header .btn:focus-visible{outline-color:#fff}
+.danger{color:var(--bad)}
+nav{display:flex;gap:4px;max-width:1400px;margin:14px auto 0}
+nav a{color:#fff;text-decoration:none;padding:10px 14px 12px;font-weight:600;opacity:.8;border-bottom:3px solid transparent}
+nav a[aria-current=page]{opacity:1;border-color:#fff}
+nav a:focus-visible{outline-color:#fff}
+main{padding:16px max(4vw,16px) 40px;max-width:calc(1400px + 8vw);margin:auto}
+.note{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:var(--col);color:var(--mute)}
+.note:empty{display:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chips button{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;align-items:start}
+.col{background:var(--col);border-radius:14px;padding:10px;scroll-snap-align:start;min-height:55vh;border:2px solid transparent;transition:border-color .15s}
+.col.over{border-color:var(--acc)}
+.col h2{font-size:15px;font-weight:600;margin:2px 4px 10px;display:flex;align-items:center;gap:8px}
+.col h2 span{margin-left:auto;color:var(--mute);font-weight:500}
+i.dot{width:9px;height:9px;border-radius:50%;background:var(--c);display:inline-block;flex:none}
+.cards{display:grid;gap:8px}
+.card{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0;cursor:pointer;overflow:hidden;box-shadow:0 1px 2px rgb(0 0 0/.06);transition:transform .15s,box-shadow .15s}
+.card:hover{box-shadow:0 4px 14px rgb(0 0 0/.1);transform:translateY(-1px)}
+.card.drag{opacity:.5}
+.card img,.card .ph{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--col)}
+.card .ph{display:grid;place-items:center;color:var(--mute)}
+.card .ph svg{width:38%;height:auto}
+.cb{padding:10px 12px 12px;display:grid;gap:4px}
+.cb b{font-weight:600;line-height:1.3}
+.cb small{color:var(--mute);font-size:14px}
+.cb .row{display:flex;gap:10px;flex-wrap:wrap;color:var(--mute);font-size:13px}
+.add{width:100%;height:44px;margin-top:8px;border:1px dashed var(--line);border-radius:10px;background:none;color:var(--mute);cursor:pointer;font-weight:500}
+.add:hover{color:var(--ink);border-color:var(--mute)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:14px}
+.gal .st{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--col)}
+tbody tr:last-child td{border-bottom:0}
+td .lk{background:none;border:0;padding:0;font-weight:600;cursor:pointer;text-align:left}
+.empty{text-align:center;padding:56px 16px;color:var(--mute)}
+.empty svg{width:96px;height:auto;color:var(--acc);margin-bottom:12px}
+.empty h2{color:var(--ink);font-size:22px;margin:0 0 6px}
+.empty p{margin:0 auto 18px;max-width:42ch}
+.sk{height:120px;border-radius:12px;background:var(--panel);opacity:.6;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(580px,100%);max-width:100%;height:100%;max-height:100%;margin:0 0 0 auto;box-shadow:-10px 0 40px rgb(0 0 0/.25)}
+dialog::backdrop{background:rgb(0 0 0/.4)}
+dialog form{display:flex;flex-direction:column;height:100%}
+.dh{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+.dh h2{font-size:18px;margin:0;flex:1}
+.x{width:44px;height:44px;border:0;background:none;border-radius:10px;cursor:pointer;display:grid;place-items:center}
+.x:hover{background:var(--col)}
+.db{flex:1;overflow-y:auto;padding:16px;display:grid;gap:22px;align-content:start}
+.df{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--line);background:var(--panel);flex-wrap:wrap;align-items:center}
+.df .sp{flex:1}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:12px}
+legend{font-weight:600;font-size:15px;margin-bottom:10px;padding:0}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+input:not([type=radio]):not([type=file]),select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:8px 12px;font-size:16px;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{display:block}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font-size:15px}
+.seg input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
+.err{color:var(--bad);font-size:14px;margin:0}
+.err:empty{display:none}
+.img{display:grid;gap:8px}
+.img img{width:100%;max-height:260px;object-fit:contain;border-radius:12px;background:var(--col)}
+.img .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.file{position:relative;overflow:hidden}
+.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.log{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.log li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:1fr auto;gap:2px 10px}
+.log li p{margin:0;grid-column:1;font-size:15px}
+.log li .x{grid-row:1/span 3;grid-column:2;width:40px;height:40px}
+.res{font-size:13px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-left:6px}
+.Success{color:var(--ok)}.Failed{color:var(--bad)}.Partial{color:light-dark(#9a5b00,#f5b860)}
+.muted{color:var(--mute);font-size:14px;margin:0}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:12px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 30px rgb(0 0 0/.3);max-width:calc(100% - 32px);z-index:10}
+#toast[hidden]{display:none}
+#toast button{height:40px;border:0;border-radius:8px;padding:0 12px;background:transparent;color:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){h1{font-size:28px}.board{grid-auto-columns:86%}.g2{grid-template-columns:minmax(0,1fr)}dialog{width:100%}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}.stack tr{border-bottom:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>3D designs</h1>
+    <div class="acts">
+      <input id="q" type="search" placeholder="Search designs" aria-label="Search designs" autocomplete="off">
+      <button class="btn pri" id="new" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New design</button>
+    </div>
+  </div>
+  <nav aria-label="Views">
+    <a href="#board" data-v="board">Board</a>
+    <a href="#gallery" data-v="gallery">Gallery</a>
+    <a href="#list" data-v="list">List</a>
+  </nav>
+</header>
+<main>
+  <p class="note" id="note" role="status"></p>
+  <div class="chips" id="chips" hidden>
+    <button type="button" data-f="active" aria-pressed="true">In progress</button>
+    <button type="button" data-f="printed" aria-pressed="false">Printed</button>
+    <button type="button" data-f="all" aria-pressed="false">All</button>
+    <button type="button" data-f="archived" aria-pressed="false">Archived</button>
+  </div>
+  <div id="views"><div class="board"><section class="col"><div class="sk"></div></section><section class="col"><div class="sk"></div></section><section class="col"><div class="sk"></div></section></div></div>
+</main>
+
+<dialog id="ed" aria-labelledby="ed-t">
+  <form id="form" novalidate>
+    <div class="dh">
+      <h2 id="ed-t">Design</h2>
+      <button class="x" type="button" id="close" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="db">
+      <fieldset>
+        <label>Name<input id="f-name" required placeholder="e.g. Phone stand"></label>
+        <p class="err" id="name-err"></p>
+        <div><span class="muted">Status</span><div class="seg" id="f-status" role="radiogroup" aria-label="Status" style="margin-top:6px"></div></div>
+        <div class="g2">
+          <label>Source<select id="f-source"><option value="">Not set</option><option>Uploaded</option><option>Made by Claude</option><option>Downloaded</option><option>Remixed</option></select></label>
+          <label>Version<input id="f-version" placeholder="e.g. v2"></label>
+        </div>
+        <label>File location<input id="f-file" placeholder="Folder path or file name"></label>
+        <label>Link<input id="f-link" type="url" placeholder="https://"></label>
+      </fieldset>
+      <fieldset>
+        <legend>Preview image</legend>
+        <div class="img">
+          <img id="f-prev" alt="Preview of this design" hidden>
+          <div class="row">
+            <span class="btn file"><span id="img-lbl">Add image</span><input id="f-img" type="file" accept="image/*" aria-label="Choose a preview image"></span>
+            <button class="btn" type="button" id="img-rm" hidden>Remove image</button>
+            <span class="muted" id="img-msg" role="status"></span>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Print settings</legend>
+        <label>Printer<input id="f-printer" list="printers" placeholder="Bambu Lab X2D"></label>
+        <datalist id="printers"><option value="Bambu Lab X2D"></option></datalist>
+        <div class="g2">
+          <label>Filament<input id="f-filament" list="fils" placeholder="e.g. PLA Basic"></label>
+          <label>Colour<input id="f-colour" placeholder="e.g. Matte black"></label>
+          <label>Nozzle<select id="f-nozzle"><option value="">Not set</option><option value="0.2">0.2 mm</option><option value="0.4">0.4 mm</option><option value="0.6">0.6 mm</option><option value="0.8">0.8 mm</option></select></label>
+          <label>Layer height (mm)<input id="f-layer" type="number" inputmode="decimal" step="0.02" min="0" placeholder="0.20"></label>
+          <label>Est. print time<input id="f-time" placeholder="e.g. 4h 30m"></label>
+          <label>Est. filament (g)<input id="f-grams" type="number" inputmode="numeric" min="0" step="1" placeholder="e.g. 85"></label>
+        </div>
+        <datalist id="fils"><option value="PLA Basic"></option><option value="PLA Matte"></option><option value="PETG HF"></option><option value="TPU 95A"></option><option value="ABS"></option><option value="ASA"></option><option value="PLA Silk"></option></datalist>
+      </fieldset>
+      <fieldset>
+        <legend>Dates</legend>
+        <div class="g2">
+          <label>Started<input id="f-started" type="date"></label>
+          <label>Printed<input id="f-printed" type="date"></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Notes and lessons</legend>
+        <label><span class="muted">What to change next time, what worked</span><textarea id="f-notes"></textarea></label>
+      </fieldset>
+      <fieldset>
+        <legend>Print log</legend>
+        <p class="muted" id="log-new">Save this design to start logging prints.</p>
+        <ul class="log" id="log"></ul>
+        <div id="log-add" class="g2">
+          <label>Date<input id="p-date" type="date"></label>
+          <label>Result<select id="p-result"><option>Success</option><option>Partial</option><option>Failed</option></select></label>
+          <label style="grid-column:1/-1">Settings used<input id="p-set" placeholder="e.g. PLA Matte, 0.4 nozzle, 0.16 mm, tree supports"></label>
+          <label style="grid-column:1/-1">What happened<input id="p-notes" placeholder="e.g. Ears drooped, add supports"></label>
+          <div style="grid-column:1/-1"><button class="btn" type="button" id="p-add">Log this print</button> <span class="err" id="p-err"></span></div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="df">
+      <button class="btn danger" type="button" id="del">Delete</button>
+      <span class="sp"></span>
+      <span class="err" id="save-err" role="alert"></span>
+      <button class="btn" type="button" id="cancel">Cancel</button>
+      <button class="btn pri" type="submit" id="save">Save</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" hidden role="status"><span id="t-msg"></span><button type="button" id="t-undo">Undo</button></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const ST=["Idea","Designing","Ready to print","Printing","Printed","Archived"];
+const BOARD=ST.slice(0,5);
+const CLR={"Idea":"#8f8a80","Designing":"#3a6ff7","Ready to print":"#c98a12","Printing":"#e8461e","Printed":"#1d9a5f","Archived":"#9a9a9a"};
+const ICON='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true"><path d="M14 46h36l-4 8H18z"/><path d="M16 38h32l-2 8H18z"/><path d="M18 30h28l-2 8H20z"/><path d="M21 22h22l-2 8H23z"/><path d="M32 6v10M27 12l5 5 5-5"/></svg>';
+const FIELDS=["name","source","version","file","link","printer","filament","colour","nozzle","layer","time","grams","started","printed","notes"];
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+const fmt=s=>{if(!s||!/^\d{4}-\d\d-\d\d$/.test(s))return"";const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"})};
+const imgSrc=id=>"/_blob/"+encodeURIComponent(id);
+const nid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+
+let db=null,assets=null,designs=[],prints=[],gotD=false,gotP=false,dbState="loading",view="board",q="",filter="active",cur=null,pendingOpen=null,draftImg=null,toastT=0,delArm=0;
+
+const note=$("#note"),views=$("#views"),ed=$("#ed"),form=$("#form");
+
+/* status chips in editor */
+$("#f-status").innerHTML=ST.map((s,i)=>`<label><input type="radio" name="status" id="st-${i}" value="${esc(s)}"><span><i class="dot" style="--c:${CLR[s]}"></i>${esc(s)}</span></label>`).join("");
+
+const match=d=>{if(!q)return true;const t=[d.name,d.notes,d.filament,d.colour,d.file,d.printer,d.version].join(" ").toLowerCase();return q.split(/\s+/).every(w=>t.includes(w))};
+const byNew=(a,b)=>(b.updatedAt||0)-(a.updatedAt||0);
+const pc=id=>prints.filter(p=>p.designId===id).length;
+const meta=d=>[d.filament,d.colour].filter(Boolean).join(" · ");
+const thumb=(d,always)=>d.imageId?`<img src="${esc(imgSrc(d.imageId))}" alt="" loading="lazy">`:(always?`<span class="ph">${ICON}</span>`:"");
+const card=(d,always)=>{const n=pc(d.id);const bits=[d.version&&esc(d.version),n?`${n} print${n>1?"s":""}`:"",d.nozzle?esc(d.nozzle)+" mm":""].filter(Boolean);
+ return `<button class="card" type="button" draggable="true" data-id="${esc(d.id)}">${thumb(d,always)}<span class="cb"><b>${esc(d.name||"Untitled")}</b>${meta(d)?`<small>${esc(meta(d))}</small>`:""}${always?`<span class="st"><i class="dot" style="--c:${CLR[d.status]||"#999"}"></i>${esc(d.status||"Idea")}</span>`:""}${bits.length?`<span class="row">${bits.map(b=>`<span>${b}</span>`).join("")}</span>`:""}</span></button>`};
+const emptyState=()=>`<div class="empty">${ICON}<h2>No designs yet</h2><p>Add your first design to start tracking it from idea to printed part.</p><button class="btn pri" type="button" data-add="Idea">New design</button></div>`;
+const inFilter=d=>filter==="all"?true:filter==="archived"?d.status==="Archived":filter==="printed"?d.status==="Printed":!["Printed","Archived"].includes(d.status);
+
+function render(){
+ for(const a of document.querySelectorAll("nav a"))a.setAttribute("aria-current",a.dataset.v===view?"page":"false");
+ $("#chips").hidden=view==="board";
+ for(const b of document.querySelectorAll("#chips button"))b.setAttribute("aria-pressed",b.dataset.f===filter?"true":"false");
+ if(!gotD){if(dbState==="off"||dbState==="error")views.innerHTML=`<div class="empty"><h2>Your designs can't be loaded here</h2><p>Open this page on claude.ai while signed in to see and save your designs.</p></div>`;return}
+ const list=designs.filter(match).sort(byNew);
+ if(!designs.length){if(dbState==="ok")views.innerHTML=emptyState();return}
+ if(view==="board"){
+  views.innerHTML=`<div class="board">${BOARD.map(s=>{const c=list.filter(d=>(d.status||"Idea")===s);return `<section class="col" data-st="${esc(s)}" aria-label="${esc(s)}"><h2><i class="dot" style="--c:${CLR[s]}"></i>${esc(s)}<span>${c.length}</span></h2><div class="cards">${c.map(d=>card(d,false)).join("")}</div><button class="add" type="button" data-add="${esc(s)}">Add to ${esc(s.toLowerCase())}</button></section>`}).join("")}</div>`;
+ }else if(view==="gallery"){
+  const g=list.filter(inFilter);
+  views.innerHTML=g.length?`<div class="gal">${g.map(d=>card(d,true)).join("")}</div>`:`<p class="muted">No designs here${q?" match your search":""}.</p>`;
+ }else{
+  const g=list.filter(inFilter);
+  views.innerHTML=g.length?`<div class="tw"><table class="stack"><thead><tr><th>Name</th><th>Status</th><th>Filament</th><th>Printer</th><th>Prints</th><th>Updated</th></tr></thead><tbody>${g.map(d=>`<tr data-id="${esc(d.id)}"><td><button class="lk" type="button" data-id="${esc(d.id)}">${esc(d.name||"Untitled")}</button></td><td><i class="dot" style="--c:${CLR[d.status]||"#999"}"></i> ${esc(d.status||"Idea")}</td><td>${esc(meta(d))}</td><td>${esc(d.printer||"")}</td><td>${pc(d.id)||""}</td><td>${d.updatedAt?esc(new Date(d.updatedAt).toLocaleDateString(undefined,{day:"numeric",month:"short"})):""}</td></tr>`).join("")}</tbody></table></div>`:`<p class="muted">No designs here${q?" match your search":""}.</p>`;
+ }
+}
+
+/* toast with undo */
+function toast(msg,undo){const t=$("#toast");$("#t-msg").textContent=msg;$("#t-undo").hidden=!undo;$("#t-undo").onclick=async()=>{t.hidden=true;if(undo)try{await undo()}catch(e){toast("Couldn't undo that.")}};t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,7000)}
+
+/* editor */
+function setImg(id,url){draftImg=id||null;const p=$("#f-prev");if(id){p.src=url||imgSrc(id);p.hidden=false;$("#img-rm").hidden=false;$("#img-lbl").textContent="Replace image"}else{p.hidden=true;p.removeAttribute("src");$("#img-rm").hidden=true;$("#img-lbl").textContent="Add image"}}
+function readForm(){const o={};for(const f of FIELDS)o[f]=$("#f-"+f).value.trim();o.status=(form.querySelector("input[name=status]:checked")||{}).value||"Idea";return o}
+function fillForm(d){for(const f of FIELDS){const el=$("#f-"+f);el.value=d[f]??""}const i=Math.max(0,ST.indexOf(d.status||"Idea"));$("#st-"+i).checked=true}
+function open(id,status,draft){
+ const d=id?designs.find(x=>x.id===id):null;
+ if(id&&!d&&!draft)return;
+ cur={id:id||nid("d"),isNew:!d,data:d||null};
+ fillForm(draft||d||{status:status||"Idea",printer:"Bambu Lab X2D"});
+ setImg(draft?draft.img:d?.imageId);
+ $("#ed-t").textContent=cur.isNew?"New design":"Edit design";
+ $("#del").hidden=cur.isNew;$("#del").textContent="Delete";delArm=0;
+ for(const e of["#name-err","#save-err","#p-err","#img-msg"])$(e).textContent="";
+ $("#p-date").value=today();$("#p-set").value="";$("#p-notes").value="";
+ renderLog();
+ if(!ed.open)ed.showModal();
+ if(cur.isNew)setTimeout(()=>$("#f-name").focus(),30);
+}
+function close(){ed.close();cur=null}
+function renderLog(){
+ if(!cur)return;
+ $("#log-new").hidden=!cur.isNew;$("#log-add").hidden=cur.isNew;
+ const l=prints.filter(p=>p.designId===cur.id).sort((a,b)=>(b.date||"").localeCompare(a.date||"")||(b.at||0)-(a.at||0));
+ $("#log").innerHTML=l.map(p=>`<li><p><b>${esc(fmt(p.date)||"No date")}</b><span class="res ${["Success","Partial","Failed"].includes(p.result)?p.result:""}">${esc(p.result||"")}</span></p>${p.settings?`<p class="muted">${esc(p.settings)}</p>`:""}${p.notes?`<p>${esc(p.notes)}</p>`:""}<button class="x" type="button" data-delp="${esc(p.id)}" aria-label="Remove this print from the log"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>`).join("")||(cur.isNew?"":`<li style="display:block"><p class="muted">No prints logged yet.</p></li>`);
+}
+
+form.addEventListener("submit",async e=>{
+ e.preventDefault();if(!cur)return;
+ const o=readForm();
+ if(!o.name){$("#name-err").textContent="Give the design a name.";$("#f-name").focus();return}
+ $("#name-err").textContent="";
+ if(o.link&&!/^https:\/\//i.test(o.link)){$("#save-err").textContent="Links need to start with https://";return}
+ if(!db){$("#save-err").textContent="Saving isn't available here right now.";return}
+ if(o.status!=="Idea"&&!o.started)o.started=today();
+ if(o.status==="Printed"&&!o.printed)o.printed=today();
+ const now=Date.now(),doc={...o,grams:o.grams===""?"":Number(o.grams),imageId:draftImg||"",createdAt:cur.data?.createdAt||now,updatedAt:now};
+ const b=$("#save");b.disabled=true;b.textContent="Saving…";$("#save-err").textContent="";
+ try{await db.doc("designs/"+cur.id).set(doc);close()}
+ catch(err){$("#save-err").textContent=err?.code==="quota_exceeded"?"Storage is full. Delete old designs to save new ones.":"Couldn't save. Try again."}
+ finally{b.disabled=false;b.textContent="Save"}
+});
+$("#close").onclick=$("#cancel").onclick=()=>close();
+ed.addEventListener("close",()=>{cur=null});
+$("#del").onclick=async()=>{
+ if(!cur||cur.isNew||!db)return;
+ if(Date.now()-delArm>4000){delArm=Date.now();$("#del").textContent="Tap again to delete";setTimeout(()=>{if(Date.now()-delArm>=3900)$("#del").textContent="Delete"},4000);return}
+ const d=designs.find(x=>x.id===cur.id),ps=prints.filter(p=>p.designId===cur.id);
+ if(!d)return;
+ try{await db.doc("designs/"+d.id).delete();for(const p of ps)await db.doc("prints/"+p.id).delete();close();
+  const keep={...d},id=keep.id;delete keep.id;
+  toast(`Deleted ${d.name||"design"}`,async()=>{await db.doc("designs/"+id).set(keep);for(const p of ps){const c={...p};delete c.id;await db.doc("prints/"+p.id).set(c)}});
+ }catch(err){$("#save-err").textContent="Couldn't delete. Try again."}
+};
+
+/* image upload, shrunk before upload */
+$("#f-img").addEventListener("change",async e=>{
+ const f=e.target.files?.[0];e.target.value="";if(!f)return;
+ const m=$("#img-msg");
+ if(!assets){m.textContent="Image upload isn't available here.";return}
+ m.textContent="Uploading…";
+ try{
+  let blob=f;
+  try{const bm=await createImageBitmap(f),s=Math.min(1,1600/Math.max(bm.width,bm.height)),c=document.createElement("canvas");c.width=Math.round(bm.width*s);c.height=Math.round(bm.height*s);c.getContext("2d").drawImage(bm,0,0,c.width,c.height);blob=await new Promise(r=>c.toBlob(r,"image/jpeg",.85))||f}catch{}
+  const r=await assets.upload(blob);setImg(r.id,r.url);m.textContent="Image added. Save to keep it.";
+ }catch(err){m.textContent=err?.message?String(err.message):"Couldn't upload that image."}
+});
+$("#img-rm").onclick=()=>{setImg(null);$("#img-msg").textContent="Image removed. Save to keep this."};
+
+/* print log */
+$("#p-add").onclick=async()=>{
+ if(!cur||cur.isNew)return;const er=$("#p-err");
+ if(!db){er.textContent="Saving isn't available here right now.";return}
+ const p={designId:cur.id,date:$("#p-date").value||today(),result:$("#p-result").value,settings:$("#p-set").value.trim(),notes:$("#p-notes").value.trim(),at:Date.now()};
+ const b=$("#p-add");b.disabled=true;er.textContent="";
+ try{await db.doc("prints/"+nid("p")).set(p);$("#p-set").value="";$("#p-notes").value="";
+  const d=designs.find(x=>x.id===cur.id);
+  if(d&&p.result==="Success"&&d.status!=="Printed"){$("#st-4").checked=true;if(!$("#f-printed").value)$("#f-printed").value=p.date;toast("Print logged. Status set to Printed, save to keep it.")}
+ }catch(err){er.textContent="Couldn't log that print."}finally{b.disabled=false}
+};
+$("#log").addEventListener("click",async e=>{const b=e.target.closest("[data-delp]");if(!b||!db)return;const p=prints.find(x=>x.id===b.dataset.delp);if(!p)return;
+ try{await db.doc("prints/"+p.id).delete();const c={...p};delete c.id;toast("Print removed",()=>db.doc("prints/"+p.id).set(c))}catch{toast("Couldn't remove that print.")}});
+
+/* board interactions */
+async function move(id,st){const d=designs.find(x=>x.id===id);if(!d||!db||(d.status||"Idea")===st)return;const was=d.status||"Idea",patch={status:st,updatedAt:Date.now()};
+ if(st==="Printed"&&!d.printed)patch.printed=today();if(st!=="Idea"&&!d.started)patch.started=today();
+ try{await db.doc("designs/"+id).update(patch);toast(`Moved to ${st}`,()=>db.doc("designs/"+id).update({status:was,updatedAt:Date.now()}))}catch{toast("Couldn't move that design.")}}
+views.addEventListener("click",e=>{const a=e.target.closest("[data-add]");if(a)return open(null,a.dataset.add);const c=e.target.closest("[data-id]");if(c)open(c.dataset.id)});
+views.addEventListener("dragstart",e=>{const c=e.target.closest(".card");if(!c)return;e.dataTransfer.setData("text/plain",c.dataset.id);e.dataTransfer.effectAllowed="move";c.classList.add("drag")});
+views.addEventListener("dragend",e=>{e.target.closest?.(".card")?.classList.remove("drag");for(const c of document.querySelectorAll(".col.over"))c.classList.remove("over")});
+views.addEventListener("dragover",e=>{const c=e.target.closest(".col");if(!c)return;e.preventDefault();for(const o of document.querySelectorAll(".col.over"))if(o!==c)o.classList.remove("over");c.classList.add("over")});
+views.addEventListener("drop",e=>{const c=e.target.closest(".col");if(!c)return;e.preventDefault();c.classList.remove("over");move(e.dataTransfer.getData("text/plain"),c.dataset.st)});
+
+$("#new").onclick=()=>open(null,"Idea");
+$("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(b){filter=b.dataset.f;render()}});
+const route=()=>{const h=location.hash.slice(1);if(["board","gallery","list"].includes(h))view=h;render()};
+addEventListener("hashchange",route);
+
+addEventListener("claude:export",e=>e.detail.setRows("#views",designs.slice().sort(byNew).map(d=>({"Name":d.name||"","Status":d.status||"","Source":d.source||"","Version":d.version||"","Printer":d.printer||"","Filament":d.filament||"","Colour":d.colour||"","Nozzle (mm)":d.nozzle||"","Layer height (mm)":d.layer||"","Est. print time":d.time||"","Est. filament (g)":String(d.grams??""),"File location":d.file||"","Link":d.link||"","Started":d.started||"","Printed":d.printed||"","Notes":d.notes||"","Prints logged":prints.filter(p=>p.designId===d.id).map(p=>`${p.date} ${p.result}${p.settings?" ("+p.settings+")":""}${p.notes?": "+p.notes:""}`).join("; ")}))));
+
+/* keep an open editor through a page update */
+window.claude?.hot?.snapshot?.(()=>({view,filter,open:cur?{id:cur.id,isNew:cur.isNew,draft:{...readForm(),img:draftImg}}:null}));
+function tryReopen(){if(!pendingOpen||!gotD)return;const p=pendingOpen;pendingOpen=null;if(p.isNew){open(null,null,p.draft);cur.id=p.id}else if(designs.some(d=>d.id===p.id))open(p.id,null,p.draft)}
+
+async function connect(){
+ const c=window.claude;
+ if(!c?.use){dbState="off";render();return}
+ try{db=await c.use("db")}catch{db=null}
+ if(!db){dbState="off";render();return}
+ try{assets=await c.use("assets")}catch{assets=null}
+ const t=setTimeout(()=>{if(dbState==="loading"){dbState="slow";note.textContent=gotD?"Showing saved copies. Your latest changes may not be here yet.":"Still trying to reach your saved designs…";render()}},10000);
+ db.collection("designs").onSnapshot(s=>{
+  designs=s.docs.map(x=>({...x.data(),id:x.id}));gotD=true;
+  if(!s.metadata.fromCache){clearTimeout(t);dbState="ok";note.textContent=""}
+  render();tryReopen();
+ },err=>{clearTimeout(t);dbState="error";note.textContent=err?.code==="revoked"?"":"Couldn't reach your saved designs. Changes may not save right now.";render()});
+ db.collection("prints").onSnapshot(s=>{prints=s.docs.map(x=>({...x.data(),id:x.id}));gotP=true;render();renderLog()},()=>{});
+}
+
+function start(d){d=d||{};if(d.view)view=d.view;if(d.filter)filter=d.filter;if(d.open)pendingOpen=d.open;route();connect()}
+const hot=window.claude?.hot;
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>

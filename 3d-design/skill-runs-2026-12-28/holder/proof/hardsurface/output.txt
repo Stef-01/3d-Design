@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool apply_stack -- --objects Strap --preset midpoly --width 0.4 --segments 2 --apply --save /root/work/sr/holder/proof/hardsurface/soft.blend
+
+{"ok":true,"preset":"midpoly","objects":{"Strap":{"bevel_width":0.4,"tris_base":212,"tris_final":836,"stack":[],"applied":["HS_Bevel","HS_WeightedNormal"]}},"saved":"/root/work/sr/holder/proof/hardsurface/soft.blend"}
+
+[exit 0, 1 s]

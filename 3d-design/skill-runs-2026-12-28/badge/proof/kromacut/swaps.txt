@@ -1,0 +1,18 @@
+3D print instructions
+---------------------
+Layer height: 0.120 mm
+First layer height: 0.200 mm
+Smooth meshing: None
+Recommended: Layer loops: 1; Infill: 100%
+
+Start with color: #c30116
+
+Color swap plan:
+1. Start with #c30116
+2. Swap to #db626a at layer 2 (~0.320 mm)
+3. Swap to #fefefe at layer 3 (~0.440 mm)
+
+Notes: Heights are approximate. Confirm in slicer before printing.
+
+---------------------
+Made with Kromacut by vycdev!

@@ -1,0 +1,98 @@
+{
+ "name": "Doberman, the file Stefan uploaded",
+ "route": "edit",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "",
+  "ncol": "4",
+  "stl": "strap.stl",
+  "step": "broken.step",
+  "plate": "plate.3mf",
+  "scale": "0.8",
+  "protect": "--mode project"
+ },
+ "steps": {
+  "check-cad": {
+   "result": "fail",
+   "note": "face inward",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 05:46",
+   "inputs": {
+    "stl": "9a8989084583"
+   }
+  },
+  "auto-repair": {
+   "result": "fail",
+   "note": "exit 3",
+   "proof": "proof/auto-repair/output.txt",
+   "at": "2026-12-28 05:46",
+   "inputs": {
+    "stl": "9a8989084583"
+   }
+  },
+  "detect": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/detect/output.txt",
+   "at": "2026-12-28 05:46",
+   "inputs": {
+    "stl": "9a8989084583"
+   }
+  },
+  "analyze": {
+   "result": "fail",
+   "note": "Score 4/10",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 05:46",
+   "inputs": {
+    "stl": "9a8989084583"
+   }
+  },
+  "preview": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/preview/output.txt",
+   "at": "2026-12-28 05:46",
+   "inputs": {
+    "stl": "9a8989084583"
+   }
+  },
+  "project": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/project/output.txt",
+   "at": "2026-12-28 05:46",
+   "inputs": {
+    "plate": "8167e4f5a1db"
+   }
+  },
+  "b123d-repair": {
+   "result": "fail",
+   "note": "gate: FAIL",
+   "proof": "proof/b123d-repair/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "step": "3bcde1750793"
+   }
+  },
+  "openscad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/openscad/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "stl": "ee1c32a3f1fd"
+   }
+  },
+  "smart-scale": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/smart-scale/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "stl": "ee1c32a3f1fd"
+   }
+  }
+ }
+}

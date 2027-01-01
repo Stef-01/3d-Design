@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py dog.stl --printer A2L --material PLA
+
+🔍 dog.stl: A2L, PLA
+Size 303.75 x 293.61 x 41.55 mm · 290.82 cm3 · 385,494 triangles · 1 body
+Score 5/10 (overhangs -4; bed_contact -1)
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+❌ Overhangs: 27.9 % of the surface (145.0 cm2) overhangs more than 45 deg from vertical. Needs supports or a different orientation.
+✅ Wall thickness: 0.1 % of the surface is thinner than 0.9 mm (thinnest 0.42 mm, 95 % at least 8.22 mm). A small share, typically sharp edges or tips.
+⚠️ Bed contact: 2 mm2 lies flat on the plate (0 % of the footprint). Small base: consider a brim.
+✅ Material: PLA suits the A2L.
+
+Settings: layer height 0.28 mm (large model, faster) · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 190-240 C · bed temp 55 C · supports needed for the overhangs
+
+➡️ Use this file: dog.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 4 s]

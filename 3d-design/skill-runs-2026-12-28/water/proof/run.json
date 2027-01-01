@@ -1,0 +1,93 @@
+{
+ "name": "Jet planter",
+ "route": "water",
+ "files": {
+  "mat": "PETG",
+  "matl": "petg",
+  "check": "--material PETG",
+  "ncol": "4",
+  "stl": "JetRain_v2_1_planter_stream_body.stl",
+  "step": "JetRain_v2_1_planter_stream_body.stl",
+  "plate": "plate.3mf",
+  "fixed": "JetRain_v2_1_planter_stream_body.stl",
+  "moving": "JetRain_v2_1_planter_droplet_inlay.stl",
+  "way": "0,0,1",
+  "scale": "0.8",
+  "protect": "--protect-dia 7"
+ },
+ "steps": {
+  "b123d-modeling": {
+   "result": "fail",
+   "note": "gate: FAIL",
+   "proof": "proof/b123d-modeling/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "step": "e86279149fa6"
+   }
+  },
+  "dfm": {
+   "result": "fail",
+   "note": "no verdict in its output",
+   "proof": "proof/dfm/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "step": "e86279149fa6"
+   }
+  },
+  "detect": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/detect/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "stl": "e86279149fa6"
+   }
+  },
+  "fit": {
+   "result": "fail",
+   "note": "FAIL",
+   "proof": "proof/fit/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "fixed": "e86279149fa6",
+    "moving": "593123b769f2"
+   }
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 05:40",
+   "inputs": {
+    "stl": "e86279149fa6"
+   }
+  },
+  "analyze": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 05:41",
+   "inputs": {
+    "stl": "e86279149fa6"
+   }
+  },
+  "check-design": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-design/output.txt",
+   "at": "2026-12-28 05:44",
+   "inputs": {
+    "plate": "9a7937dc48de"
+   }
+  },
+  "orca": {
+   "result": "pass",
+   "note": "-8% hours against Bambu Studio",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 05:44",
+   "inputs": {
+    "plate": "9a7937dc48de"
+   }
+  }
+ }
+}

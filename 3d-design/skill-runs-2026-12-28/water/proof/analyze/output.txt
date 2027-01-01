@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py JetRain_v2_1_planter_stream_body.stl --printer A2L --material PETG
+
+🔍 JetRain_v2_1_planter_stream_body.stl: A2L, PETG
+Size 142 x 110 x 241 mm · 502.96 cm3 · 229,290 triangles · 1 body
+Score 9.9/10 (overhangs -0.1)
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+✅ Overhangs: 0.7 % of the surface (9.3 cm2) overhangs more than 45 deg from vertical.
+✅ Wall thickness: 0.1 % of the surface is thinner than 0.9 mm (thinnest 0.71 mm, 95 % at least 3.2 mm). A small share, typically sharp edges or tips.
+✅ Bed contact: 12568 mm2 lies flat on the plate (80.5 % of the footprint).
+✅ Material: PETG suits the A2L.
+
+Settings: layer height 0.28 mm (large model, faster) · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 230-270 C · bed temp 70 C · supports likely not needed
+
+➡️ Use this file: JetRain_v2_1_planter_stream_body.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 85 s]

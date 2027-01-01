@@ -1,0 +1,10 @@
+$ rm -rf /root/work/sr/edit/proof/auto-repair/repair && mesh-repair auto dog0.stl --out-dir /root/work/sr/edit/proof/auto-repair/repair --lang en
+
+needs_review  ·  Checks need review
+Geometry only. Drawing requirements were not supplied.
+Unknown checks  self_intersections
+No new mesh. The original is unchanged.
+Report  /root/work/sr/edit/proof/auto-repair/repair/report.html
+JSON  /root/work/sr/edit/proof/auto-repair/repair/report.json
+
+[exit 3, 38 s]

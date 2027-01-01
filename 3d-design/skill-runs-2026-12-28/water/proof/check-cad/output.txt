@@ -1,0 +1,55 @@
+$ mesh-repair check JetRain_v2_1_planter_stream_body.stl
+
+{
+  "input_path": "/root/work/sr/water/JetRain_v2_1_planter_stream_body.stl",
+  "status": "needs_review",
+  "fingerprint": "0a1bbae08c0c07f8e42dc4279abb3be143aef0d998bb44a27120bdc46dc4b2b6",
+  "checks": {
+    "topology": {
+      "status": "pass",
+      "coverage": "combinatorial_float",
+      "details": "Degenerate/duplicate faces, manifold incidence, orientability and consistent winding checked."
+    },
+    "self_intersections": {
+      "status": "unknown",
+      "coverage": "limited",
+      "details": "Includes triangles sharing vertex indices; normal shared geometry is excluded after clipping."
+    },
+    "closed": {
+      "status": "pass",
+      "boundary_edges": 0,
+      "coverage": "combinatorial"
+    }
+  },
+  "failed_checks": [],
+  "unknown_checks": [
+    "self_intersections"
+  ],
+  "review_reasons": [
+    "self-intersection check is unavailable or has limited coverage"
+  ],
+  "topology": {
+    "num_vertices": 114629,
+    "num_faces": 229290,
+    "num_components": 1,
+    "is_closed": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "inward_components": 0,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "winding_consistent": true,
+    "genus": 9,
+    "euler_characteristic": -16
+  },
+  "coverage": {
+    "intersection_search": "limited",
+    "surface_distance": "not_requested",
+    "thickness": "not_requested"
+  },
+  "next_step": "Inspect the review reasons and any incomplete checks before delivery.",
+  "scope": "geometry_only"
+}
+
+[exit 3, 17 s]

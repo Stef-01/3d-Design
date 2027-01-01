@@ -1,0 +1,88 @@
+{
+ "name": "AirPods strap on its cup, standing in for a holder",
+ "route": "holder",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "",
+  "ncol": "4",
+  "photo": "photo.jpg",
+  "assembly": "on_cup.step",
+  "fixed": "cup.stl",
+  "moving": "strap.stl",
+  "way": "0,-1,0",
+  "blend": "dog.blend",
+  "obj": "Strap",
+  "drawing": "drawing.py",
+  "render": "ren.py",
+  "stl": "strap.stl",
+  "texture": "tex.png"
+ },
+ "steps": {
+  "trace": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/trace/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "photo": "880c3ccf244b"
+   }
+  },
+  "interference": {
+   "result": "fail",
+   "note": "overlapping_parts at on_cup/strap: shares 11.63 mm",
+   "proof": "proof/interference/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "assembly": "b0174e2b3df4"
+   }
+  },
+  "fit": {
+   "result": "fail",
+   "note": "FAIL",
+   "proof": "proof/fit/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "fixed": "6f0eb8ffb385",
+    "moving": "2deaead5f0ed"
+   }
+  },
+  "hardsurface": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/hardsurface/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "blend": "3a2ae4877d5c"
+   }
+  },
+  "drawing": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/drawing/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "drawing": "0b267e101789"
+   }
+  },
+  "render": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/render/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "render": "41a225596390"
+   }
+  },
+  "bumpmesh": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/bumpmesh/output.txt",
+   "at": "2026-12-28 05:48",
+   "inputs": {
+    "stl": "2deaead5f0ed",
+    "texture": "79cde0f50c5e"
+   }
+  }
+ }
+}

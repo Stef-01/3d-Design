@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/colorize Dog.glb --max-colors 4 -o /root/work/sr/figure/proof/colorize/painted.3mf
+
+❌ Dog.glb has no base-colour texture, vertex colours or material colours; there is nothing to turn into filament colours
+
+[exit 1, 1 s]
