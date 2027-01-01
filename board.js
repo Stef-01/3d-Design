@@ -4,20 +4,7 @@ const templates=[
  {id:'dock',name:'MagSafe 3 dock',rev:'R1',description:'Under-desk charging for the 14-inch M3 MacBook Pro.',tasks:['Model the rails and adjustable holder','Check the ejector travel','Slice both A2L plates','Test the unplugged connector fit','Print and assemble the rails','Test the load, release and charging'],done:[0,1,2],spec:'PETG · 2 plates · 363 g estimated',notes:'Print the plug gauge first. Use a bare Mac and check the holder with the adapter unplugged. The magnet and desk mounts need physical testing.',files:[['MagSafe-Dock-A2L.3mf','A2L print project','PETG · Continuous rails'],['gauge.3mf','Plug fit gauge','Single part · 3MF'],['dock-guide.pdf','Assembly guide','PDF · Original split-rail version'],['dock.glb','Installed model','GLB · Assembly reference'],['magsafe-dock-r1.zip','Original R1 package','ZIP · Split rails, mounting template and source']]},
  {id:'desk',name:'DESKÄBILD lap desk',rev:'R2',description:'An IKEA BILLY shelf conversion with cable passages.',tasks:['Measure the original shelf seat','Revise the leg geometry','Slice all five A2L plates','Check the shelf with both gauges','Print two legs and matching trims','Test stability on a flat surface'],done:[0,1,2],spec:'PLA · 5 plates · 1.62 kg estimated',notes:'Illustrative model. Amethyst3D’s source and modified files stay local. The standard build needs two copies of plate 1 plus plates 2 and 3. Verify the 262.4 mm opening before printing.',files:[]}
 ];
-const storage='darkcore:a2l:v1',base=()=>structuredClone(templates),clean=p=>({id:p.id,name:p.name.slice(0,60),description:p.description.slice(0,180),rev:p.rev.slice(0,8),tasks:p.tasks.map(t=>t.slice(0,150)),done:[...new Set(p.done)].filter(i=>Number.isInteger(i)&&i>=0&&i<p.tasks.length),notes:p.notes.slice(0,4000),spec:'Bambu Lab A2L',files:[]});
-function decode(s){let data=JSON.parse(s);if(!Array.isArray(data)||data.length>500)throw Error();let unique=new Set(),items=data.map(p=>{if(typeof p.id!=='string'||!/^[a-z0-9-]{1,64}$/.test(p.id)||unique.has(p.id)||!p.tasks.length||p.tasks.length>50||!Array.isArray(p.tasks)||!Array.isArray(p.done)||![p.name,p.description,p.rev,p.notes,...p.tasks].every(x=>typeof x==='string'))throw Error();unique.add(p.id);let q=clean(p),t=templates.find(t=>t.id===q.id);return t?{...t,notes:q.notes,done:q.done}:q});return [...items,...base().filter(p=>!unique.has(p.id))]}
-let data=base(),filter='All',timer;
-function notify(msg){$('toast').textContent=msg;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',3500)}
-try{const s=localStorage.getItem(storage);if(s)data=decode(s)}catch{$('save').textContent='Storage unavailable. Export a copy.'}
-function save(){try{localStorage.setItem(storage,JSON.stringify(data));$('save').textContent='Changes saved in this browser'}catch{$('save').textContent='Session only. Export a copy.'}render()}
-const stage=p=>p.done.length===p.tasks.length?'Complete':p.done.length?'In progress':'Planned';
-const code=p=>'DC–'+String(data.indexOf(p)+1).padStart(3,'0');
-const progress=p=>'<div class="info"><span class="status '+(stage(p)==='Complete'?'complete':'')+'">'+stage(p)+'</span><span>'+p.done.length+' / '+p.tasks.length+' checks</span></div><div class="progress">'+p.tasks.map((_,i)=>'<i class="'+(p.done.includes(i)?'on':'')+'"></i>').join('')+'</div>';
 const link=([f,label,sub])=>'<a class="file" href="models/'+f+'" '+(f.endsWith('pdf')?'target="_blank" rel="noopener"':'download')+'><span>'+label+'<small>'+sub+'</small></span>'+icon(f.endsWith('pdf')?'go':'download')+'</a>';
-function artwork(p){
- const known=templates.some(t=>t.id===p.id);
- return '<div class="stage '+(known?'':'custom')+'">'+(known?'<div role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="345" aria-valuenow="0" aria-label="Rotate '+esc(p.name)+' with arrow keys" class="model" style="background-image:url(assets/'+p.id+'.webp)"></div><button class="turn" title="Rotate by 15 degrees">'+icon('spin')+'<span>360° VIEW</span></button>':'<img alt="" src="assets/core.svg">')+'<span class="tag">'+code(p)+'</span><span class="rev">'+esc(p.rev)+'</span><i class="cross"></i></div>';
-}
 function spin(el){
  let n=0,start,initial;
  function rotate(i){n=(i%24+24)%24;el.style.backgroundPosition=(n%6)*20+'% '+Math.floor(n/6)*100/3+'%';el.setAttribute('aria-valuenow',n*15);el.nextElementSibling.querySelector('span').textContent=String(n*15).padStart(3,'0')+'°'}
@@ -26,41 +13,136 @@ function spin(el){
  el.onkeydown=e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();rotate(({ArrowLeft:n-1,ArrowRight:n+1,Home:0,End:23})[e.key])}};
  el.nextElementSibling.onclick=()=>rotate(n+1);
 }
-function render(){
- let q=$('query').value.trim().toLowerCase();
- const filtered=data.filter(p=>[p.name,p.description,p.spec,p.rev,code(p)].join(' ').toLowerCase().includes(q));
- document.querySelector('.filters').innerHTML=['All','In progress','Planned','Complete'].map(v=>'<button data-filter="'+v+'" aria-pressed="'+(filter===v)+'">'+v+' <span>'+filtered.filter(p=>v==='All'||stage(p)===v).length+'</span></button>').join('');
- let items=filtered.filter(p=>filter==='All'||stage(p)===filter);
- $('projects').innerHTML=items.map(p=>'<article data-id="'+p.id+'">'+artwork(p)+'<div class="body"><div class="summary"><h2><button data-open>'+esc(p.name)+'</button></h2><button data-open aria-label="Open '+esc(p.name)+'">'+icon('go')+'</button></div><p>'+esc(p.description)+'</p>'+progress(p)+'<div class="meta"><span>'+esc(p.spec)+'</span><button data-open>View build '+icon('go')+'</button></div></div></article>').join('')||'<div class="blank">No matching projects.<button id="clear">Clear filters</button></div>';
- document.querySelectorAll('.model').forEach(spin);
- if($('clear'))$('clear').onclick=reset;
-}
-function reset(){filter='All';$('query').value='';render()}
-function view(isBoard){$('board').setAttribute('aria-pressed',isBoard);$('library').setAttribute('aria-pressed',!isBoard);$('projects').hidden=$('tools').hidden=!isBoard;$('files').hidden=isBoard;document.querySelector('h1').textContent=isBoard?'Project board':'Build files'}
 $('files').innerHTML='<h2>MagSafe 3 dock</h2><p>Use the A2L project for the continuous rails. The R1 guide covers assembly. Replace parts 01 to 04 with the two long rails on A2L plate 2.</p>'+templates[0].files.map(link).join('')+'<p>Adapted from <a href="https://www.printables.com/model/254298-laptop-under-desk-dock">mairas’ dock v38</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>DESKÄBILD lap desk</h2><p>Personal revision of Amethyst3D’s design. The model and print files are kept locally. The preview is an original illustration.</p>';
-$('board').onclick=()=>view(true);$('library').onclick=()=>view(false);
-$('query').oninput=render;
-document.querySelector('.filters').onclick=e=>{let b=e.target.closest('button');if(b){filter=b.dataset.filter;render();document.querySelector('[data-filter="'+filter+'"]').focus()}};
-for(const id of ['list','tiles'])$(id).onclick=()=>{$('projects').classList.toggle('rows',id==='list');for(const key of ['list','tiles'])$(key).setAttribute('aria-pressed',key===id)};
-$('projects').onclick=e=>{if(e.target.closest('[data-open]'))openBuild(data.find(p=>p.id===e.target.closest('article').dataset.id))};
-function head(title){return '<div class="summary"><h2 id="heading">'+esc(title)+'</h2><button class="close" aria-label="Close" type="button">'+icon('close')+'</button></div>'}
-function show(d){d.setAttribute('aria-labelledby','heading');d.querySelector('.close').onclick=()=>d.close();d.showModal();d.scrollTop=0;d.onclose=()=>{if(!d.open)d.innerHTML=''}}
+const stages=['Planned','Design','Fit check','Printing','Complete'], priorities=['High','Normal','Low'], storage='a2l.projects.2', prefs='a2l.view.2';
+const labels={stage:'Stage',collection:'Collection',material:'Material',priority:'Priority',pinned:'Pinned'};
+const two=n=>String(n).padStart(2,'0'), rank=p=>p.done.length/p.tasks.length, next=p=>p.tasks.find((_,i)=>!p.done.includes(i))||'All checks complete';
+const fallback=(p,i)=>({collection:p.id==='dock'?'Hardware':p.id==='desk'?'Furniture':'Unsorted',material:p.id==='dock'?'PETG':p.id==='desk'?'PLA':'TBD',stage:p.done.length===p.tasks.length?'Complete':p.done.length?'Fit check':'Planned',priority:'Normal',due:'',pinned:false,serial:i+1,created:i+1});
+const safe=(s,n=100)=>typeof s==='string'?s.slice(0,n):'';
+function decode(s){
+ const arr=JSON.parse(s), ids=new Set();if(!Array.isArray(arr)||arr.length>500)throw Error();
+ let items=arr.map((p,i)=>{
+  if(!p||!/^[a-z0-9-]{1,64}$/.test(p.id)||ids.has(p.id)||!Array.isArray(p.tasks)||!p.tasks.length||p.tasks.length>50||!Array.isArray(p.done)||!safe(p.name).trim()||p.tasks.some(t=>!safe(t).trim()))throw Error();
+  ids.add(p.id);
+  const t=templates.find(x=>x.id===p.id),q=t?structuredClone(t):{name:safe(p.name,60),id:p.id,description:safe(p.description,180),tasks:p.tasks.map(t=>safe(t,150)),rev:'R1',files:[]};
+  q.done=[...new Set(p.done.filter(n=>Number.isInteger(n)&&n>=0&&n<q.tasks.length))];
+  Object.assign(q,fallback(q,i));q.notes=safe(p.notes,4000);
+  if(stages.includes(p.stage))q.stage=p.stage;if(priorities.includes(p.priority))q.priority=p.priority;
+  for(const key of ['collection','material'])q[key]=safe(p[key],40).trim()||q[key];
+  if(/^\d{4}-\d\d-\d\d$/.test(p.due))q.due=p.due;
+  if(Number.isSafeInteger(p.serial))q.serial=p.serial;
+  if(Number.isSafeInteger(p.created))q.created=p.created;
+  q.pinned=p.pinned===true;return q;
+ });
+ for(const [i,p] of templates.entries())if(!ids.has(p.id))items.push({...structuredClone(p),...fallback(p,i)});
+ return items;
+}
+let data=decode(JSON.stringify(templates)),filters={},mode='board',layout='tiles',dir=1,timer;
+function alertUser(t){$('toast').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',3200)}
+function store(){try{localStorage.setItem(storage,JSON.stringify(data));$('save').textContent='Saved in this browser'}catch{$('save').textContent='Storage unavailable. Use Export.'}}
+function savePrefs(){try{localStorage.setItem(prefs,JSON.stringify({sort:$('sortBy').value,group:$('group').value,dir,layout,filters}))}catch{}}
+try{
+ const s=localStorage.getItem(storage)||localStorage.getItem('darkcore:a2l:v1');
+ if(s){data=decode(s);store()}
+ const v=JSON.parse(localStorage.getItem(prefs)||'{}');
+ if(v.sort)$('sortBy').value=v.sort;if(v.group)$('group').value=v.group;
+ dir=v.dir===-1?-1:1;layout=v.layout==='list'?'list':'tiles';filters=v.filters||{}
+}catch{$('save').textContent='Storage unavailable. Use Export.'}
+const options=(arr,val)=>arr.map(t=>'<option '+(t===val?'selected':'')+' value="'+esc(t)+'">'+esc(t)+'</option>').join('');
+const byId=id=>data.find(p=>p.id===id), serial=p=>'P–'+String(p.serial).padStart(3,'0');
+const status=p=>'<span class="status s'+stages.indexOf(p.stage)+'">'+esc(p.stage)+'</span>';
+const pin=p=>'<button class="pin" data-pin="'+p.id+'" aria-label="'+(p.pinned?'Unpin':'Pin')+' '+esc(p.name)+'" aria-pressed="'+p.pinned+'" title="'+(p.pinned?'Unpin':'Pin to top')+'">'+icon('pin')+'</button>';
+const move=p=>'<button class="move" data-move="'+p.id+'" aria-label="Move '+esc(p.name)+' in manual order" title="Drag to reorder, or click to move up">'+icon('move')+'</button>';
+function art(p){
+ const named=templates.some(x=>x.id===p.id);
+ return '<div class="stage">'+(named?'<div role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="345" aria-valuenow="0" aria-label="Rotate '+esc(p.name)+' with arrow keys" class="model" style="background-image:url(assets/'+p.id+'.webp)"></div><button class="turn" title="Rotate 15 degrees">'+icon('spin')+'<span>360°</span></button>':'<strong class="emptyArt">'+serial(p)+'</strong>')+'<span class="tag">'+serial(p)+' &nbsp; / &nbsp; '+p.rev+'</span>'+pin(p)+'<span class="kind">'+(p.id==='desk'?'Illustration':named?'CAD model':esc(p.collection))+'</span></div>';
+}
+const title=p=>'<button class="name" data-open="'+p.id+'">'+esc(p.name)+'</button>';
+function tile(p){return '<article data-id="'+p.id+'">'+art(p)+'<div class="caption"><div class="line"><h2>'+title(p)+'</h2>'+status(p)+'</div><div class="sub">'+esc(p.collection)+' <i></i> '+esc(p.material)+(p.id==='dock'?' <i></i> 2 plates':p.id==='desk'?' <i></i> 5 plates':'')+(p.due?' <i></i> '+p.due:'')+'</div><div class="foot">'+move(p)+'<button class="next" data-open="'+p.id+'"><span>'+two(p.done.length)+' / '+two(p.tasks.length)+'</span>'+esc(next(p))+icon('go')+'</button></div></div></article>'}
+function table(a){return '<div class="table"><div class="tr headings"><span></span>'+[['name','Project'],['stage','Stage'],['collection','Collection'],['material','Material'],['priority','Priority'],['due','Due date'],['progress','Checks']].map(([k,title])=>'<button data-sort="'+k+'">'+title+($('sortBy').value===k?icon('arrow'):'')+'</button>').join('')+'</div>'+a.map(p=>'<div class="tr" data-id="'+p.id+'">'+move(p)+'<div class="projectName">'+pin(p)+title(p)+'</div>'+status(p)+'<span>'+esc(p.collection)+'</span><span>'+esc(p.material)+'</span><span>'+p.priority+'</span><span>'+(p.due||'—')+'</span><span>'+p.done.length+' / '+p.tasks.length+'</span></div>').join('')+'</div>'}
+function workflow(a){return '<div class="lanes">'+stages.map((s,i)=>{const row=a.filter(p=>p.stage===s);return '<section data-lane="'+i+'"><h3>'+s+'<span>'+two(row.length)+'</span></h3>'+row.map(p=>'<div class="ticket" draggable="true" data-id="'+p.id+'"><div class="line"><span>'+serial(p)+'</span>'+pin(p)+'</div>'+title(p)+'<p>'+esc(next(p))+'</p><select aria-label="Stage of '+esc(p.name)+'" data-stage="'+p.id+'">'+options(stages,p.stage)+'</select></div>').join('')+(!row.length?'<div class="slot">No projects</div>':'')+'</section>'}).join('')+'</div>'}
+function compare(a,b,k){
+ if(k==='manual')return data.indexOf(a)-data.indexOf(b);
+ if(k==='progress')return rank(a)-rank(b);
+ if(k==='priority')return priorities.indexOf(a.priority)-priorities.indexOf(b.priority);
+ if(k==='stage')return stages.indexOf(a.stage)-stages.indexOf(b.stage);
+ if(k==='created')return a.created-b.created;
+ if(k==='due'&&(!a.due||!b.due))return dir*(!!b.due-!!a.due);
+ return String(a[k]).localeCompare(String(b[k]),'en',{numeric:true,sensitivity:'base'})
+}
+function render(){
+ const keys=Object.keys(labels),sort=$('sortBy').value||'manual',group=$('group').value,q=$('query').value.trim().toLowerCase();
+ const allowed={stage:stages,priority:priorities,pinned:['Pinned only'],collection:[...new Set(data.map(p=>p.collection))].sort(),material:[...new Set(data.map(p=>p.material))].sort()};
+ for(let k of keys)if(!allowed[k].includes(filters[k]))delete filters[k];
+ const active=keys.filter(k=>filters[k]);
+ $('options').innerHTML=keys.map(k=>'<label>'+labels[k]+'<select data-key="'+k+'"><option value="">All</option>'+options(allowed[k],filters[k])+'</select></label>').join('')+'<button data-reset>Clear all</button>';
+ $('active').textContent=active.length||'';$('applied').hidden=!active.length||mode==='library';
+ $('applied').innerHTML=active.map(k=>'<button data-clear="'+k+'">'+esc(filters[k])+icon('close')+'</button>').join('')+'<button data-reset>Clear all</button>';
+ const a=data.filter(p=>active.every(k=>k==='pinned'?p.pinned:p[k]===filters[k])&&[p.name,serial(p),p.collection,p.description,p.material,p.stage,p.priority,p.notes,...p.tasks].join(' ').toLowerCase().includes(q)).sort((a,b)=>Number(b.pinned)-Number(a.pinned)||dir*compare(a,b,sort));
+ $('count').textContent=two(mode==='library'?templates[0].files.length:a.length);
+ $('reverse').setAttribute('aria-pressed',dir<0);$('reverse').title=dir<0?'Descending · switch to ascending':'Ascending · switch to descending';
+ for(const id of ['tiles','list'])$(id).setAttribute('aria-pressed',id===layout);
+ document.body.dataset.layout=layout;document.body.dataset.mode=mode;document.body.dataset.reverse=dir<0;
+ const html=items=>layout==='tiles'?'<div class="tiles">'+items.map(tile).join('')+'</div>':table(items);
+ $('projects').innerHTML=!a.length?'<div class="blank">No projects match this view.<button data-reset>Clear filters</button></div>':mode==='workflow'?workflow(a):group?[...new Set(a.map(p=>p[group]))].sort((x,y)=>compare({[group]:x},{[group]:y},group)).map(g=>'<h3 class="group">'+esc(g)+'</h3>'+html(a.filter(p=>p[group]===g))).join(''):html(a);
+ document.querySelectorAll('.model').forEach(spin);
+ document.querySelectorAll('.move').forEach(b=>{b.draggable=true});
+ savePrefs()
+}
+function view(id){
+ mode=id;for(let k of ['board','library','workflow'])$(k).setAttribute('aria-pressed',id===k);
+ document.querySelector('h1').textContent=({board:'Project index',workflow:'Workflow',library:'Build files'})[id];
+ $('files').hidden=id!=='library';$('tools').hidden=$('projects').hidden=id==='library';
+ if(id==='library')toggle(false);render()
+}
+function toggle(on){$('filter').setAttribute('aria-expanded',on);$('options').hidden=!on}
+function reset(){filters={};$('query').value='';render()}
+function save(){store();render()}
+function order(k){if($('sortBy').value===k)dir*=-1;else{$('sortBy').value=k;dir=1}render()}
+function reorder(id,target){if(id===target)return;const p=byId(id),to=data.indexOf(byId(target));if(!p||to<0)return;data.splice(data.indexOf(p),1);data.splice(to,0,p);$('sortBy').value='manual';dir=1;$('group').value='';save()}
+function setStage(id,s){if(!byId(id)||!stages.includes(s))return;byId(id).stage=s;save()}
+for(let id of ['board','library','workflow'])$(id).onclick=()=>view(id);
+$('filter').onclick=()=>toggle($('options').hidden);$('query').oninput=render;
+$('options').onchange=e=>{filters[e.target.dataset.key]=e.target.value;render()};
+$('group').onchange=render;$('sortBy').onchange=()=>{dir=1;render()};$('reverse').onclick=()=>order($('sortBy').value);
+for(const k of ['tiles','list'])$(k).onclick=()=>{layout=k;render()};
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.querySelector('dialog[open]')&&!['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)&&mode!=='library'){e.preventDefault();$('query').focus()}});
+document.querySelector('main').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+ if(x.open)openBuild(byId(x.open));if(x.pin){const p=byId(x.pin);p.pinned=!p.pinned;save()}
+ if(x.sort)order(x.sort);if(x.clear){delete filters[x.clear];render()}if(b.hasAttribute('data-reset'))reset();
+ if(x.move){let a=data.filter(p=>p.pinned===byId(x.move).pinned);let i=a.indexOf(byId(x.move));reorder(x.move,a[(i+a.length-1)%a.length].id)}
+};
+$('projects').onchange=e=>{if(e.target.dataset.stage)setStage(e.target.dataset.stage,e.target.value)};
+let dragged;
+$('projects').ondragstart=e=>{const row=e.target.closest('[data-id]');if(!row)return;dragged=row.dataset.id;e.dataTransfer.setData('text/plain',dragged);e.dataTransfer.effectAllowed='move'};
+$('projects').ondragover=e=>{if(dragged&&e.target.closest('[data-lane],[data-id]'))e.preventDefault()};
+$('projects').ondrop=e=>{e.preventDefault();const lane=e.target.closest('[data-lane]'),target=e.target.closest('[data-id]');if(!dragged)return;if(lane)setStage(dragged,stages[+lane.dataset.lane]);else if(target)reorder(dragged,target.dataset.id);dragged=null};
+$('projects').ondragend=()=>dragged=null;
+function head(t){return '<div class="line"><h2>'+esc(t)+'</h2><button type="button" class="close" aria-label="Close">'+icon('close')+'</button></div>'}
+function show(d){d.querySelector('.close').onclick=()=>d.close();d.setAttribute('aria-label',d.querySelector('h2').textContent);d.showModal();d.scrollTop=0;d.onclose=()=>{if(!d.open)d.innerHTML=''}}
 function openBuild(p){
- const d=$('detail');d.innerHTML=head(p.name)+'<p>'+esc(p.description)+'</p><div id="measure">'+progress(p)+'</div>'+p.tasks.map((t,i)=>'<label class="task"><input type="checkbox" value="'+i+'" '+(p.done.includes(i)?'checked':'')+'>'+esc(t)+'</label>').join('')+'<label>Build notes<textarea id="notes" rows="4" maxlength="4000"></textarea></label><small id="noteState">Saved in this browser only</small>'+(p.id==='dock'?'<h3>A2L files</h3><p>Use the two continuous rails in place of the four split parts in the guide. Check the slice preview before printing.</p>'+p.files.slice(0,3).map(link).join(''):p.id==='desk'?'<p>Personal revision. The modified print files stay local.</p>':'<button class="btn" id="change">Edit project</button>')+'<div class="actions"><button class="primary" id="done">Done</button></div>';
- $('notes').value=p.notes;$('notes').oninput=()=>{p.notes=$('notes').value;save();$('noteState').textContent=$('save').textContent};
- d.onchange=e=>{if(e.target.type==='checkbox'){p.done=[...d.querySelectorAll(':checked')].map(el=>+el.value);$('measure').innerHTML=progress(p);save()}};
- $('done').onclick=()=>d.close();if($('change'))$('change').onclick=()=>{d.close();editor(p)};show(d);
+ const d=$('detail');
+ d.innerHTML=head(p.name)+'<p>'+esc(p.description)+'</p><div class="line"><select id="changeStage" aria-label="Stage">'+options(stages,p.stage)+'</select><button id="change" class="btn">Edit details</button></div><p class="small">'+[p.collection,p.material,p.priority+' priority',p.due?'Due '+p.due:''].filter(Boolean).map(t=>esc(t)).join(' &nbsp; / &nbsp; ')+'</p><h3>Checklist</h3>'+p.tasks.map((t,i)=>'<label class="task"><input type="checkbox" value="'+i+'" '+(p.done.includes(i)?'checked':'')+'>'+esc(t)+'</label>').join('')+'<label>Build notes<textarea id="notes" rows="4" maxlength="4000"></textarea></label><small>Notes and edits stay in this browser.</small>'+(p.id==='dock'?'<h3>A2L files</h3><p>Use the continuous rails instead of the four split parts in the guide. Inspect the slice preview before printing.</p>'+p.files.slice(0,3).map(link).join(''):p.id==='desk'?'<p>Personal revision of Amethyst3D’s design. The print files stay local.</p>':'')+'<div class="actions"><button class="primary" id="done">Done</button></div>';
+ $('notes').value=p.notes;$('notes').oninput=()=>{p.notes=$('notes').value;store()};
+ $('changeStage').onchange=e=>setStage(p.id,e.target.value);
+ d.onchange=e=>{if(e.target.type==='checkbox'){p.done=[...d.querySelectorAll('input:checked')].map(el=>+el.value);if(rank(p)===1)p.stage='Complete';else if(p.stage==='Complete'||(p.done.length&&p.stage==='Planned'))p.stage='Design';$('changeStage').value=p.stage;save()}};
+ $('done').onclick=()=>{render();d.close()};$('change').onclick=()=>{d.close();editor(p)};show(d)
 }
 function editor(p){
- const d=$('edit');d.innerHTML='<form>'+head(p?'Edit project':'New project')+'<p>Local to this browser. Export a backup to move your work.</p><label>Project name<input id="projectName" maxlength="60" required pattern=".*\\S.*"></label><label>Description<input id="description" maxlength="180"></label><label>Checklist, one task per line<textarea id="tasks" rows="6" required></textarea></label><div class="actions"><button class="primary">Save project</button>'+(p?'<button id="remove" type="button" class="btn">Remove project</button>':'')+'</div></form>';
- $('projectName').value=p?.name||'';$('description').value=p?.description||'';$('tasks').value=(p?.tasks||['Design the model','Check A2L fit','Slice and preview','Print the parts','Test the assembly']).join('\n');
- if(p)$('remove').onclick=()=>{if(confirm('Remove this project from this browser?')){data=data.filter(t=>t!==p);save();d.close()}};
- d.querySelector('form').onsubmit=e=>{e.preventDefault();const tasks=$('tasks').value.split('\n').map(s=>s.trim()).filter(Boolean);if(!tasks.length||tasks.length>50||tasks.some(t=>t.length>150)||new Set(tasks).size!==tasks.length){alert('Use 1 to 50 unique tasks with up to 150 characters each.');return}
- const item=p||{id:crypto.randomUUID(),spec:'Bambu Lab A2L',rev:'R1',notes:'',files:[]};
- item.name=$('projectName').value.trim();item.description=$('description').value.trim();item.done=p?tasks.map((t,i)=>p.done.includes(p.tasks.indexOf(t))?i:-1).filter(i=>i>=0):[];item.tasks=tasks;if(!p)data.push(item);d.close();view(true);reset();save();notify('Project saved')};show(d);$('projectName').focus();
+ const d=$('edit'),fixed=templates.some(t=>t.id===p?.id);
+ d.innerHTML='<form>'+head(p?'Edit project':'New project')+'<p>Changes are saved in this browser.</p>'+(fixed?'':'<label>Name<input id="projectName" required maxlength="60"></label><label>Description<input id="desc" maxlength="180"></label>')+'<div class="fields"><label>Stage<select id="editStage">'+options(stages,p?.stage||'Planned')+'</select></label><label>Priority<select id="editPriority">'+options(priorities,p?.priority||'Normal')+'</select></label><label>Collection<input id="bucket" maxlength="40" list="collections" placeholder="Unsorted"><datalist id="collections">'+options([...new Set(data.map(t=>t.collection))])+'</datalist></label><label>Material<input id="editMat" maxlength="40" list="materials" placeholder="TBD"><datalist id="materials">'+options(['PLA','PETG','TPU','ABS','ASA'])+'</datalist></label><label>Due date<input type="date" id="due"></label></div>'+(fixed?'':'<label>Checklist, one task per line<textarea id="tasks" rows="5" required></textarea></label>')+'<div class="actions"><button class="primary">Save project</button>'+(p&&!fixed?'<button id="remove" type="button" class="btn">Remove project</button>':'')+'</div></form>';
+ if(!fixed){$('projectName').value=p?.name||'';$('desc').value=p?.description||'';$('tasks').value=(p?.tasks||['Design the model','Check A2L fit','Slice and preview','Print the parts','Test the assembly']).join('\n')}
+ $('bucket').value=p?.collection||'';$('editMat').value=p?.material||'';$('due').value=p?.due||'';
+ if($('remove'))$('remove').onclick=()=>{if(confirm('Remove this project from this browser?')){data=data.filter(t=>t.id!==p.id);save();d.close()}};
+ d.querySelector('form').onsubmit=e=>{e.preventDefault();let item=p||{id:crypto.randomUUID(),rev:'R1',notes:'',files:[],created:Date.now(),serial:1+Math.max(0,...data.map(t=>t.serial)),pinned:false};
+ if(!fixed){const tasks=$('tasks').value.split('\n').map(s=>s.trim()).filter(Boolean);if(!$('projectName').value.trim()||!tasks.length||tasks.length>50||tasks.some(t=>t.length>150)||new Set(tasks).size!==tasks.length){alert('Enter a name and 1 to 50 unique tasks of up to 150 characters each.');return}
+ item.name=$('projectName').value.trim();item.description=$('desc').value.trim();item.done=p?tasks.map((t,i)=>p.done.includes(p.tasks.indexOf(t))?i:-1).filter(i=>i>=0):[];item.tasks=tasks}
+ Object.assign(item,{stage:$('editStage').value,priority:$('editPriority').value,material:$('editMat').value.trim()||'TBD',collection:$('bucket').value.trim()||'Unsorted',due:$('due').value});
+ if(!p){data.push(item);reset()}d.close();if(mode==='library')view('board');save();alertUser('Project saved')};show(d);if(!fixed)$('projectName').focus()
 }
 $('new').onclick=()=>editor();
-$('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='darkcore-board.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)};
+$('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='project-index.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)};
 $('restore').onclick=()=>$('backup').click();
-$('backup').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{if(f.size>10000000)throw Error();let next=decode(await f.text());if(confirm('Replace this browser’s project data with the selected backup?')){data=next;save();view(true);reset();notify('Backup restored')}}catch{notify('Choose a valid Darkcore JSON backup.')}e.target.value=''};
-render();
+$('backup').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{if(f.size>10000000)throw Error();let imported=decode(await f.text());if(confirm('Replace this browser’s projects with the selected backup?')){data=imported;reset();save();view('board');alertUser('Backup restored')}}catch{alertUser('Choose a valid project backup.')}e.target.value=''};
+view('board');

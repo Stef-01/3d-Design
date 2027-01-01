@@ -1,8 +1,8 @@
-# Darkcore · A2L project board
+# A2L project index
 
 [Open the board](https://stef-01.github.io/3d-Design/) · [Download the A2L dock](models/MagSafe-Dock-A2L.3mf) · [Assembly guide](models/dock-guide.pdf)
 
-An independent project log for 3D prints. Drag each illustration horizontally to rotate, or focus the preview and use the arrow keys. Open a build to check off tasks and record observations. Add projects, filter stages or switch to list view. Browser edits stay on the current device. Export a JSON backup before clearing site data. Import replaces the current browser's board after confirmation. To publish a shared update, edit the templates in board.js and commit to main. Existing browser work is retained.
+An independent project log for 3D prints. Drag each illustration horizontally to rotate, or focus the preview and use the arrow keys. Open a build to check off tasks and record observations. Filter by stage, priority, material, collection or pins. Sort by column, reverse the order, or use the grab handles to reorder manually. Workflow columns support drag and drop and a stage selector. Select Edit details to set a due date, priority and collection. Browser edits stay on the current device. Export a JSON backup before clearing site data. Import replaces the current browser's board after confirmation. To publish a shared update, edit the templates in board.js and commit to main. Existing browser work is retained.
 
 ## MagSafe 3 under-desk dock
 - The A2L edition uses the 330 × 320 × 325 mm build volume, a 0.4 mm nozzle, textured PEI and Generic PETG. Plate 1 holds the plug gauge and holder parts. Plate 2 contains the continuous 312.6 mm rails and ejector. Two full-length rails replace parts 01–04 in the original guide. Use the existing hole layout. A2L slice estimates are 23.24 g and 339.88 g respectively.

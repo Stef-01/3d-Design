@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d0f">
-<title>Darkcore • 3D Project Board</title><link rel="icon" href="assets/core.svg"><link rel="stylesheet" href="board.css"><script defer src="board.js"></script></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b0d">
+<title>Project index — A2L</title><link rel="icon" href="data:,"><link rel="stylesheet" href="board.css"><script defer src="board.js"></script></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
@@ -10,16 +10,28 @@
 <symbol id="rows" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
 <symbol id="spin" viewBox="0 0 24 24"><path d="M10 17c-5-.4-8-2-8-5s4-5 10-5 10 2 10 5c0 2-2 4-5 4.5M7 13l4 4-4 4"/></symbol>
 <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h10m4 0h4"/><circle cx="10" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+<symbol id="sort" viewBox="0 0 24 24"><path d="M3 6h18M3 12h12M3 18h6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="m14 3 7 7-4 1-5 6-5-5 6-5zM4 20l6-6"/></symbol>
+<symbol id="move" viewBox="0 0 24 24"><path d="M8 5h.4M8 12h.4M8 19h.4M15 5h.4M15 12h.4M15 19h.4" stroke-width="3"/></symbol>
 </defs></svg>
-<header><div class="wrap bar"><a class="brand" href="./"><img src="assets/core.svg" alt="" width="35" height="35">DARKCORE</a>
-<nav><button id="board" aria-pressed="true">Project board</button><button id="library" aria-pressed="false">Files</button></nav>
+<header><div class="wrap bar"><nav aria-label="Workspace"><button id="board" aria-pressed="true">Projects</button><button id="workflow" aria-pressed="false">Workflow</button><button id="library" aria-pressed="false">Files</button></nav>
+<div class="device"><span></span>Bambu Lab A2L <b>330 × 320 × 325 mm</b></div>
 <a class="github" href="https://github.com/Stef-01/3d-Design" target="_blank" rel="noopener">GitHub <svg><use href="#go"/></svg></a></div></header>
-<main class="wrap"><div class="title"><h1>Project board</h1><button class="primary" id="new"><svg><use href="#plus"/></svg>New project</button></div>
-<div id="tools"><div class="filters" aria-label="Filter by stage"></div>
-<label class="lookup"><svg><use href="#search"/></svg><input id="query" aria-label="Search projects" placeholder="Search projects" type="search"></label>
-<div class="switch"><button id="tiles" aria-pressed="true" aria-label="Grid view"><svg><use href="#grid"/></svg></button><button id="list" aria-pressed="false" aria-label="List view"><svg><use href="#rows"/></svg></button></div></div>
-<div id="projects"></div>
-<section id="files" hidden></section>
-<footer><div><strong>Bambu Lab A2L</strong>330 × 320 × 325 mm <span> / </span> 0.4 mm nozzle</div><div><span id="save">Changes saved in this browser</span><button id="export">Export</button><button id="restore">Import</button><input hidden type="file" accept=".json" id="backup"></div></footer></main>
+<main class="wrap"><div class="title"><div><h1>Project index</h1><sup id="count">02</sup></div><button class="primary" id="new"><svg><use href="#plus"/></svg>New project</button></div>
+<div id="tools">
+<label class="lookup"><svg><use href="#search"/></svg><input id="query" aria-label="Search projects" placeholder="Search projects" type="search"><kbd>/</kbd></label>
+<div class="org">
+<button id="filter" aria-expanded="false" aria-controls="options"><svg><use href="#sliders"/></svg>Filter <span id="active"></span></button>
+<label class="order"><svg><use href="#sort"/></svg><select id="sortBy" aria-label="Sort by"><option value="manual">Manual order</option><option value="name">Name</option><option value="priority">Priority</option><option value="stage">Stage</option><option value="progress">Progress</option><option value="due">Due date</option><option value="created">Date added</option><option value="material">Material</option><option value="collection">Collection</option></select><svg><use href="#down"/></svg></label>
+<button id="reverse" title="Reverse order" aria-pressed="false" aria-label="Reverse order"><svg><use href="#arrow"/></svg></button>
+<label class="order grouping"><select id="group" aria-label="Group by"><option value="">Group by</option><option value="collection">Collection</option><option value="stage">Stage</option><option value="material">Material</option><option value="priority">Priority</option></select><svg><use href="#down"/></svg></label>
+</div>
+<div class="switch"><button id="tiles" aria-pressed="true" aria-label="Grid view" title="Grid"><svg><use href="#grid"/></svg></button><button id="list" aria-pressed="false" aria-label="Table view" title="Table"><svg><use href="#rows"/></svg></button></div></div>
+<div id="options" hidden></div><div id="applied" hidden></div>
+<div id="projects"></div><section id="files" hidden></section>
+<footer><div><span id="save">Saved in this browser</span><button id="export">Export JSON</button><button id="restore">Import</button><input hidden type="file" accept=".json" id="backup"></div><div>0.4 mm nozzle <i></i> Textured PEI <span class="tiny"> / A2L</span></div></footer></main>
 <dialog id="detail"></dialog><dialog id="edit"></dialog><div role="status" id="toast"></div>
 </body></html>
