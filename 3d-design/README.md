@@ -7,8 +7,8 @@ Every design in one place, with its current print file. **No print has been reco
 | [ADHDme badges](adhdme-patch/v6_brand) | [ADHDme_PROMO_PACK_custard_lilac_A2L.3mf](adhdme-patch/v6_brand/promo_pack/ADHDme_PROMO_PACK_custard_lilac_A2L.3mf) | Plate 1, the test piece. The closest filaments are in its README |
 | [AirPods Max jet](airpods-max-stealth) | [AirPods_Max_jet_A2L.3mf](airpods-max-stealth/print_file/AirPods_Max_jet_A2L.3mf) | The [strap fit set](airpods-max-stealth/v5_strap_fit_set), 22 min |
 | [Bathroom station](bathroom-station) | [Bathroom_station_A2L.3mf](bathroom-station/dune/print_file/Bathroom_station_A2L.3mf) | Plate 1, the fit test |
-| [Biscoff sign and tags](biscoff-sign-and-tags) | [2_bone_tag_only.3mf](biscoff-sign-and-tags/print_files/2_bone_tag_only.3mf) | The full plate and the paw tag aren't here, see below. The Dec 28 audit found faults still to fix in these files |
-| [Doberman hanger](doberman) | Not here, see below | |
+| [Biscoff sign and tags](biscoff-sign-and-tags) | [1_full_plate.3mf](biscoff-sign-and-tags/print_files/1_full_plate.3mf) | The Dec 28 audit found faults still to fix in these files, the test piece included, so hold off printing |
+| [Doberman hanger](doberman) | [Doberman_Biscoff_A2L_92pct_onecolour.3mf](doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_onecolour.3mf) | The [test hook](doberman/a2l_combo/test_hook_92pct.stl), 12 min. The Dec 28 audit found faults still to fix in this file |
 | [Grow tower on a PVC pipe](aeroponic-tower) | The plates in [5_pipe_tower_v2](aeroponic-tower/print_files/5_pipe_tower_v2) | The two files that start with 00. Not for sale, see its licence note |
 | [Jet rain planter](jet-rain-planter) | [Jet_rain_planter_A2L.3mf](jet-rain-planter/print_file/Jet_rain_planter_A2L.3mf) | Plate 1, the test kit |
 | [Mary and Jesus statue](mary-and-jesus) | The plates in [print_files](mary-and-jesus/print_files) | 0_face_test |
@@ -26,21 +26,19 @@ Files named X2D are for a Bambu Lab X2D. Don't use them on the A2L.
 - `tracker-page.html`: source of the design tracker page. The tracker's entries aren't in it
 
 ## Replaced versions: don't print them
-They are on the [`older-versions`](../../../tree/older-versions) branch, zipped by design. GitHub Pages publishes everything on main and has a 1 GB limit, so they are kept apart. READMEs that mention `earlier/`, `earlier_versions/`, `v1/` and similar folders mean those zips.
+They are on the [`older-versions`](../../../tree/older-versions) branch, zipped by design. GitHub Pages publishes everything on main and has a 1 GB limit, so they are kept apart. READMEs that mention `earlier/`, `earlier_versions/`, `v1/` and similar folders mean those zips. The Doberman's v2 to v5 folders are there too, including the full-size version in two parts.
 
-## What is not in this repository
-[LEFT_OUT.md](LEFT_OUT.md) lists every file, with the reason:
-- **Paw tag, and every plate that includes it:** a private phone number is on the back. Rebuild with `biscoff-sign-and-tags/src/build.py`.
-- **Doberman models:** they are built on an uploaded file whose maker and licence aren't known here. The scripts and pictures are included.
-- **Reference pictures and website screenshots** made by other people.
-- **Slicer output** (G-code and temporary copies), which Bambu Studio makes again from the print files.
-
-Three large working files of the statue are stored as `.xz`. Unpack one with `xz -dk FILE`. Only open `.pkl` files you trust.
+## Large files
+- Slicer output (G-code) is zipped in `slicer-output/` on the `older-versions` branch. Bambu Studio makes it again from the print files.
+- Three working files of the statue are stored as `.xz`. Unpack one with `xz -dk FILE`. Only open `.pkl` files you trust.
+- Only Python caches and build leftovers are not here. The tools make them again.
 
 ## Paths
 Scripts and notes that say `/mnt/project-files/` mean the top of this repository.
 
 ## Credits
+- Doberman hanger: Stefan's own model.
 - Grow tower on a PVC pipe: shower and lid from "Modular Hydroponic Tower" by blove, [Printables 720081](https://www.printables.com/model/720081-modular-hydroponic-tower), CC BY-NC 4.0, changed. Layout and pot size from "Vertical Garden Tower parts for 100mm PVC DWV pipe" by John Tran, [Printables 406594](https://www.printables.com/model/406594-vertical-garden-tower-parts-for-100mm-pvc-dwv-pipe), CC BY 4.0, redrawn. The original parts are in `aeroponic-tower/src/zip_parts/`. Not for sale.
 - Statue: heads from ICT-FaceKit (USC, MIT licence), bodies from MakeHuman (CC0), both reshaped.
 - Fonts: Barlow, Pacifico, M PLUS Rounded 1c, Newsreader and Plus Jakarta Sans, all under the SIL Open Font License 1.1. A copy is in `biscoff-sign-and-tags/src/Pacifico-OFL.txt`.
+- Reference pictures in `flow-style/reference/`, `mary-and-jesus/reference/` and the side-by-side comparisons belong to their makers. They show what a design was matched to. The pen holder in `flow-style/` is "Ribbed Pen Holder & Mini Vase - Desk Set", and no part of its file is used or included.
