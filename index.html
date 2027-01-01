@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d0f">
+<title>Darkcore • 3D Project Board</title><link rel="icon" href="assets/core.svg"><link rel="stylesheet" href="board.css"><script defer src="board.js"></script></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="rows" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="spin" viewBox="0 0 24 24"><path d="M10 17c-5-.4-8-2-8-5s4-5 10-5 10 2 10 5c0 2-2 4-5 4.5M7 13l4 4-4 4"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+</defs></svg>
+<header><div class="wrap bar"><a class="brand" href="./"><img src="assets/core.svg" alt="" width="35" height="35">DARKCORE</a>
+<nav><button id="board" aria-pressed="true">Project board</button><button id="library" aria-pressed="false">Files</button></nav>
+<a class="github" href="https://github.com/Stef-01/3d-Design" target="_blank" rel="noopener">GitHub <svg><use href="#go"/></svg></a></div></header>
+<main class="wrap"><div class="title"><h1>Project board</h1><button class="primary" id="new"><svg><use href="#plus"/></svg>New project</button></div>
+<div id="tools"><div class="filters" aria-label="Filter by stage"></div>
+<label class="lookup"><svg><use href="#search"/></svg><input id="query" aria-label="Search projects" placeholder="Search projects" type="search"></label>
+<div class="switch"><button id="tiles" aria-pressed="true" aria-label="Grid view"><svg><use href="#grid"/></svg></button><button id="list" aria-pressed="false" aria-label="List view"><svg><use href="#rows"/></svg></button></div></div>
+<div id="projects"></div>
+<section id="files" hidden></section>
+<footer><div><strong>Bambu Lab A2L</strong>330 × 320 × 325 mm <span> / </span> 0.4 mm nozzle</div><div><span id="save">Changes saved in this browser</span><button id="export">Export</button><button id="restore">Import</button><input hidden type="file" accept=".json" id="backup"></div></footer></main>
+<dialog id="detail"></dialog><dialog id="edit"></dialog><div role="status" id="toast"></div>
+</body></html>
