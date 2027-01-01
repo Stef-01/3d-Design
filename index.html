@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b0d">
-<title>Project index — A2L</title><link rel="icon" href="data:,"><link rel="stylesheet" href="board.css?v=2.2"><script defer src="board.js?v=bd5e3"></script></head>
+<title>3D project board, Bambu Lab A2L</title><meta name="description" content="3D designs for the Bambu Lab A2L, from idea to finished print, with print files to download."><link rel="icon" href="data:,"><link rel="stylesheet" href="board.css?v=3.0"><script defer src="designs.js?v=3.0"></script><script defer src="board.js?v=3.0"></script></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
@@ -16,11 +16,13 @@
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><path d="m14 3 7 7-4 1-5 6-5-5 6-5zM4 20l6-6"/></symbol>
 <symbol id="move" viewBox="0 0 24 24"><path d="M8 5h.4M8 12h.4M8 19h.4M15 5h.4M15 12h.4M15 19h.4" stroke-width="3"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24"><path d="M12 4 2.500 20h19zM12 10v4.500M12 17.400v.1"/></symbol>
 </defs></svg>
-<header><div class="wrap bar"><nav aria-label="Workspace"><button id="board" aria-pressed="true">Projects</button><button id="workflow" aria-pressed="false">Workflow</button><button id="library" aria-pressed="false">Files</button></nav>
+<header><div class="wrap bar"><nav aria-label="Workspace"><button id="workflow" aria-pressed="true">Board</button><button id="board" aria-pressed="false">Projects</button><button id="library" aria-pressed="false">Files</button></nav>
 <div class="device"><span></span>Bambu Lab A2L <b>330 × 320 × 325 mm</b></div>
 <a class="github" href="https://github.com/Stef-01/3d-Design" target="_blank" rel="noopener">GitHub <svg><use href="#go"/></svg></a></div></header>
-<main class="wrap"><div class="title"><div><h1>Project index</h1><sup id="count">02</sup></div><button class="primary" id="new"><svg><use href="#plus"/></svg>New project</button></div>
+<main class="wrap"><div class="title"><div><h1>Project board</h1><sup id="count"></sup></div><button class="primary" id="new"><svg><use href="#plus"/></svg>New project</button></div>
+<p id="lead">Nothing here has a recorded print yet. Times and weights are slicer estimates, so print the test part first.</p>
 <div id="tools">
 <label class="lookup"><svg><use href="#search"/></svg><input id="query" aria-label="Search projects" placeholder="Search projects" type="search"><kbd>/</kbd></label>
 <div class="org">

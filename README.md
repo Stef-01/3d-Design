@@ -25,5 +25,6 @@ Bambu Studio 02.09.02.65 returned success with empty plate warning fields for bo
 
 ## All designs, source files and skills
 - [3d-design/](3d-design): every design with its current print file, pictures, source and checks. Start with its [README](3d-design/README.md). None of these has a recorded print yet.
+- The [project board](https://stef-01.github.io/3d-Design/) shows each design from Idea to Complete, with its downloads. Its list is [designs.js](designs.js).
 - [skills/](skills): the design and printing skills, with [CHECKLIST.md](skills/3d-design/CHECKLIST.md) as the starting point, and who made each one.
 - [older-versions](../../tree/older-versions): replaced versions, on their own branch. Don't print them.

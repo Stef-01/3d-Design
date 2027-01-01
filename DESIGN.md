@@ -77,7 +77,7 @@ The light page heading scales from 45 to 70 px on large screens. Project titles 
 
 ## Layout
 
-Centre the workspace at 89% width, capped at 1440 px. Use two preview columns and five workflow lanes. At 810 px and below, stack projects and lanes, wrap the toolbar, and keep ordering controls visible. The project table scrolls horizontally.
+Centre the workspace at 89% width, capped at 1440 px. The board opens first, with five lanes from Idea to Complete. A lane with more than four cards is twice as wide and shows them in two columns, and an empty lane is half as wide. The project grid uses three preview columns, two on a tablet. At 810 px and below, stack projects and lanes, show cards as rows with the picture on the left, add jump links to each lane, wrap the toolbar, and keep ordering controls visible. The project table scrolls horizontally.
 
 ## Elevation & Depth
 
@@ -89,7 +89,7 @@ Square preview corners use short registration marks. Buttons and fields have 2 p
 
 ## Components
 
-Underline the active navigation item. Use a pale primary action and dark secondary buttons. Filter selections appear as removable labels. A grip supports reordering and the pin keeps a project near the top. The workflow offers stage selection alongside drag and drop.
+Underline the active navigation item. Use a pale primary action and dark secondary buttons. Filter selections appear as removable labels. A grip supports reordering and the pin keeps a project near the top. The board offers stage selection alongside drag and drop. Each card shows its picture, material, time and weight, and what to print first. A known fault replaces that last line, in amber with a warning icon.
 
 ## Do's and Don'ts
 
