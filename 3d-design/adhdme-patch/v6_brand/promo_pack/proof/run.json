@@ -4,7 +4,7 @@
  "files": {
   "mat": "PLA",
   "matl": "pla",
-  "check": "--colours #FFFFBA,#AE96D4,#482960,#5E43B7",
+  "check": "--colours #FFFFBA,#CAA7DD,#482960,#6A50A3",
   "ncol": "4",
   "stl": "stl/dog_squircle_220x150_custard_all_colours.stl",
   "ref": "ref.png",
@@ -15,16 +15,17 @@
  },
  "steps": {
   "find": {
-   "result": "pass",
-   "note": "Claude: bambu-studio-ai search can't reach MakerWorld or Printables from here (blocked). A web search listed MakerWorld multicolour badge models, but none could be opened or checked; none found that I could vouch for. The Dec 23 patch research (real patch shapes) still stands",
-   "proof": "",
-   "at": "2026-12-28 06:16"
+   "result": "fail",
+   "note": "exit 1",
+   "proof": "proof/find/output.txt",
+   "at": "2027-01-01 10:50",
+   "inputs": {}
   },
   "match-colour": {
    "result": "pass",
    "note": "",
    "proof": "proof/match-colour/output.txt",
-   "at": "2026-12-28 06:09",
+   "at": "2027-01-01 10:50",
    "inputs": {
     "ref": "168833c9086f"
    }
@@ -33,7 +34,7 @@
    "result": "pass",
    "note": "",
    "proof": "proof/bosl2/output.txt",
-   "at": "2026-12-28 06:09",
+   "at": "2027-01-01 10:50",
    "inputs": {
     "scad": "a5dce77578d5"
    }
@@ -42,7 +43,7 @@
    "result": "pass",
    "note": "",
    "proof": "proof/check-cad/output.txt",
-   "at": "2026-12-28 06:10",
+   "at": "2027-01-01 10:50",
    "inputs": {
     "stl": "cc79bd06d823"
    }
@@ -51,7 +52,7 @@
    "result": "pass",
    "note": "",
    "proof": "proof/analyze/output.txt",
-   "at": "2026-12-28 06:10",
+   "at": "2027-01-01 10:51",
    "inputs": {
     "stl": "cc79bd06d823"
    }
@@ -60,7 +61,7 @@
    "result": "pass",
    "note": "",
    "proof": "proof/preview/output.txt",
-   "at": "2026-12-28 06:10",
+   "at": "2027-01-01 10:51",
    "inputs": {
     "stl": "cc79bd06d823"
    }
@@ -113,6 +114,15 @@
    "note": "Stefan: picked custard and lilac for all badges and the squircle for the dog badge on Dec 28; spool picks still with him",
    "proof": "3_dog_squircles_custard.png",
    "at": "2026-12-28 06:16"
+  },
+  "one-file": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/one-file/output.txt",
+   "at": "2027-01-01 10:52",
+   "inputs": {
+    "plate": "593dfbdf1a54"
+   }
   }
  }
 }

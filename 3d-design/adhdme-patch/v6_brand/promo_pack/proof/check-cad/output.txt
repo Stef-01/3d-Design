@@ -52,4 +52,4 @@ $ mesh-repair check stl/dog_squircle_220x150_custard_all_colours.stl
   "scope": "geometry_only"
 }
 
-[exit 3, 28 s]
+[exit 3, 24 s]

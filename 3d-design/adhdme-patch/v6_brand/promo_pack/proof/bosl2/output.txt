@@ -1,10 +1,10 @@
-$ openscad --export-format binstl -o /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/bosl2/bosl2.stl dog_badge.scad
+$ openscad --export-format binstl -o /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/bosl2/bosl2.stl dog_badge.scad
 
 Geometries in cache: 16
 Geometry cache size in bytes: 1466368
 CGAL Polyhedrons in cache: 1
 CGAL cache size in bytes: 4680784
-Total rendering time: 0:00:02.320
+Total rendering time: 0:00:02.353
    Top level object is a 3D object:
    Simple:        yes
    Vertices:     3480
@@ -14,4 +14,4 @@ Total rendering time: 0:00:02.320
    Facets:       1754
    Volumes:         2
 
-[exit 0, 3 s]
+[exit 0, 7 s]

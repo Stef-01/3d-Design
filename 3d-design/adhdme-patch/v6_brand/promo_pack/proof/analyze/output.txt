@@ -17,4 +17,4 @@ Settings: layer height 0.28 mm (large model, faster) · infill 15-30 % (depends 
 ➡️ Use this file: stl/dog_squircle_220x150_custard_all_colours.stl
 Units: assumed millimetres (the file does not say).
 
-[exit 0, 14 s]
+[exit 0, 13 s]

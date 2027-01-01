@@ -17,18 +17,20 @@ COLOURWAYS = {   # role -> filament key. Stefan, Dec 28: "Make Adhdme ones all c
     'lilac':   {'face': 'lilac', 'border': 'ink', 'letters': 'ink', 'mark': 'purple', 'pill_face': 'lilac', 'pill_text': 'ink', 'mark_ring': 'custard'},
     'night':   {'face': 'ink', 'border': 'white', 'letters': 'white', 'mark': 'lilac', 'pill_face': 'ink', 'pill_text': 'white'},
 }
-# closest Bambu filaments to the brand colours (deltaE 2000 in brackets, from Bambu's own colour list)
+# closest filaments to the brand colours. Jan 1 2027: picked on MEASURED colour where a measured swatch exists
+# (filamentcolors.xyz, printed swatch read with a CHNSpec DS-220 colorimeter; deltaE 2000 as that site reports it).
+# Figures marked maker are the seller's own hex, which can be well off (Bambu Lilac Purple: maker 10.5, measured 15.7).
 FILAMENT = {
-    # Dec 28 picks (pending Stefan): closest custard on sale in AU, and the lilac closest in hue, with a custard outline round the butterfly
-    'custard': ('Siddament Matte Pastel Yellow PLA', '#FFFFBA', 5.4, '#fff0b5'),
-    'custard_banana': ('Polymaker Panchroma Matte Pastel Banana', '#F7D475', 9.8, '#fff0b5'),
-    'custard_bambu': ('Bambu PLA Matte Desert Tan', '#E8DBB7', 7.0, '#fff0b5'),
-    'lilac_bambu': ('Bambu PLA Matte Lilac Purple', '#AE96D4', 10.5, '#d4bcff'),
-    'ink':     ('Bambu PLA Basic Indigo Purple', '#482960', 8.3, '#2b193d'),
-    'purple':  ('Bambu PLA Basic Purple', '#5E43B7', 4.7, '#7137b4'),
+    'custard': ('Siddament Matte Pastel Yellow PLA', '#FFFFBA', 5.4, '#fff0b5'),        # maker hex, no measured swatch exists
+    'custard_bambu': ('Bambu PLA Matte Desert Tan', '#E8DBB7', 7.0, '#fff0b5'),          # maker hex, no measured swatch
+    'custard_cotton': ('Siddament Matte Cotton White PLA', '#E5E0C2', 9.3, '#fff0b5'),   # measured
+    'lilac':   ('Siddament Matte Pastel Purple PLA', '#CAA7DD', 7.8, '#d4bcff'),          # measured (maker hex E0BAFF, 3.1)
+    'lilac_fillamentum': ('Fillamentum Lilac PLA', '#A99FCF', 9.5, '#d4bcff'),           # measured
+    'lilac_bambu': ('Bambu PLA Matte Lilac Purple', '#9389C2', 15.7, '#d4bcff'),          # measured (maker hex AE96D4, 10.5)
+    'ink':     ('Bambu PLA Basic Indigo Purple', '#482960', 8.3, '#2b193d'),              # maker hex, no measured swatch; nothing measured comes closer than 8.7
+    'purple':  ('Siddament Matte Purple PLA', '#6A50A3', 6.5, '#7137b4'),                 # measured (maker hex 694482, 10.1)
+    'purple_bambu': ('Bambu PLA Basic Purple', '#6B6FB2', 17.2, '#7137b4'),               # measured (maker hex 5E43B7, 4.7): the two disagree
     'white':   ('Bambu PLA Basic Jade White', '#FFFFFF', 2.5, '#fffdf8'),
-    'lilac':   ('Bambu PLA Matte Lilac Purple', '#AE96D4', 10.5, '#d4bcff'),
-    'lilac_periwinkle': ('Polymaker Panchroma Matte Pastel Periwinkle', '#ADB4E6', 8.7, '#d4bcff'),
 }
 
 def capsule(W, H): return box(H / 2, H / 2, W - H / 2, H / 2).buffer(H / 2, quad_segs=96)

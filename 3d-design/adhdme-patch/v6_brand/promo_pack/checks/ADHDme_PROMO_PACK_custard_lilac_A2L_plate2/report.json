@@ -1,5 +1,5 @@
 {
- "file": "/mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/ADHDme_PROMO_PACK_custard_lilac_A2L.3mf",
+ "file": "ADHDme_PROMO_PACK_custard_lilac_A2L.3mf",
  "plate": 2,
  "material": "PLA",
  "lines": [
@@ -35,14 +35,14 @@
    "n": 5,
    "name": "Stays up on the moving bed",
    "status": "PASS",
-   "text": "2 mm tall on a 23 mm base, bed slows to 8.0 m/s2 up there, 113 g",
+   "text": "2 mm tall on a 23 mm base, bed slows to 8.0 m/s2 up there, 112 g",
    "tool": "Bambu A2L preset, height rule"
   },
   {
    "n": 6,
    "name": "Colour, time and waste",
    "status": "PASS",
-   "text": "2 h 56 min, 113 g, 8 layers, 4 colours, 10 changes on 8 layers, 3.6 g wasted on colour changes. One colour: 2 h 42 min, 109 g",
+   "text": "2 h 55 min, 112 g, 8 layers, 4 colours, 10 changes on 8 layers, 3.3 g wasted on colour changes. One colour: 2 h 42 min, 109 g",
    "tool": "Bambu Studio 02.09.02.65"
   },
   {
@@ -69,16 +69,16 @@
  ],
  "notes": [],
  "slice": {
-  "seconds": 10565.3076171875,
-  "grams": 112.6630688905716,
+  "seconds": 10555.82421875,
+  "grams": 112.38838946819305,
   "changes": 10,
   "layers": 8,
   "swap_layers": 8,
-  "wasted_g": 3.6129870414733887,
+  "wasted_g": 3.3383076190948486,
   "minutes": {
    "Bottom surface": 31.4,
    "Custom": 6.7,
-   "Flush": 11.7,
+   "Flush": 11.5,
    "Gap infill": 2.4,
    "Inner wall": 4.5,
    "Internal solid infill": 62.6,

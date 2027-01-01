@@ -42,7 +42,7 @@
    "n": 6,
    "name": "Colour, time and waste",
    "status": "PASS",
-   "text": "59 min, 28 g, 8 layers, 4 colours, 11 changes on 8 layers, 4.0 g wasted on colour changes. One colour: 43 min, 24 g",
+   "text": "58 min, 28 g, 8 layers, 4 colours, 11 changes on 8 layers, 3.8 g wasted on colour changes. One colour: 43 min, 24 g",
    "tool": "Bambu Studio 02.09.02.65"
   },
   {
@@ -69,16 +69,16 @@
  ],
  "notes": [],
  "slice": {
-  "seconds": 3542.984619140625,
-  "grams": 28.047710210084915,
+  "seconds": 3535.49853515625,
+  "grams": 27.834772527217865,
   "changes": 11,
   "layers": 8,
   "swap_layers": 8,
-  "wasted_g": 4.005566790699959,
+  "wasted_g": 3.7926291078329086,
   "minutes": {
    "Bottom surface": 7.8,
    "Custom": 6.8,
-   "Flush": 13.0,
+   "Flush": 12.9,
    "Inner wall": 1.2,
    "Internal solid infill": 13.5,
    "Outer wall": 2.4,

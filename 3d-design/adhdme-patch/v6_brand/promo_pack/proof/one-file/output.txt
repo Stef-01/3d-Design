@@ -1,0 +1,13 @@
+$ python /mnt/project-files/skills/3d-design/one_file.py check ADHDme_PROMO_PACK_custard_lilac_A2L.3mf 
+
+PASS  One file: ADHDme_PROMO_PACK_custard_lilac_A2L.3mf
+PASS  Set up for the A2L: 0.20mm Standard @BBL A2L, 4 filaments saved inside
+PASS  Plates named and numbered: 1 Test piece - print first | 2 Promo pack | 3 Dog badges
+PASS  Test piece on plate 1: yes
+PASS  Every part on a plate: 28 parts on 3 plates
+PASS  Opens and slices in Bambu Studio: all 3 plates, no warnings, 6 h 36 and 255 g. 1: 1.0 h 28 g, 2: 2.9 h 112 g, 3: 2.7 h 114 g
+PASS  Fewest plates: 3, and no layout tried does it on fewer
+note: colour changes only on plate 1, 2, 3
+ONE FILE: READY
+
+[exit 0, 43 s]

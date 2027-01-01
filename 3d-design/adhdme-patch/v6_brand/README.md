@@ -10,14 +10,14 @@ Nothing here has been printed. Every hour and gram is a real Bambu Studio 2.9.2.
 | Size | 88 mm round, 100 x 34 capsule, 44 mm butterfly, 76 mm tagline round, 78 x 24 pill, 120 mm round; dog badge 220 x 150 (vest panel size not known yet) |
 | Form | Not square (Stefan, Dec 23). Rounds, capsule, pill, butterfly; dog badge a squircle (Stefan, Dec 28: "Make it a squircle too instead", "For the badge on dog") |
 | Colours | Stefan, Dec 28: "Make Adhdme ones all custard and lilac patches/dispalys". Plum letters and rim, purple butterfly, face custard or lilac |
-| Filament | PLA. Picks waiting on Stefan: Siddament Matte Pastel Yellow (custard), Bambu PLA Matte Lilac Purple (lilac) with a custard outline round the butterfly, Bambu PLA Basic Indigo Purple (plum), Bambu PLA Basic Purple |
+| Filament | PLA. Closest filaments by measured colour (Jan 1 2027, see `pictures/closest_filaments_jan1.png`): custard Siddament Matte Pastel Yellow (maker FFFFBA, deltaE 5.4, no measured swatch, out of stock), lilac Siddament Matte Pastel Purple (measured CAA7DD, 7.8, in stock), with a custard outline round the butterfly; plum Bambu PLA Basic Indigo Purple (maker 482960, 8.3, no measured swatch), purple Siddament Matte Purple (measured 6A50A3, 6.5, out of stock). Bambu Lilac Purple and Bambu Basic Purple measure much further off than their maker colours (15.7 and 17.2). No filament matches any of the four under 5, so every colour will look a little different from the site |
 | Reference | adhdme.au opened Dec 28 in the cloud browser (src/live_site_2026-12-28.jpg); logo.svg and colours from the site's brand pack in the repo |
 
 ## Files
 - `promo_pack/ADHDme_PROMO_PACK_custard_lilac_A2L.3mf`: the print file. Plate 1 test piece (print first), plate 2 the pack, plate 3 the two dog badges.
 - `promo_pack/dog_badge.scad`: OpenSCAD file with sliders for the dog badge size (width, height, curve, thickness). Matches the print file's dog badge within 0.3% in raised area.
 - `promo_pack/SKILLS.md`: the badge route from the checklist and what each skill showed.
-- `pictures/`: spool comparison, set in both colours, dog badges on a Doberman, squircle curves, the pack plates.
+- `pictures/`: closest filaments beside each brand colour (closest_filaments_jan1.png), spool comparison, set in both colours, dog badges on a Doberman, squircle curves, the pack plates.
 - `src/`: brand.py (logo from logo.svg), family.py (every badge), pack.py (nesting and the project file), pictures.py, plate_pic.py, build_badges.py (single badges).
 
 ## Numbers (Bambu Studio)

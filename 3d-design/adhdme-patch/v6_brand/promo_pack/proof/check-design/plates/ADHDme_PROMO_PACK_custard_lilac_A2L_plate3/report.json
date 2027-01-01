@@ -35,14 +35,14 @@
    "n": 5,
    "name": "Stays up on the moving bed",
    "status": "PASS",
-   "text": "2 mm tall on a 33 mm base, bed slows to 8.0 m/s2 up there, 115 g",
+   "text": "2 mm tall on a 33 mm base, bed slows to 8.0 m/s2 up there, 114 g",
    "tool": "Bambu A2L preset, height rule"
   },
   {
    "n": 6,
    "name": "Colour, time and waste",
    "status": "PASS",
-   "text": "2 h 41 min, 115 g, 8 layers, 4 colours, 12 changes on 8 layers, 4.3 g wasted on colour changes. One colour: 2 h 24 min, 110 g",
+   "text": "2 h 41 min, 114 g, 8 layers, 4 colours, 12 changes on 8 layers, 4.0 g wasted on colour changes. One colour: 2 h 24 min, 110 g",
    "tool": "Bambu Studio 02.09.02.65"
   },
   {
@@ -69,16 +69,16 @@
  ],
  "notes": [],
  "slice": {
-  "seconds": 9679.423828125,
-  "grams": 114.70176911354065,
+  "seconds": 9672.3876953125,
+  "grams": 114.48882555961609,
   "changes": 12,
   "layers": 8,
   "swap_layers": 8,
-  "wasted_g": 4.25898939371109,
+  "wasted_g": 4.0460458397865295,
   "minutes": {
    "Bottom surface": 31.7,
    "Custom": 6.7,
-   "Flush": 14.0,
+   "Flush": 13.9,
    "Gap infill": 0.9,
    "Inner wall": 2.8,
    "Internal solid infill": 57.6,

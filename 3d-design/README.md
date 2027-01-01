@@ -4,7 +4,7 @@ Every design in one place, with its current print file. **No print has been reco
 
 | Design | Print this file | Start with |
 |---|---|---|
-| [ADHDme badges](adhdme-patch/v6_brand) | [ADHDme_PROMO_PACK_custard_lilac_A2L.3mf](adhdme-patch/v6_brand/promo_pack/ADHDme_PROMO_PACK_custard_lilac_A2L.3mf) | Plate 1, the test piece. The filament picks are still open |
+| [ADHDme badges](adhdme-patch/v6_brand) | [ADHDme_PROMO_PACK_custard_lilac_A2L.3mf](adhdme-patch/v6_brand/promo_pack/ADHDme_PROMO_PACK_custard_lilac_A2L.3mf) | Plate 1, the test piece. The closest filaments are in its README |
 | [AirPods Max jet](airpods-max-stealth) | [AirPods_Max_jet_A2L.3mf](airpods-max-stealth/print_file/AirPods_Max_jet_A2L.3mf) | The [strap fit set](airpods-max-stealth/v5_strap_fit_set), 22 min |
 | [Bathroom station](bathroom-station) | [Bathroom_station_A2L.3mf](bathroom-station/dune/print_file/Bathroom_station_A2L.3mf) | Plate 1, the fit test |
 | [Biscoff sign and tags](biscoff-sign-and-tags) | [2_bone_tag_only.3mf](biscoff-sign-and-tags/print_files/2_bone_tag_only.3mf) | The full plate and the paw tag aren't here, see below. The Dec 28 audit found faults still to fix in these files |

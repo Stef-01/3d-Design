@@ -1,12 +1,12 @@
-$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/preview.py stl/dog_squircle_220x150_custard_all_colours.stl -o /mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/preview/preview.png --views all
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/preview.py stl/dog_squircle_220x150_custard_all_colours.stl -o /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/preview/preview.png --views all
 
-📸 perspective, front, side, top rendered with Blender in 20.7 s
+📸 perspective, front, side, top rendered with Blender in 36.6 s
 Size: 220.0 × 150.0 × 1.4 mm (X × Y × Z, as Bambu Studio reads the file) · 48,164 triangles · colour: preview
 ➡️ Use this file: /mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/preview/preview.png
 Rendering all with Blender…
-  frame 1/4 (7.6 s)
-  frame 2/4 (2.3 s)
-  frame 3/4 (2.3 s)
-  frame 4/4 (5.8 s)
+  frame 1/4 (5.6 s)
+  frame 2/4 (2.1 s)
+  frame 3/4 (2.0 s)
+  frame 4/4 (5.3 s)
 
-[exit 0, 23 s]
+[exit 0, 39 s]
