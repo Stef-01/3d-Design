@@ -1,0 +1,187 @@
+{
+  "printer": "Bambu Lab A2L 0.4 nozzle",
+  "filament": [
+    "Generic PETG @BBL A2L"
+  ],
+  "placements": [
+    {
+      "plate": 2,
+      "object": "1",
+      "bounds_mm": [
+        [
+          8.7,
+          45.4835,
+          0.0
+        ],
+        [
+          321.3,
+          98.5165,
+          31.1127
+        ]
+      ]
+    },
+    {
+      "plate": 2,
+      "object": "2",
+      "bounds_mm": [
+        [
+          8.7,
+          127.3726,
+          0.0
+        ],
+        [
+          321.3,
+          172.6274,
+          22.6274
+        ]
+      ]
+    },
+    {
+      "plate": 2,
+      "object": "3",
+      "bounds_mm": [
+        [
+          79.2,
+          204.2,
+          0.0
+        ],
+        [
+          250.8,
+          225.8,
+          26.7
+        ]
+      ]
+    },
+    {
+      "plate": 2,
+      "object": "4",
+      "bounds_mm": [
+        [
+          93.0,
+          244.15,
+          0.0
+        ],
+        [
+          237.0,
+          253.85,
+          2.6
+        ]
+      ]
+    },
+    {
+      "plate": 2,
+      "object": "5",
+      "bounds_mm": [
+        [
+          253.5,
+          263.5077,
+          0.0
+        ],
+        [
+          276.5,
+          286.4923,
+          14.0
+        ]
+      ]
+    },
+    {
+      "plate": 2,
+      "object": "6",
+      "bounds_mm": [
+        [
+          82.75,
+          276.5,
+          0.0
+        ],
+        [
+          227.25,
+          301.5,
+          21.85
+        ]
+      ]
+    },
+    {
+      "plate": 2,
+      "object": "7",
+      "bounds_mm": [
+        [
+          39.0,
+          264.0,
+          0.0
+        ],
+        [
+          71.0,
+          296.0,
+          22.0
+        ]
+      ]
+    },
+    {
+      "plate": 1,
+      "object": "8",
+      "bounds_mm": [
+        [
+          90.5,
+          161.0,
+          0.0
+        ],
+        [
+          149.5,
+          173.0,
+          11.0
+        ]
+      ]
+    },
+    {
+      "plate": 1,
+      "object": "9",
+      "bounds_mm": [
+        [
+          176.6,
+          162.0,
+          0.0
+        ],
+        [
+          213.4,
+          172.0,
+          6.5
+        ]
+      ]
+    },
+    {
+      "plate": 1,
+      "object": "10",
+      "bounds_mm": [
+        [
+          135.0,
+          94.0,
+          0.0
+        ],
+        [
+          195.0,
+          130.0,
+          20.5
+        ]
+      ]
+    },
+    {
+      "plate": 1,
+      "object": "11",
+      "bounds_mm": [
+        [
+          151.0,
+          204.9,
+          0.0
+        ],
+        [
+          179.0,
+          217.1,
+          5.0
+        ]
+      ]
+    }
+  ],
+  "slicer": "Bambu Studio 02.09.02.65",
+  "return_code": 0,
+  "notes": "No plate warnings. CLI logged missing full preset lookup files and T65535 during stock A2L AMS unload. Re-slice locally and review before printing."
+}
