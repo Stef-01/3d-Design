@@ -2,7 +2,9 @@
 
 Older shapes, files and pictures of the designs on [main](../../tree/main), zipped by design. They are kept for reference only. The current print files are listed in [3d-design/README.md](../main/3d-design/README.md) on main.
 
-Each zip holds its files at their original paths, so unpacking one at the top of a copy of main puts them back where the notes expect them. Files with a private phone number were left out here too.
+`slicer-output/` holds G-code for the current designs too, made by the slicers during checks. Slice the print file again rather than sending these to a printer.
+
+Each zip holds its files at their original paths, so unpacking one at the top of a copy of main puts them back where the notes expect them.
 
 The pipe tower zips contain parts of "Modular Hydroponic Tower" by blove (Printables 720081, CC BY-NC 4.0), changed. Not for sale.
 
@@ -26,6 +28,14 @@ The pipe tower zips contain parts of "Modular Hydroponic Tower" by blove (Printa
 - `bathroom-station/pictures.zip`
 - `bathroom-station/stl.zip`
 - `biscoff-sign-and-tags/v1_black_cream_brown.zip`
+- `doberman/v1_first_edit.zip`
+- `doberman/v2_floppy_ears_long_tail.zip`
+- `doberman/v2_reference_match.zip`
+- `doberman/v3_final_floppy_biscoff.zip`
+- `doberman/v4_final_biscoff_italic.zip`
+- `doberman/v4_final_biscoff_italic_alt_cormorant.zip`
+- `doberman/v4_final_biscoff_italic_alt_greatvibes.zip`
+- `doberman/v5_sleek_tested.zip`
 - `jet-rain-planter/src_work.zip`
 - `jet-rain-planter/v1.zip`
 - `sculptural-tower/earlier_versions.zip`
@@ -42,3 +52,22 @@ The pipe tower zips contain parts of "Modular Hydroponic Tower" by blove (Printa
 - `skincare-station/earlier_two_row_spray.zip`
 - `skincare-station/flow_pictures_first_two.zip`
 - `skincare-station/flow_shelved_lilies_ribbon.zip`
+- `slicer-output/3d-design/small_files.zip`
+- `slicer-output/adhdme-patch/small_files.zip`
+- `slicer-output/airpods-max-stealth/small_files.zip`
+- `slicer-output/bathroom-station/dune_proof_orca_orca_plate_2.gcode.zip`
+- `slicer-output/bathroom-station/dune_proof_orca_orca_sliced.gcode.3mf.zip`
+- `slicer-output/bathroom-station/small_files.zip`
+- `slicer-output/jet-rain-planter/small_files.zip`
+- `slicer-output/jet-rain-planter/tests_slice_a2l_planter_body.gcode.zip`
+- `slicer-output/jet-rain-planter/tests_slice_planter_body.gcode.zip`
+- `slicer-output/shower-station/checks_holder_route_proof_orca_orca_plate_2.gcode.zip`
+- `slicer-output/shower-station/checks_holder_route_proof_orca_orca_sliced.gcode.3mf.zip`
+- `slicer-output/shower-station/earlier_ribbed_ledge_dec29_replaced_checks_holder_route_proof_orca_orca_plate_2.gcode.zip`
+- `slicer-output/shower-station/earlier_ribbed_ledge_dec29_replaced_checks_holder_route_proof_orca_orca_sliced.gcode.3mf.zip`
+- `slicer-output/shower-station/small_files.zip`
+- `slicer-output/skincare-station/earlier_two_row_lockbar_proof_orca_orca_plate_2.gcode.zip`
+- `slicer-output/skincare-station/earlier_two_row_lockbar_proof_orca_orca_sliced.gcode.3mf.zip`
+- `slicer-output/skincare-station/proof_orca_orca_plate_1.gcode.zip`
+- `slicer-output/skincare-station/proof_orca_orca_sliced.gcode.3mf.zip`
+- `slicer-output/skincare-station/small_files.zip`
