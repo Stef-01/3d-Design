@@ -14,7 +14,7 @@ at() { # at DIR REPO COMMIT [sparse paths...]
 # CAD and mesh tools (Python 3.12: CadQuery's kernel has no 3.13 wheels)
 [ -d venv ] || uv venv -q --python 3.12 venv
 uv pip install -q --python venv/bin/python cadquery==2.8.0 build123d==0.12.0 trimesh==5.2.6 manifold3d==4.0.0 shapely==2.2.0 pymeshlab==2025.7.post1 lib3mf==2.5.0 \
-  numpy scipy networkx lxml rtree Pillow matplotlib pyrender vtk opencv-contrib-python-headless ezdxf reportlab paho-mqtt requests build123d-mcp==0.3.93 mesh-repair-mcp==0.6.0 
+  'numpy<2.6' scikit-image==0.26.0 scipy networkx lxml rtree Pillow matplotlib pyrender vtk opencv-contrib-python-headless ezdxf reportlab paho-mqtt requests build123d-mcp==0.3.93 mesh-repair-mcp==0.6.0 
 # the two bundled packages: only when missing, since pip can't replace them in place
 venv/bin/python -c 'import print3d' 2>/dev/null || uv pip install -q --python venv/bin/python "$B/print3d-blender-x2d__mfranzon"
 [ -x venv/bin/p3d ] || uv pip install -q --python venv/bin/python "$B/print3d-kit__skurzynowski"
