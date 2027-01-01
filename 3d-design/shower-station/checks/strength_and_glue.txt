@@ -1,0 +1,19 @@
+hair scrubber peg, 100 N (10 kg) down at 60 mm {'sf': 2.0, 'layer': 9.9, 'flat': 10.3, 'moves': 0.6, 'pitch': 2.2}
+hair scrubber peg, 60 N sideways {'sf': 3.8, 'layer': 5.2, 'flat': 5.5, 'moves': 0.4, 'pitch': 2.2}
+body scrubber peg, 100 N down at 50 mm {'sf': 2.3, 'layer': 8.9, 'flat': 9.1, 'moves': 0.4, 'pitch': 2.0}
+front of the shampoo seat, 100 N pull outwards {'sf': 7.3, 'layer': 2.7, 'flat': 2.9, 'moves': 0.2, 'pitch': 2.3}
+front of the body wash seat, 100 N pull outwards {'sf': 8.5, 'layer': 0.0, 'flat': 4.6, 'moves': 0.1, 'pitch': 2.1}
+mitt post, 50 N tug down on the top {'sf': 32.2, 'layer': 0.0, 'flat': 1.2, 'moves': 0.1, 'pitch': 1.9}
+mitt post, 30 N pull forward at the top {'sf': 2.2, 'layer': 0.6, 'flat': 17.8, 'moves': 10.9, 'pitch': 1.9}
+mitt post, 30 N push sideways at the top {'sf': 3.3, 'layer': 0.0, 'flat': 11.9, 'moves': 2.7, 'pitch': 1.9}
+socket of the post, the same 30 N forward {'sf': 3.2, 'layer': 6.2, 'flat': 6.3, 'moves': 0.2, 'pitch': 2.8}
+all full and wet 2.91 kg: left half 1.59, right half 1.32. Glue beads spread to 10 mm. Limits 7 kPa for years at rest, 138 for a short pull
+whole ledge at rest, halves glued together: 29 N, 22 beads, 215 cm2: slides at 1.3 kPa, peels at 4.0 kPa; with half the beads gone 3 and 8
+whole ledge, 6 kg press on a pump: 89 N, 22 beads, 215 cm2: slides at 4.1 kPa, peels at 18.9 kPa; with half the beads gone 8 and 38
+whole ledge, 20 kg grab on the front: 229 N, 22 beads, 215 cm2: slides at 10.6 kPa, peels at 54.3 kPa; with half the beads gone 21 and 109
+left half at rest: 16 N, 11 beads, 126 cm2: slides at 1.2 kPa, peels at 3.5 kPa; with half the beads gone 2 and 7
+right half at rest: 13 N, 11 beads, 89 cm2: slides at 1.5 kPa, peels at 4.6 kPa; with half the beads gone 3 and 9
+left half, 6 kg press on a pump: 76 N, 11 beads, 126 cm2: slides at 6.0 kPa, peels at 27.0 kPa; with half the beads gone 12 and 54
+right half, 6 kg press on a pump: 73 N, 11 beads, 89 cm2: slides at 8.2 kPa, peels at 42.8 kPa; with half the beads gone 16 and 86
+left half, 20 kg grab on the front: 216 N, 11 beads, 126 cm2: slides at 17.1 kPa, peels at 82.7 kPa; with half the beads gone 34 and 165
+right half, 20 kg grab on the front: 213 N, 11 beads, 89 cm2: slides at 24.0 kPa, peels at 133.2 kPa; with half the beads gone 48 and 266

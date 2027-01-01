@@ -1,0 +1,11 @@
+0_test_piece.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 310 x 300 x 74 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 7 parts, 69,444 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 6 mm in, 5.0 MPa, 3.8x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 37 mm tall on a 16 mm base, bed slows to 6.9 m/s2 up there, 160 g
+PASS    6. Colour, time and waste: 4 h 18 min, 160 g, 265 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PETG HF @BBL A2L
+(173 s, report in chk/v5_0_test_piece)

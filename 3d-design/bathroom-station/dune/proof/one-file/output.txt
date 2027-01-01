@@ -1,0 +1,12 @@
+$ python /mnt/project-files/skills/3d-design/one_file.py check print_file/Bathroom_station_A2L.3mf 
+
+PASS  One file: Bathroom_station_A2L.3mf
+PASS  Set up for the A2L: 0.20mm Standard @BBL A2L, 2 filaments saved inside
+PASS  Plates named and numbered: 1 Fit test first, with the brown parts | 2 Both units
+PASS  Test piece on plate 1: yes
+PASS  Every part on a plate: 22 parts on 2 plates
+PASS  Opens and slices in Bambu Studio: all 2 plates, no warnings, 32 h 05 and 895 g. 1: 6.0 h 204 g, 2: 26.1 h 691 g
+PASS  Fewest plates: 2, and no layout tried does it on fewer
+ONE FILE: READY
+
+[exit 0, 83 s]

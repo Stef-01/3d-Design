@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool qa_check -- --objects Dog --profile print --max-tris 900000 && python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool review_shots -- --objects Dog --res 420 --out /root/work/sr/figure/proof/asset-qa/four_views.png
+
+{"ok":true,"pass":true,"errors":[],"warnings":[],"skipped":[],"ground_z":0.0,"zfighting":[],"floating":[],"back_to_back":[],"enclosed":[],"objects":{"Dog":{"verts":192749,"faces":385494,"tris":385494,"ngons":0,"boundary_edges":0,"nonmanifold_edges":0,"wire_edges":0,"loose_verts":0,"degenerate_faces":0,"zero_length_edges":0,"inconsistent_normals_edges":0,"duplicate_verts":0,"islands":1,"inside_out_islands":0,"scale":[1.0,1.0,1.0],"materials":0,"uv_maps":0}}}
+{"ok":true,"sheet":"/root/work/sr/figure/proof/asset-qa/four_views.png","views":["/root/work/sr/figure/proof/asset-qa/four_views_front.png","/root/work/sr/figure/proof/asset-qa/four_views_right.png","/root/work/sr/figure/proof/asset-qa/four_views_top.png","/root/work/sr/figure/proof/asset-qa/four_views_three_quarter.png"],"layout":"2x2","order":["front","right","top","three_quarter"]}
+
+[exit 0, 10 s]

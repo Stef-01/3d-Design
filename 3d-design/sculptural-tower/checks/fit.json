@@ -1,0 +1,64 @@
+{
+ "segment on segment": {
+  "locked, mm3": 0.04,
+  "locked, lifted 0.4 mm (should be held)": 25.9,
+  "drop in at +20 deg": 4.7,
+  "twist, mm3 at each step": [
+   3.25,
+   7.85,
+   7.85,
+   7.58,
+   8.25,
+   7.57,
+   36.05
+  ]
+ },
+ "crown on segment": {
+  "locked, mm3": 0.04,
+  "locked, lifted 0.4 mm (should be held)": 25.9,
+  "drop in at +20 deg": 4.69,
+  "twist, mm3 at each step": [
+   3.25,
+   7.81,
+   7.8,
+   7.53,
+   8.25,
+   7.53,
+   36.0
+  ]
+ },
+ "cap on crown": {
+  "locked, mm3": 0.04,
+  "locked, lifted 0.4 mm (should be held)": 25.9,
+  "drop in at +20 deg": 4.7,
+  "twist, mm3 at each step": [
+   3.25,
+   8.27,
+   8.27,
+   8.26,
+   8.25,
+   8.26,
+   36.47
+  ]
+ },
+ "segment on tank lid": {
+  "locked, mm3": 0.04,
+  "locked, lifted 0.4 mm (should be held)": 25.9,
+  "drop in at +20 deg": 2.49,
+  "twist, mm3 at each step": [
+   3.25,
+   6.06,
+   6.06,
+   6.05,
+   6.04,
+   6.05,
+   34.26
+  ]
+ },
+ "shower in crown": 0.48,
+ "basket in pocket": 0.0,
+ "blank in pocket": 0.0,
+ "lid on tank": 0.0,
+ "hatch on tank": 0.0,
+ "hatch against lid": 0.0
+}

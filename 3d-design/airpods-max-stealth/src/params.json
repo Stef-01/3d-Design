@@ -1,0 +1,15 @@
+{
+  "_note": "Change cup_w / cup_h / cup_r after printing the fit-gauge set, then rerun: /opt/3d/venv/bin/python build.py",
+  "cup_w": 83.0,
+  "cup_h": 92.0,
+  "cup_r": 27.0,
+  "roundover": 2.0,
+  "clearance": 0.3,
+  "wall": 2.4,
+  "dome": 7.5,
+  "ridge": 9.5,
+  "skirt": 10.0,
+  "finger_w": 34.0,
+  "finger_t": 1.6,
+  "grip": 0.5
+}

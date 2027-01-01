@@ -1,0 +1,12 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/preview.py hang_bone_1.stl -o /root/work/sr/badge/proof/preview/preview.png --views all
+
+📸 perspective, front, side, top rendered with Blender in 8.1 s
+Size: 42.6 × 82.0 × 3.4 mm (X × Y × Z, as Bambu Studio reads the file) · 16,364 triangles · colour: preview
+➡️ Use this file: /root/work/sr/badge/proof/preview/preview.png
+Rendering all with Blender…
+  frame 1/4 (1.7 s)
+  frame 2/4 (1.2 s)
+  frame 3/4 (1.0 s)
+  frame 4/4 (2.6 s)
+
+[exit 0, 9 s]

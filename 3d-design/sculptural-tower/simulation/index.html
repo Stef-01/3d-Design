@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grow tower simulation</title>
+<meta name="claude:search" content="An interactive 3D simulation of a white twisted hydroponic grow tower. A 20-step guided tour follows the water, a crop from seed to harvest and what goes wrong. Then build your own: swap pumps, filters, plants and light, look inside each pump, and see flow and harvest change. A private diary tracks a real tower day by day, with jobs, pH, food strength and weights. Lettuce, spinach, cabbage, kale, basil and strawberries. Sunlit apricot room, white panels. Also a vertical garden or aeroponic tower explainer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/"}}</script>
+</head><body>
+<main id="app" data-mode="tour">
+  <div id="stage"><div id="gl"></div><div id="labels" aria-hidden="true"></div>
+    <header><h1>Grow tower</h1><div class="switch" role="group" aria-label="What to do"><button id="m-tour" aria-pressed="true">Guided tour</button><button id="m-build" aria-pressed="false">Build</button><button id="m-diary" aria-pressed="false">My tower</button></div></header>
+    <p id="load" role="status">Loading the 3D tower</p>
+    <div id="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">&minus;</button></div>
+    <div id="views" class="switch" role="group" aria-label="How to look at it"><button data-v="whole">Whole</button><button data-v="cut">Inside</button><button data-v="apart">Apart</button></div>
+    <div id="dock"><button id="play" class="round" aria-label="Play the season"></button><div id="dockmain"><p><b id="d-day"></b> <span id="d-stage"></span></p><input type="range" id="day" min="0" max="70" step="1" value="30" aria-label="Day"><p id="d-task"></p></div></div>
+  </div>
+  <section id="card" aria-label="Guided tour"><div id="acts"></div><h2 id="t-title" tabindex="-1"></h2><p id="t-text" aria-live="polite"></p><div id="t-try"></div><p class="big" id="t-big"><b id="t-num"></b> <span id="t-unit"></span></p>
+    <div class="nav"><button id="prev" class="btn quiet">Back</button><button id="next" class="btn">Next</button><button id="auto" class="link" aria-pressed="false">Play all</button><button id="voice" class="link" aria-pressed="false">Read aloud</button></div></section>
+  <aside id="panel" aria-label="Build your own">
+    <div id="result" aria-live="polite"><p class="big"><b id="r-kg"></b> <span id="r-crop"></span></p><p id="r-when"></p><p id="r-vs" hidden></p></div>
+    <ul id="health"></ul>
+    <div id="coach" hidden><p id="c-text"></p><button id="c-do" class="btn">Do it</button></div>
+    <div id="rows"></div>
+    <figure><figcaption>How it's going <span id="ch-note"></span></figcaption><svg id="chart" role="img" aria-label="Weight and water flow through the season"></svg></figure>
+    <div class="nav"><button id="save" class="btn quiet">Save to compare</button><button id="reset" class="link">Start over</button></div>
+  </aside>
+  <aside id="diary" aria-label="My tower, a diary"></aside>
+</main>
+<section class="band pale"><div class="wrap"><h2>More water stops helping at about 650 litres an hour</h2><p class="lead">Below that, some shower holes go dry and the plants under them stay small. Above it, you only pay for heat. The line is your setup. Tap a crop to grow it.</p><div id="curves"></div></div></section>
+<section class="band ink"><div class="wrap"><h2>What I'd buy and how I'd run it</h2><ol id="fixes">
+  <li><b>A 20 W pump</b>The $121 Reefe RP1500 or the $70 Aqua One 2300. A 40 W pump grows the same lettuce and warms the tank more.</li>
+  <li><b>A sponge over the pump</b>It barely slows the water. Rinse it every 2 weeks. The shower's holes are 4.8 mm, so a finer filter only adds chores.</li>
+  <li><b>No canister filter</b>It cuts this pump to about 540 litres an hour, and one side of the tower goes dry.</li>
+  <li><b>15 on, 45 off</b>Change to 15 on, 15 off above 30 C, when half-grown roots can dry out in about 40 minutes.</li></ol></div></section>
+<section class="band white"><div class="wrap narrow">
+  <details open><summary>How far to trust it</summary><ul>
+    <li><b>Solid:</b> the lift, pump and shower sums. The Reefe figures use the maker's flow table.</li>
+    <li><b>Fair:</b> lettuce growth, fitted to a published trial.</li>
+    <li><b>Rough:</b> the other five crops. Each curve goes through one or two published weights, from other towers and channels. Strawberries vary most: trials gave from under 60 to about 490 g a plant.</li>
+    <li><b>My guesses:</b> how fast each filter clogs, how badly a dry plant is held back, how long roots stay wet, and how fast the tank warms.</li>
+    <li><b>Diary jobs:</b> how often to test, rinse and weigh is my own schedule. The guides I read say to test often but give no number of days.</li>
+    <li><b>Drawn to explain:</b> the pump and filter close-ups are not to scale.</li>
+    <li><b>Unknown until printed:</b> leaks, algae, and how real roots steer the water. Nothing has been printed or filled yet.</li></ul></details>
+  <details><summary>What the tests say</summary><div id="tests"></div></details>
+  <details><summary>Where the facts come from</summary><ul id="src">
+    <li><a href="https://scielo.br/j/hb/a/ytQfJ9fyyHCjtRZrPtpZJNx/?lang=en">Lettuce and water flow</a>: in channels, 1 litre a minute beat 2 and 4, and half a litre cut the weight by 28%</li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8465728">Chard and water flow</a>: weight rose 26% from 2 to 4 litres a minute, then fell 44% at 6</li>
+    <li><a href="https://www.mdpi.com/2311-7524/10/2/117">Lettuce in 2.25 m towers</a>: 149 g heads, 40 to 50 mL a plant a day</li>
+    <li><a href="https://www.mdpi.com/2073-4395/14/12/2949">Lettuce growth and light</a>: 32 g at day 12, 128 g at day 24, 170 g at day 33</li>
+    <li><a href="https://www.mdpi.com/2311-7524/8/8/749">Cooling the water in summer</a>: 9 to 21% heavier lettuce</li>
+    <li><a href="https://journals.ashs.org/downloadpdf/view/journals/hortsci/56/6/article-p687.pdf">Spinach in water culture</a>: about 7 g a plant 19 to 20 days after moving</li>
+    <li><a href="https://www.mdpi.com/1784248">Spinach in warm water</a>: most plants died or stayed stunted at 29 to 30 C</li>
+    <li><a href="https://www.mdpi.com/2073-4395/14/3/579">Chinese cabbage in channels</a>: 271 to 347 g a head at 42 days</li>
+    <li><a href="https://www.greenhousegrower.com/varieties/vegetables/5-top-takeaways-from-trial-of-hydroponic-kale-cultivars/">Kale varieties</a>: 115 to 468 g a plant 4 weeks after moving</li>
+    <li><a href="https://www.frontiersin.org/articles/10.3389/fpls.2023.1174823/pdf">Basil under different light</a>: 43 g a plant at about 45 days</li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11860082/">Strawberries in four systems</a>: under 60 g a plant in 129 days</li>
+    <li><a href="https://ageconsearch.umn.edu/record/353940/files/16_5_pgs33-40.pdf">Strawberries in vertical pots</a>: 425 to 493 g a plant in a season</li>
+    <li><a href="https://extension.illinois.edu/blogs/commercial-fruit-and-vegetable-growers/2023-10-27-hydroponic-day-neutral-strawberry">Strawberries in stacks, Illinois</a>: 0.48 to 0.76 lb a plant, May to October</li>
+    <li><a href="https://ohceac.osu.edu/CEBPI-Photosynthetic-Lighting">Strawberry light, Ohio State</a>: 10 to 12 units a day at least, 20 to 25 best</li>
+    <li><a href="https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html">Food strength and pH by crop</a>, Oklahoma State. Kale isn't listed there, so I used a leafy green range</li>
+    <li><a href="https://agriculture.vic.gov.au/farm-management/water/irrigation/drip-irrigation/filtration-for-drip-irrigation">Filter types</a>, Agriculture Victoria</li>
+    <li><a href="https://cdn.shopify.com/s/files/1/1987/5531/files/A024-Manual-Disc.pdf">Disc filter pressure chart</a>: 0.6 psi at 5 gallons a minute</li>
+    <li><a href="https://www.fishforums.net/threads/external-filter-tests.370607/page-2">Canister filters, timed by owners</a>: 31 to 93% of the label flow</li>
+    <li><a href="https://www.sciencing.com/how-does-5655247-magnetic-drive-pump-works/">How a magnetic drive pump works</a></li>
+    <li><a href="https://cnseaflo.en.made-in-china.com/product/SBQJYDPrIicm/China-Seaflo-12V-Water-Pump-for-Irrigation.html">Diaphragm pump</a>: 3.8 litres a minute, up to 4 A at 12 V</li>
+    <li><a href="https://www.firgelliauto.com/es/blogs/mechanisms/compressed-air-lift-system">Air lift pumps</a>: below about 40% depth they stop pumping</li>
+    <li><a href="https://stg.robu.in/wp-content/uploads/2022/08/KHS-Peristaltic-Pump-Data-Sheet.pdf">Peristaltic pump data sheet</a>: 260 mL a minute</li>
+    <li><a href="https://asctanks.com.au/product/reefe-rp2400lv-circulation-pump">Reefe flow table</a>, read on a shop's page</li></ul></details></div></section>
+<script>setTimeout(()=>{if(!window.towerOk)document.getElementById("load").textContent="The 3D part didn't load. Check your connection and reload."},15000)</script>
+<script type="module" src="app.js"></script>
+</body></html>

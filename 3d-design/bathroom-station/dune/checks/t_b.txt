@@ -1,0 +1,41 @@
+PASS teeth: sole overlaps the body by 0.00 mm3
+PASS teeth: key overlaps the body by 0.00 mm3
+PASS teeth: mouth sits in its seat, overlap 0.00 mm3
+PASS teeth: mouth lifts straight out past everything else, worst catch 0.00 mm3
+PASS teeth: floss sits in its seat, overlap 0.00 mm3
+PASS teeth: floss lifts straight out past everything else, worst catch 0.00 mm3
+PASS teeth: brush0 sits in its seat, overlap 0.01 mm3
+PASS teeth: brush0 lifts straight out past everything else, worst catch 0.35 mm3
+PASS teeth: brush1 sits in its seat, overlap 0.02 mm3
+PASS teeth: brush1 lifts straight out past everything else, worst catch 0.43 mm3
+PASS teeth: mat_mouth lifts straight out for rinsing, worst catch 0.00 mm3
+PASS teeth: mat_drip lifts straight out for rinsing, worst catch 0.00 mm3
+PASS teeth: mat_paste lifts straight out for rinsing, worst catch 0.00 mm3
+PASS teeth: key pulls straight out past brushes, floss and tube, worst catch 0.00 mm3
+PASS teeth: soft tube part presses into its wall at most 0.00 mm
+PASS teeth: soft tube part presses into its wall at most 0.00 mm
+PASS teeth: soft tube part presses into its wall at most 0.51 mm
+PASS teeth: soft tube part presses into its wall at most 0.00 mm
+PASS teeth: walls beside the toothpaste cap stand 56 and 84 mm above its floor, front 68; the knock test needs 52
+PASS shave: sole overlaps the body by 0.01 mm3
+PASS shave: spring overlaps the body by 2.82 mm3
+PASS shave: plug_razor overlaps the body by 0.00 mm3
+PASS shave: plug_clip0 overlaps the body by 0.00 mm3
+PASS shave: plug_clip1 overlaps the body by 0.00 mm3
+PASS shave: soap sits in its seat, overlap 0.00 mm3
+PASS shave: soap lifts straight out past everything else, worst catch 0.00 mm3
+PASS shave: can sits in its seat, overlap 0.00 mm3
+PASS shave: can lifts straight out past everything else, worst catch 0.00 mm3
+PASS shave: razor sits in its seat, overlap 0.00 mm3
+PASS shave: comb sits in its seat, overlap 0.00 mm3
+PASS shave: comb lifts straight out past everything else, worst catch 0.00 mm3
+PASS shave: blade sits in its seat, overlap 0.00 mm3
+PASS shave: blade lifts straight out past everything else, worst catch 0.00 mm3
+PASS shave: clip0 sits in its seat, overlap 0.00 mm3
+PASS shave: clip0 lifts straight out past everything else, worst catch 0.00 mm3
+PASS shave: clip1 sits in its seat, overlap 0.00 mm3
+PASS shave: clip1 lifts straight out past everything else, worst catch 0.00 mm3
+PASS shave: mat_can lifts straight out for rinsing, worst catch 0.00 mm3
+PASS shave: mat_soap lifts straight out for rinsing, worst catch 0.00 mm3
+PASS shave: mat_drip lifts straight out for rinsing, worst catch 0.00 mm3
+ALL PASS

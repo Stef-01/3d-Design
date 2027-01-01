@@ -14,3 +14,8 @@ The board records a personal revision of Amethyst3D's lap desk. The rotating ill
 
 ## Slicing notes
 Bambu Studio 02.09.02.65 returned success with empty plate warning fields for both projects. The CLI also logged missing machine_full/process_full preset lookups and flagged the stock T65535 AMS unload command in the A2L end routine. These are unsliced 3MF projects. Select the installed A2L profile and actual spool, re-slice, inspect supports and clearances, and resolve any warnings before printing. No print or load test has been performed.
+
+## All designs, source files and skills
+- [3d-design/](3d-design): every design with its current print file, pictures, source and checks. Start with its [README](3d-design/README.md). None of these has a recorded print yet.
+- [skills/](skills): the design and printing skills, with [CHECKLIST.md](skills/3d-design/CHECKLIST.md) as the starting point, and who made each one.
+- [older-versions](../../tree/older-versions): replaced versions, on their own branch. Don't print them.

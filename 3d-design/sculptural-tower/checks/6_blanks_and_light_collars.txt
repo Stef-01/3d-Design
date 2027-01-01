@@ -1,0 +1,10 @@
+6_blanks_and_light_collars.3mf: 6 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 317 x 307 x 12 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 17 parts, 39,336 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 2 mm in, 0.0 MPa, 99.0x margin
+PASS    5. Stays up on the moving bed: 12 mm tall on a 90 mm base, bed slows to 7.6 m/s2 up there, 153 g
+PASS    6. Colour, time and waste: 3 h 40 min, 153 g, 60 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+(28 s, report in chk/6_blanks_and_light_collars)

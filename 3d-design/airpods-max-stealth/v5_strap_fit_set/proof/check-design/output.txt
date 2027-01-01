@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/check_all.py /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/check-design/plates AirPods_strap_fit_set_A2L.3mf -- --hold 165,178.3,5,12 --push '206.5,191.4,5>3.65,0,0' --push '123.5,191.4,5>-3.65,0,0'
+
+AirPods_strap_fit_set_A2L.3mf: 7 pass, 0 fail, 2 not run
+1 plates checked: 1 with no failed line, 0 with at least one. 0.4 h and 6 g in all.
+
+[exit 0, 9 s]

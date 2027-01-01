@@ -1,0 +1,7 @@
+$ python /mnt/project-files/skills/3d-design/3d-printing-bambu__TrillyD13/scripts/project_3mf.py inspect --project plate.3mf
+
+bed 330 x 320 mm   plate stride 396 x 384
+plates: 1   objects: 1   parts: 1
+  3D/Objects/object_1.model          id=  1 v=192749 t=385494 painted=-
+
+[exit 0, 2 s]

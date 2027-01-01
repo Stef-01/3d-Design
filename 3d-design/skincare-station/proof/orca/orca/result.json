@@ -1,0 +1,21 @@
+{
+	"error_string": "Success.",
+	"export_time": 9,
+	"layer_height": 0.23999999463558197,
+	"plate_index": 0,
+	"prepare_time": 1,
+	"return_code": 0,
+	"sliced_plates": [
+		{
+			"id": 1,
+			"sliced_time": 35,
+			"sliced_time_with_cache": 23,
+			"triangle_count": 323568,
+			"warning_message": ""
+		}
+	],
+	"sparse_infill_density": 10.0,
+	"strict_mode": false,
+	"wall_loops": 2,
+	"warnings": []
+}

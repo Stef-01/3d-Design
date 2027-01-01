@@ -1,0 +1,16 @@
+paw back, white digits: 0.00 of 315 mm2 narrower than one 0.42 mm line
+paw back, pink round them: 0.40 of 2257 mm2 narrower than one 0.42 mm line
+paw front, white pads: 0.37 of 857 mm2 narrower than one 0.42 mm line
+paw front, pink rim round the name: 2.67 of 318 mm2 narrower than one 0.42 mm line
+paw front, white name: 0.00 of 293 mm2 narrower than one 0.42 mm line
+bone, white letters, paw and dog: 0.31 of 387 mm2 narrower than one 0.42 mm line
+bone, red round them: 1.41 of 2206 mm2 narrower than one 0.42 mm line
+sign, white: 0.12 of 15113 mm2 narrower than one 0.42 mm line
+sign, red: 0.29 of 47598 mm2 narrower than one 0.42 mm line
+halves overlap when assembled: 0.0 mm3
+overlap while sliding in from behind: [0.0, 0.0, 0.0, 0.0]
+pulled apart, the keys catch after 0.22 mm
+0_test_piece.3mf ['#D6001C', '#FFFFFF', '#F277C6'] [('Test: ring loop and lettering, white', '2'), ('Test: ring loop and lettering, pink', '3'), ('Test: bone face, white', '2'), ('Test: bone face, pink', '3'), ('Test: sign joint A, white', '2'), ('Test: sign joint A, pink', '3'), ('Test: sign joint B, white', '2'), ('Test: sign joint B, pink', '3')]
+1_full_plate.3mf ['#D6001C', '#FFFFFF', '#F277C6'] [('Sign, left half, red', '1'), ('Sign, left half, white', '2'), ('Sign, right half, red', '1'), ('Sign, right half, white', '2'), ('Paw tag, white', '2'), ('Paw tag, pink', '3'), ('Bone tag, red', '1'), ('Bone tag, white', '2'), ('Stand foot 1, red', '1'), ('Stand foot 1, white', '2'), ('Stand foot 2, red', '1'), ('Stand foot 2, white', '2')]
+2_bone_tag_only.3mf ['#D6001C', '#FFFFFF', '#F277C6'] [('Bone tag, red', '1'), ('Bone tag, white', '2')]
+3_paw_tag_only.3mf ['#D6001C', '#FFFFFF', '#F277C6'] [('Paw tag, white', '2'), ('Paw tag, pink', '3')]

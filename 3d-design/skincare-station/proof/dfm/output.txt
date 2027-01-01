@@ -1,0 +1,7 @@
+$ cad $([[ step/sleeve_exact.step == *.stl ]] && echo stl || echo step) dfm step/sleeve_exact.step --process printing --material pla --technology fdm --build-volume 330x320x325 --layer-height 0.2 --nozzle 0.4
+
+info: elephant_foot at bed: 1 hole(s) open on the plate: the first layers spread and close them a little Hint: a 0.3-0.5 mm chamfer at the hole's mouth keeps it to size
+info: rules_general at rules: the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits Hint: for a named shop, compare the measurements with its own published limits
+OK step/sleeve_exact.step: printing fdm: 9706.26 mm3, 1 body(ies); overhangs under 45 deg 0 mm2; walls min 0.5, p05 0.9911, median 1.5 mm; support ~0 mm3
+
+[exit 0, 0 s]

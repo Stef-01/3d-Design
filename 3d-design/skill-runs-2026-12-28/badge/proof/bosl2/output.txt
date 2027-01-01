@@ -1,0 +1,11 @@
+$ openscad --export-format binstl -o /root/work/sr/badge/proof/bosl2/bosl2.stl model.scad
+
+Geometries in cache: 17
+Geometry cache size in bytes: 50800
+CGAL Polyhedrons in cache: 0
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.000
+   Top level object is a 3D object:
+   Facets:        260
+
+[exit 0, 0 s]

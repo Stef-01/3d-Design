@@ -1,0 +1,119 @@
+{
+ "pump": {
+  "A": {
+   "12 V, 5 W class (240 L/h, 3 m)": 170,
+   "AC 15 W class (1000 L/h, 1.8 m)": 243,
+   "AC 25 W class (1500 L/h, 2.2 m)": 345,
+   "Instructables 30 W (2000 L/h, 2.2 m)": 356
+  },
+  "B": {
+   "12 V, 5 W class (240 L/h, 3 m)": 176,
+   "AC 15 W class (1000 L/h, 1.8 m)": 353,
+   "AC 25 W class (1500 L/h, 2.2 m)": 550,
+   "Instructables 30 W (2000 L/h, 2.2 m)": 598
+  },
+  "C": {
+   "12 V, 5 W class (240 L/h, 3 m)": 167,
+   "AC 15 W class (1000 L/h, 1.8 m)": 365,
+   "AC 25 W class (1500 L/h, 2.2 m)": 769,
+   "Instructables 30 W (2000 L/h, 2.2 m)": 982
+  },
+  "D": {
+   "12 V, 5 W class (240 L/h, 3 m)": 164,
+   "AC 15 W class (1000 L/h, 1.8 m)": 328,
+   "AC 25 W class (1500 L/h, 2.2 m)": 739,
+   "Instructables 30 W (2000 L/h, 2.2 m)": 943
+  }
+ },
+ "mist": {
+  "flow_lph_4bar": 168,
+  "hydraulic_W": 18.7,
+  "electrical_W_at_25pct": 75
+ },
+ "energy_Wh_day": {
+  "top feed 15 W, 3 on/12 off": 72.0,
+  "top feed 15 W, 15 on/45 off": 90.0,
+  "Instructables 30 W, 3/12": 144.0,
+  "mist 75 W, 0.5/29.5": 30.0,
+  "mist 75 W, 5 s/5 min": 30.0
+ },
+ "clog": {
+  "A": {
+   "blocked_pct_ok": 84.7,
+   "area_needed_mm2": 229,
+   "area_mm2": 1499,
+   "largest_clear_gap_mm": 12
+  },
+  "B": {
+   "blocked_pct_ok": 95.5,
+   "area_needed_mm2": 229,
+   "area_mm2": 5049,
+   "largest_clear_gap_mm": 20
+  },
+  "C": {
+   "blocked_pct_ok": 99.1,
+   "area_needed_mm2": 229,
+   "area_mm2": 24883,
+   "largest_clear_gap_mm": 76
+  },
+  "D": {
+   "blocked_pct_ok": 98.7,
+   "area_needed_mm2": 229,
+   "area_mm2": 17582,
+   "largest_clear_gap_mm": 62
+  }
+ },
+ "spacing_mm": {
+  "A/B stacked directly": [
+   124,
+   124
+  ],
+  "A/B with 40 mm spacers": [
+   164,
+   164
+  ],
+  "C/E": [
+   207,
+   207
+  ],
+  "D": [
+   197,
+   197
+  ]
+ },
+ "water_peak_C": {
+  "20 L white bucket, full sun": 31.7,
+  "20 L coloured/orange bucket, full sun": 33.9,
+  "20 L black bucket, full sun": 35.5,
+  "40 L tub, full sun, grey": 33.4,
+  "40 L tub, 10 mm foam jacket + white wrap": 28.5,
+  "40 L tub, shaded by wrap with air gap": 29.9,
+  "20 L white, shaded": 30.2
+ },
+ "refill_days": {
+  "13 L usable": [
+   2.2,
+   6.8
+  ],
+  "30 L usable": [
+   5.0,
+   15.6
+  ],
+  "70 L usable": [
+   11.7,
+   36.5
+  ]
+ },
+ "chamber_L_per_plant": {
+  "A": 0.38,
+  "B": 0.38,
+  "C": 1.31,
+  "D": 0.95
+ },
+ "radial_clearance_mm_after_55_root_and_8_gap": {
+  "A": -14.4,
+  "B": -16.0,
+  "C": 13.6,
+  "D": -0.4
+ }
+}

@@ -1,0 +1,268 @@
+$ python /mnt/project-files/skills/3d-design/3d-printing-bambu__TrillyD13/scripts/detect_features.py /mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl
+
+[
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.8,
+    "depth_mm": 5.5,
+    "center": [
+      -50.0,
+      20.0,
+      0.0
+    ],
+    "axis": [
+      -0.0,
+      -0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:-50.000,20.000,0.000,-0.0000,-0.0000,1.0000,4.800,5.500,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 9.6,
+    "depth_mm": 11.4,
+    "center": [
+      0.0,
+      53.0,
+      7.5
+    ],
+    "axis": [
+      -0.0,
+      -0.0,
+      1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:0.000,53.000,7.500,-0.0000,-0.0000,1.0000,9.600,11.400,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 9.408,
+    "depth_mm": 11.4,
+    "center": [
+      0.0,
+      53.0,
+      7.5
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "clock movement shaft bushing (MH011-style, ~9mm thread)",
+        "nominal_d": 9.0,
+        "clearance_mm": 0.408
+      }
+    ],
+    "protect_arg": "cyl:0.000,53.000,7.500,0.0000,0.0000,1.0000,9.408,11.400,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.8,
+    "depth_mm": 5.5,
+    "center": [
+      -0.0,
+      -30.0,
+      0.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:-0.000,-30.000,0.000,0.0000,0.0000,1.0000,4.800,5.500,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.6,
+    "depth_mm": 18.9,
+    "center": [
+      0.0,
+      53.0,
+      0.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.2
+      },
+      {
+        "name": "M3 heat-set insert hole",
+        "nominal_d": 4.2,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:0.000,53.000,0.000,0.0000,0.0000,1.0000,4.600,18.900,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.8,
+    "depth_mm": 5.5,
+    "center": [
+      124.0,
+      -38.0,
+      0.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:124.000,-38.000,0.000,0.0000,0.0000,1.0000,4.800,5.500,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.8,
+    "depth_mm": 5.5,
+    "center": [
+      62.0,
+      58.0,
+      0.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:62.000,58.000,0.000,0.0000,0.0000,1.0000,4.800,5.500,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.8,
+    "depth_mm": 5.5,
+    "center": [
+      172.0,
+      24.0,
+      0.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:172.000,24.000,0.000,0.0000,0.0000,1.0000,4.800,5.500,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.6,
+    "depth_mm": 18.9,
+    "center": [
+      124.0,
+      60.0,
+      0.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "M4 screw clearance hole",
+        "nominal_d": 4.4,
+        "clearance_mm": 0.2
+      },
+      {
+        "name": "M3 heat-set insert hole",
+        "nominal_d": 4.2,
+        "clearance_mm": 0.4
+      }
+    ],
+    "protect_arg": "cyl:124.000,60.000,0.000,0.0000,0.0000,1.0000,4.600,18.900,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 9.6,
+    "depth_mm": 11.4,
+    "center": [
+      124.0,
+      60.0,
+      7.5
+    ],
+    "axis": [
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:124.000,60.000,7.500,0.0000,-0.0000,1.0000,9.600,11.400,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 9.408,
+    "depth_mm": 11.4,
+    "center": [
+      124.0,
+      60.0,
+      7.5
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "clock movement shaft bushing (MH011-style, ~9mm thread)",
+        "nominal_d": 9.0,
+        "clearance_mm": 0.408
+      }
+    ],
+    "protect_arg": "cyl:124.000,60.000,7.500,0.0000,0.0000,1.0000,9.408,11.400,blind"
+  }
+]
+
+[exit 0, 1 s]

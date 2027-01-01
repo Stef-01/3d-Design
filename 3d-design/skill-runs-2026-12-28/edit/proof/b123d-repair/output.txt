@@ -1,0 +1,160 @@
+$ python /mnt/project-files/skills/3d-design/_tools/b123d.py repair broken.step
+
+== import_cad_file
+{
+  "volume": 0.0,
+  "solids": 0,
+  "faces": 23,
+  "edges": 66,
+  "vertices": 44,
+  "bbox": {
+    "xsize": 86.5,
+    "ysize": 15.4,
+    "zsize": 10.0
+  },
+  "imported": "part",
+  "format": "step",
+  "path": "/root/work/sr/edit/broken.step",
+  "execute_name": "part",
+  "execute_example": "part"
+}
+== validate
+Validity gate: FAIL — zero/degenerate volume; 4 open edge(s) — not watertight (open shell or unsewn faces); 4 mesh open edge(s) — the tessellated boundary is not closed (non-conformal face junction or unsewn faces) even though the B-rep edges look matched; no solid body — the current shape is 2D/open geometry, not a solid — the build123d://skill/repair resource has the defect-class repair ladder
+{
+  "passes_gate": false,
+  "n_solids": 0,
+  "volume": 0.0,
+  "overlap_check": "exact",
+  "overlapping_pairs": 0,
+  "pairwise_overlap_volume": 0.0,
+  "watertight_manifold": false,
+  "open_edges": 4,
+  "nonmanifold_edges": 0,
+  "mesh_nonmanifold_edges": 0,
+  "mesh_nonmanifold_vertices": 0,
+  "mesh_open_edges": 4,
+  "mesh_vertex_deflection_defects": 0,
+  "untriangulated_faces": 0,
+  "refined_untriangulated_faces": 0,
+  "refined_untriangulated_faces_verified": true,
+  "mesh_check": "exact",
+  "brep_valid": true,
+  "warnings": [],
+  "reasons": [
+    "zero/degenerate volume",
+    "4 open edge(s) \u2014 not watertight (open shell or unsewn faces)",
+    "4 mesh open edge(s) \u2014 the tessellated boundary is not closed (non-conformal face junction or unsewn faces) even though the B-rep edges look matched",
+    "no solid body \u2014 the current shape is 2D/open geometry, not a solid"
+  ]
+}
+== locate_gate_defects
+8 defect(s) located (mesh_open_edge, open_edge):
+{
+  "count": 8,
+  "defects": [
+    {
+      "kind": "open_edge",
+      "where": [
+        -41.8,
+        14.0,
+        5.0
+      ],
+      "faces_incident": 1,
+      "hint": "open boundary \u2014 an unsewn or missing face; sew the shell or add the face",
+      "diagnostic_class": "brep_topology",
+      "repair_family": "sew_shell_or_add_missing_face",
+      "next_step": "Use the edge midpoint to find the gap, then add the missing face or sew the local shell in execute().",
+      "verify_after_repair": "Run export(..., 'step') so the written-and-reimported STEP passes the gate; validate() alone can miss round-trip failures."
+    },
+    {
+      "kind": "open_edge",
+      "where": [
+        -41.8,
+        13.644,
+        10.0
+      ],
+      "faces_incident": 1,
+      "hint": "open boundary \u2014 an unsewn or missing face; sew the shell or add the face",
+      "diagnostic_class": "brep_topology",
+      "repair_family": "sew_shell_or_add_missing_face",
+      "next_step": "Use the edge midpoint to find the gap, then add the missing face or sew the local shell in execute().",
+      "verify_after_repair": "Run export(..., 'step') so the written-and-reimported STEP passes the gate; validate() alone can miss round-trip failures."
+    },
+    {
+      "kind": "open_edge",
+      "where": [
+        -41.8,
+        13.287,
+        5.0
+      ],
+      "faces_incident": 1,
+      "hint": "open boundary \u2014 an unsewn or missing face; sew the shell or add the face",
+      "diagnostic_class": "brep_topology",
+      "repair_family": "sew_shell_or_add_missing_face",
+      "next_step": "Use the edge midpoint to find the gap, then add the missing face or sew the local shell in execute().",
+      "verify_after_repair": "Run export(..., 'step') so the written-and-reimported STEP passes the gate; validate() alone can miss round-trip failures."
+    },
+    {
+      "kind": "open_edge",
+      "where": [
+        -41.8,
+        13.644,
+        0.0
+      ],
+      "faces_incident": 1,
+      "hint": "open boundary \u2014 an unsewn or missing face; sew the shell or add the face",
+      "diagnostic_class": "brep_topology",
+      "repair_family": "sew_shell_or_add_missing_face",
+      "next_step": "Use the edge midpoint to find the gap, then add the missing face or sew the local shell in execute().",
+      "verify_after_repair": "Run export(..., 'step') so the written-and-reimported STEP passes the gate; validate() alone can miss round-trip failure
+== repair_advice
+{
+  "kind": "repair_advice",
+  "note": "This is planning guidance only. Implement the chosen recipe as explicit build123d/OCP code in execute(), with snapshots, measurements, and export-gate checks.",
+  "matched_recipe_ids": [
+    "gate_first_baseline",
+    "mesh_fragile_face_repatch",
+    "open_shell_or_disjoint_edit_rebuild"
+  ],
+  "recipes": [
+    {
+      "id": "gate_first_baseline",
+      "title": "Establish a valid baseline before editing",
+      "applies_when": [
+        "Any imported STEP edit, or any model that has not been export-gated yet."
+      ],
+      "approach": [
+        "Import/register the original shape once and save a rollback snapshot.",
+        "Run validate() and export() on the unchanged shape before any edit.",
+        "If the source fails, repair the smallest inherited defect first and keep the repaired baseline named separately.",
+        "After every candidate repair, compare volume and bounding box against the previous accepted baseline."
+      ],
+      "code_patterns": [
+        "save_snapshot('before_repair')",
+        "validate(part) -> locate_gate_defects(part) -> execute(candidate repair)",
+        "export(part_candidate, 'step') as the acceptance gate, not validate() alone",
+        "diff_step(old='original_or_repaired_baseline', new='candidate') to bound unintended change"
+      ],
+      "acceptance_checks": [
+        "Single solid with non-zero volume.",
+        "BRepCheck passes in memory and after STEP round trip.",
+        "Volume/bbox movement is explained by the defect repair or requested edit.",
+        "A rollback snapshot exists for the last known-good state."
+      ],
+      "stop_conditions": [
+        "Do not stack the requested edit on top of an unaccepted repair candidate.",
+        "If a broad heal moves unrelated faces, discard it and use a targeted recipe."
+      ]
+    },
+    {
+      "id": "mesh_fragile_face_repatch",
+      "title": "Repatch a mesh-only fragile or untriangulated face",
+      "applies_when": [
+        "BRepCheck passes but the gate reports mesh open edges, refined untriangulated faces, or vertex deflection.",
+        "locate_gate_defects identifies a tiny BSpline/sliver face or local mesh cluster."
+      ],
+      "approach": [
+        "Use the face_index and geometry_diagnostics returned by locate_gate_defects(); do not rediscover its surface, UV, edge, and proximity evidence manually.",
+        "If trim_outside_surface_domain is present, rebuild the face on a copied or extended support su
+
+[exit 0, 6 s]

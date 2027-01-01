@@ -1,0 +1,239 @@
+$ python /mnt/project-files/skills/3d-design/3d-printing-bambu__TrillyD13/scripts/detect_features.py JetRain_v2_1_planter_stream_body.stl
+
+[
+  {
+    "kind": "hole",
+    "extent": "through",
+    "diameter_mm": 7.0,
+    "depth_mm": 3.2,
+    "center": [
+      -28.0,
+      -28.0,
+      1.6
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:-28.000,-28.000,1.600,0.0000,0.0000,-1.0000,7.000,3.200,through"
+  },
+  {
+    "kind": "hole",
+    "extent": "through",
+    "diameter_mm": 7.0,
+    "depth_mm": 3.2,
+    "center": [
+      28.0,
+      -28.0,
+      1.6
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:28.000,-28.000,1.600,0.0000,0.0000,-1.0000,7.000,3.200,through"
+  },
+  {
+    "kind": "hole",
+    "extent": "through",
+    "diameter_mm": 7.0,
+    "depth_mm": 3.2,
+    "center": [
+      -0.0,
+      0.0,
+      1.6
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:-0.000,0.000,1.600,0.0000,0.0000,-1.0000,7.000,3.200,through"
+  },
+  {
+    "kind": "hole",
+    "extent": "through",
+    "diameter_mm": 7.0,
+    "depth_mm": 3.2,
+    "center": [
+      -28.0,
+      28.0,
+      1.6
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:-28.000,28.000,1.600,0.0000,0.0000,-1.0000,7.000,3.200,through"
+  },
+  {
+    "kind": "hole",
+    "extent": "through",
+    "diameter_mm": 7.0,
+    "depth_mm": 3.2,
+    "center": [
+      28.0,
+      28.0,
+      1.6
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:28.000,28.000,1.600,0.0000,0.0000,-1.0000,7.000,3.200,through"
+  },
+  {
+    "kind": "boss",
+    "extent": "through",
+    "diameter_mm": 6.0,
+    "depth_mm": 4.0,
+    "center": [
+      47.0,
+      -13.0,
+      239.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "magnet D6 (common D6x2/D6x3)",
+        "nominal_d": 6.0,
+        "clearance_mm": -0.0
+      }
+    ],
+    "protect_arg": "boss:47.000,-13.000,239.000,0.0000,0.0000,1.0000,6.000,4.000,through"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.0,
+    "depth_mm": null,
+    "center": [
+      40.499,
+      -6.762,
+      237.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:40.499,-6.762,237.000,0.0000,0.0000,1.0000,4.000,0,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.0,
+    "depth_mm": null,
+    "center": [
+      39.0,
+      0.0,
+      237.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:39.000,0.000,237.000,0.0000,0.0000,1.0000,4.000,0,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 2.5,
+    "depth_mm": 12.0,
+    "center": [
+      49.0,
+      -0.0,
+      237.0
+    ],
+    "axis": [
+      0.0,
+      -0.0,
+      -1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:49.000,-0.000,237.000,0.0000,-0.0000,-1.0000,2.500,12.000,blind"
+  },
+  {
+    "kind": "boss",
+    "extent": "through",
+    "diameter_mm": 8.0,
+    "depth_mm": 4.0,
+    "center": [
+      47.0,
+      13.0,
+      239.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [
+      {
+        "name": "magnet D8 (common D8x3)",
+        "nominal_d": 8.0,
+        "clearance_mm": 0.0
+      },
+      {
+        "name": "608 bearing bore (8mm shaft)",
+        "nominal_d": 8.0,
+        "clearance_mm": 0.0
+      }
+    ],
+    "protect_arg": "boss:47.000,13.000,239.000,0.0000,0.0000,1.0000,8.000,4.000,through"
+  },
+  {
+    "kind": "boss",
+    "extent": "blind",
+    "diameter_mm": 3.738,
+    "depth_mm": null,
+    "center": [
+      76.674,
+      20.931,
+      100.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "boss:76.674,20.931,100.000,0.0000,0.0000,1.0000,3.738,0,blind"
+  },
+  {
+    "kind": "hole",
+    "extent": "blind",
+    "diameter_mm": 4.0,
+    "depth_mm": null,
+    "center": [
+      40.499,
+      6.762,
+      237.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hardware_candidates": [],
+    "protect_arg": "cyl:40.499,6.762,237.000,0.0000,0.0000,1.0000,4.000,0,blind"
+  }
+]
+
+[exit 0, 3 s]

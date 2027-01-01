@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/3d-printing-bambu__TrillyD13/scripts/detect_features.py dog0.stl
+
+[]
+No cylindrical features detected. Low-poly/organic mesh? Measure manually with cross-sections.
+
+[exit 0, 1 s]

@@ -1,0 +1,151 @@
+{
+ "shower": {
+  "48 holes of 4.8 mm": {
+   "starts_mm": 6.1,
+   "needs_L_h": 650,
+   "spills_over_at_L_h": 1532
+  },
+  "36 holes of 4.8 mm": {
+   "starts_mm": 6.1,
+   "needs_L_h": 487,
+   "spills_over_at_L_h": 1149
+  },
+  "24 holes of 4.8 mm": {
+   "starts_mm": 6.1,
+   "needs_L_h": 325,
+   "spills_over_at_L_h": 766
+  },
+  "24 holes of 4.0 mm": {
+   "starts_mm": 7.3,
+   "needs_L_h": 247,
+   "spills_over_at_L_h": 532
+  },
+  "12 holes of 4.8 mm": {
+   "starts_mm": 6.1,
+   "needs_L_h": 162,
+   "spills_over_at_L_h": 383
+  }
+ },
+ "power": {
+  "40 W pump": {
+   "flow_L_h": 1248,
+   "plug_W": 40,
+   "lifting_W": 2.63,
+   "pipe_friction_and_jet_W": 2.05,
+   "lost_as_heat_in_pump_W": 35.3,
+   "lifting_pct": 6.6
+  },
+  "20 W pump": {
+   "flow_L_h": 824,
+   "plug_W": 20,
+   "lifting_W": 1.74,
+   "pipe_friction_and_jet_W": 0.61,
+   "lost_as_heat_in_pump_W": 17.7,
+   "lifting_pct": 8.7
+  },
+  "just enough for 48 holes": {
+   "lifting_W": 1.37
+  }
+ },
+ "growth_fit": {
+  "a": 181,
+  "k": 0.202,
+  "t0": 19.6
+ },
+ "growth_g_at_day_7_14_21_28_35": {
+  "light 16, water 23 C": [
+   13,
+   44,
+   102,
+   151,
+   172
+  ],
+  "light 16, water 30 C": [
+   12,
+   39,
+   91,
+   142,
+   168
+  ],
+  "light 8, water 23 C": [
+   9,
+   23,
+   52,
+   95,
+   136
+  ],
+  "light 4, water 23 C": [
+   7,
+   14,
+   27,
+   48,
+   78
+  ]
+ },
+ "tank_peak_C_on_a_21_to_29_day": {
+  "20 W, always on": 31.5,
+  "20 W, 15 on 45 off": 29.1,
+  "20 W, 15 on 15 off": 29.9,
+  "20 W, 3 on 12 off": 28.9,
+  "40 W, always on": 34.8,
+  "40 W, 15 on 45 off": 29.9,
+  "40 W, 15 on 15 off": 31.5,
+  "40 W, 3 on 12 off": 29.6,
+  "no pump": 28.3
+ },
+ "minutes_until_roots_dry": {
+  "5 g head, 22 C air": 418,
+  "5 g head, 28 C air": 247,
+  "5 g head, 35 C air": 168,
+  "40 g head, 22 C air": 97,
+  "40 g head, 28 C air": 57,
+  "40 g head, 35 C air": 39,
+  "150 g head, 22 C air": 239,
+  "150 g head, 28 C air": 141,
+  "150 g head, 35 C air": 96
+ },
+ "start_up": {
+  "pipe_full_s": 0.8,
+  "shower_running_s": 1.2,
+  "first_drops_in_tank_s": 1.6,
+  "litres_in_transit": 0.48
+ },
+ "holes_that_can_block": {
+  "40 W, 48 holes": 8,
+  "20 W, 48 holes": 22,
+  "20 W, 36 holes": 10
+ },
+ "energy": {
+  "40 W always on": {
+   "kWh_day": 0.96
+  },
+  "40 W 15 on 45 off": {
+   "kWh_day": 0.24
+  },
+  "20 W 15 on 45 off": {
+   "kWh_day": 0.12
+  },
+  "20 W 3 on 12 off": {
+   "kWh_day": 0.1
+  },
+  "grow light, if indoors": {
+   "kWh_day": 1.0,
+   "note": "14 g a mol, 2.6 umol/J lamp, half the light lands on leaves: my assumptions"
+  },
+  "litres pumped a day, 20 W 15 on 45 off": 4941,
+  "litres 12 plants drink a day": [
+   0.43,
+   1.96
+  ]
+ },
+ "holes_matter": {
+  "evenness, level": "48, 36, 24 and 12 holes all give 0.07 to 0.08",
+  "worst plant leaning 2 degrees": {
+   "h48": 0.66,
+   "h36": 0.71,
+   "h24": 0.75,
+   "h12": 0.76
+  },
+  "note": "600 drops a case, equal flow from each open hole assumed"
+ }
+}

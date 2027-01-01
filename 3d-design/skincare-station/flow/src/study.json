@@ -1,0 +1,45 @@
+{
+ "material": {
+  "name": "PLA, pulled across its layers",
+  "E_MPa": 2750,
+  "nu": 0.38,
+  "yield_MPa": 31
+ },
+ "fixtures": [
+  {
+   "faces": [
+    "sleeve_exact/f:lambda.C.3;M:pump_sleeve.p"
+   ]
+  }
+ ],
+ "loads": [
+  {
+   "faces": [
+    "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55"
+   ],
+   "type": "force",
+   "vector_N": [
+    0.87,
+    0.5,
+    0
+   ]
+  }
+ ],
+ "margin": 2,
+ "mesh": {
+  "size_mm": 1.2
+ },
+ "checks": [
+  {
+   "kind": "stress"
+  },
+  {
+   "kind": "displacement",
+   "limit_mm": 1.2,
+   "faces": [
+    "sleeve_exact/f:pump_sleeve.p_mkganj~4845c586ed55"
+   ],
+   "label": "finger pad"
+  }
+ ]
+}

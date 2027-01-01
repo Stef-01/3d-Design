@@ -1,0 +1,51 @@
+$ mesh-repair check stl/strap_3.stl
+
+{
+  "input_path": "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/stl/strap_3.stl",
+  "status": "ready",
+  "fingerprint": "fbfe6cdba3050b90f7ca12c2909fc3113860c95b374a0a0e83af3104140b3c1a",
+  "checks": {
+    "topology": {
+      "status": "pass",
+      "coverage": "combinatorial_float",
+      "details": "Degenerate/duplicate faces, manifold incidence, orientability and consistent winding checked."
+    },
+    "self_intersections": {
+      "status": "pass",
+      "coverage": "complete_float",
+      "details": "Includes triangles sharing vertex indices; normal shared geometry is excluded after clipping."
+    },
+    "closed": {
+      "status": "pass",
+      "boundary_edges": 0,
+      "coverage": "combinatorial"
+    }
+  },
+  "failed_checks": [],
+  "unknown_checks": [],
+  "review_reasons": [],
+  "topology": {
+    "num_vertices": 160,
+    "num_faces": 316,
+    "num_components": 1,
+    "is_closed": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "inward_components": 0,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "winding_consistent": true,
+    "genus": 0,
+    "euler_characteristic": 2
+  },
+  "coverage": {
+    "intersection_search": "complete_float",
+    "surface_distance": "not_requested",
+    "thickness": "not_requested"
+  },
+  "next_step": "Declared geometry checks passed. Review any unmeasured design requirements.",
+  "scope": "geometry_only"
+}
+
+[exit 0, 1 s]

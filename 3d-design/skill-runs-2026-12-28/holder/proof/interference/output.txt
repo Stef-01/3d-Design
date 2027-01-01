@@ -1,0 +1,6 @@
+$ cad step interference on_cup.step
+
+error: overlapping_parts at on_cup/strap: shares 11.63 mm^3 with on_cup/cup (as built) Hint: move or resize one of the two, or name the pair a fit if it is meant to share volume (--fit A B)
+FAILED on_cup: 1 pair of parts share volume (2 parts at 1 pose, the boxes of 1 pair met: 1 measured, in 1.53 s)
+
+[exit 1, 2 s]

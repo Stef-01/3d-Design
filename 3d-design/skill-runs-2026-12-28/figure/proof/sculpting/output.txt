@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool sculpt_ops -- --objects Dog --ops smooth=2 apply --save /root/work/sr/figure/proof/sculpting/sculpt.blend
+
+{"ok":true,"objects":{"Dog":{"ops":["smooth=2","apply"],"base_faces":385494,"evaluated_tris":385494,"multires_levels":0,"stack":[]}},"saved":"/root/work/sr/figure/proof/sculpting/sculpt.blend"}
+
+[exit 0, 12 s]

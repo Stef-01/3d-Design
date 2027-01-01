@@ -1,0 +1,307 @@
+[
+ {
+  "levels": 2,
+  "plants": 6,
+  "height_mm": 723,
+  "leafy_nearly_empty": {
+   "mass_kg": 9.3,
+   "com_mm": 201,
+   "tips_at_deg": 37.4,
+   "push_at_top_N": 19.0
+  },
+  "leafy_at_low_line": {
+   "mass_kg": 15.9,
+   "com_mm": 148,
+   "tips_at_deg": 46.1,
+   "push_at_top_N": 33.0
+  },
+  "leafy_full": {
+   "mass_kg": 22.1,
+   "com_mm": 147,
+   "tips_at_deg": 46.4,
+   "push_at_top_N": 46.2
+  },
+  "heavy_nearly_empty": {
+   "mass_kg": 11.4,
+   "com_mm": 240,
+   "tips_at_deg": 32.7,
+   "push_at_top_N": 22.1
+  },
+  "heavy_at_low_line": {
+   "mass_kg": 18.0,
+   "com_mm": 179,
+   "tips_at_deg": 40.7,
+   "push_at_top_N": 36.1
+  },
+  "heavy_full": {
+   "mass_kg": 24.2,
+   "com_mm": 169,
+   "tips_at_deg": 42.3,
+   "push_at_top_N": 49.3
+  },
+  "RP1100LV": {
+   "low_line_L_h": 848,
+   "full_line_L_h": 874,
+   "dish_mm": 11.1,
+   "per_plant_L_h": 141
+  },
+  "RP1500LV": {
+   "low_line_L_h": 979,
+   "full_line_L_h": 1010,
+   "dish_mm": 14.8,
+   "per_plant_L_h": 163
+  },
+  "RP2400LV": {
+   "low_line_L_h": 1439,
+   "full_line_L_h": 1474,
+   "dish_mm": 31.4,
+   "per_plant_L_h": 240
+  },
+  "bending_at_tank_lid_Nm": 13.8,
+  "lift_per_lug_N": 102
+ },
+ {
+  "levels": 3,
+  "plants": 9,
+  "height_mm": 883,
+  "leafy_nearly_empty": {
+   "mass_kg": 10.8,
+   "com_mm": 269,
+   "tips_at_deg": 29.8,
+   "push_at_top_N": 17.7
+  },
+  "leafy_at_low_line": {
+   "mass_kg": 17.4,
+   "com_mm": 194,
+   "tips_at_deg": 38.4,
+   "push_at_top_N": 29.1
+  },
+  "leafy_full": {
+   "mass_kg": 23.6,
+   "com_mm": 181,
+   "tips_at_deg": 40.4,
+   "push_at_top_N": 39.9
+  },
+  "heavy_nearly_empty": {
+   "mass_kg": 13.9,
+   "com_mm": 319,
+   "tips_at_deg": 25.7,
+   "push_at_top_N": 21.5
+  },
+  "heavy_at_low_line": {
+   "mass_kg": 20.5,
+   "com_mm": 240,
+   "tips_at_deg": 32.7,
+   "push_at_top_N": 32.9
+  },
+  "heavy_full": {
+   "mass_kg": 26.7,
+   "com_mm": 217,
+   "tips_at_deg": 35.3,
+   "push_at_top_N": 43.7
+  },
+  "RP1100LV": {
+   "low_line_L_h": 781,
+   "full_line_L_h": 807,
+   "dish_mm": 9.4,
+   "per_plant_L_h": 87
+  },
+  "RP1500LV": {
+   "low_line_L_h": 903,
+   "full_line_L_h": 932,
+   "dish_mm": 12.6,
+   "per_plant_L_h": 100
+  },
+  "RP2400LV": {
+   "low_line_L_h": 1342,
+   "full_line_L_h": 1376,
+   "dish_mm": 27.4,
+   "per_plant_L_h": 149
+  },
+  "bending_at_tank_lid_Nm": 18.6,
+  "lift_per_lug_N": 137
+ },
+ {
+  "levels": 4,
+  "plants": 12,
+  "height_mm": 1043,
+  "leafy_nearly_empty": {
+   "mass_kg": 12.2,
+   "com_mm": 340,
+   "tips_at_deg": 24.4,
+   "push_at_top_N": 16.7
+  },
+  "leafy_at_low_line": {
+   "mass_kg": 18.8,
+   "com_mm": 246,
+   "tips_at_deg": 32.1,
+   "push_at_top_N": 26.4
+  },
+  "leafy_full": {
+   "mass_kg": 25.0,
+   "com_mm": 220,
+   "tips_at_deg": 35.0,
+   "push_at_top_N": 35.5
+  },
+  "heavy_nearly_empty": {
+   "mass_kg": 16.4,
+   "com_mm": 399,
+   "tips_at_deg": 21.1,
+   "push_at_top_N": 21.0
+  },
+  "heavy_at_low_line": {
+   "mass_kg": 23.0,
+   "com_mm": 305,
+   "tips_at_deg": 26.8,
+   "push_at_top_N": 30.7
+  },
+  "heavy_full": {
+   "mass_kg": 29.2,
+   "com_mm": 271,
+   "tips_at_deg": 29.6,
+   "push_at_top_N": 39.8
+  },
+  "RP1100LV": {
+   "low_line_L_h": 714,
+   "full_line_L_h": 741,
+   "dish_mm": 7.9,
+   "per_plant_L_h": 60
+  },
+  "RP1500LV": {
+   "low_line_L_h": 828,
+   "full_line_L_h": 857,
+   "dish_mm": 10.6,
+   "per_plant_L_h": 69
+  },
+  "RP2400LV": {
+   "low_line_L_h": 1256,
+   "full_line_L_h": 1288,
+   "dish_mm": 24.0,
+   "per_plant_L_h": 105
+  },
+  "bending_at_tank_lid_Nm": 23.5,
+  "lift_per_lug_N": 173
+ },
+ {
+  "levels": 5,
+  "plants": 15,
+  "height_mm": 1203,
+  "leafy_nearly_empty": {
+   "mass_kg": 13.6,
+   "com_mm": 412,
+   "tips_at_deg": 20.5,
+   "push_at_top_N": 16.0
+  },
+  "leafy_at_low_line": {
+   "mass_kg": 20.2,
+   "com_mm": 301,
+   "tips_at_deg": 27.1,
+   "push_at_top_N": 24.4
+  },
+  "leafy_full": {
+   "mass_kg": 26.4,
+   "com_mm": 264,
+   "tips_at_deg": 30.3,
+   "push_at_top_N": 32.3
+  },
+  "heavy_nearly_empty": {
+   "mass_kg": 18.9,
+   "com_mm": 479,
+   "tips_at_deg": 17.8,
+   "push_at_top_N": 20.7
+  },
+  "heavy_at_low_line": {
+   "mass_kg": 25.5,
+   "com_mm": 373,
+   "tips_at_deg": 22.4,
+   "push_at_top_N": 29.0
+  },
+  "heavy_full": {
+   "mass_kg": 31.7,
+   "com_mm": 328,
+   "tips_at_deg": 25.1,
+   "push_at_top_N": 36.9
+  },
+  "RP1100LV": {
+   "low_line_L_h": 676,
+   "full_line_L_h": 688,
+   "dish_mm": 6.9,
+   "per_plant_L_h": 45
+  },
+  "RP1500LV": {
+   "low_line_L_h": 752,
+   "full_line_L_h": 782,
+   "dish_mm": 8.9,
+   "per_plant_L_h": 50
+  },
+  "RP2400LV": {
+   "low_line_L_h": 1171,
+   "full_line_L_h": 1202,
+   "dish_mm": 20.9,
+   "per_plant_L_h": 78
+  },
+  "bending_at_tank_lid_Nm": 28.4,
+  "lift_per_lug_N": 208
+ },
+ {
+  "levels": 6,
+  "plants": 18,
+  "height_mm": 1363,
+  "leafy_nearly_empty": {
+   "mass_kg": 15.0,
+   "com_mm": 486,
+   "tips_at_deg": 17.6,
+   "push_at_top_N": 15.5
+  },
+  "leafy_at_low_line": {
+   "mass_kg": 21.6,
+   "com_mm": 360,
+   "tips_at_deg": 23.2,
+   "push_at_top_N": 22.9
+  },
+  "leafy_full": {
+   "mass_kg": 27.8,
+   "com_mm": 312,
+   "tips_at_deg": 26.3,
+   "push_at_top_N": 29.8
+  },
+  "heavy_nearly_empty": {
+   "mass_kg": 21.3,
+   "com_mm": 558,
+   "tips_at_deg": 15.4,
+   "push_at_top_N": 20.4
+  },
+  "heavy_at_low_line": {
+   "mass_kg": 27.9,
+   "com_mm": 444,
+   "tips_at_deg": 19.1,
+   "push_at_top_N": 27.8
+  },
+  "heavy_full": {
+   "mass_kg": 34.1,
+   "com_mm": 389,
+   "tips_at_deg": 21.6,
+   "push_at_top_N": 34.7
+  },
+  "RP1100LV": {
+   "low_line_L_h": 634,
+   "full_line_L_h": 658,
+   "dish_mm": 6.3,
+   "per_plant_L_h": 35
+  },
+  "RP1500LV": {
+   "low_line_L_h": 671,
+   "full_line_L_h": 707,
+   "dish_mm": 7.2,
+   "per_plant_L_h": 37
+  },
+  "RP2400LV": {
+   "low_line_L_h": 1070,
+   "full_line_L_h": 1110,
+   "dish_mm": 17.8,
+   "per_plant_L_h": 59
+  },
+  "bending_at_tank_lid_Nm": 33.3,
+  "lift_per_lug_N": 243
+ }
+]

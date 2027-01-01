@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool export_asset -- --preset web --objects Dog --out /root/work/sr/figure/proof/export/model.glb
+
+{"ok":true,"preset":"web","format":"gltf","files":[{"file":"/root/work/sr/figure/proof/export/model.glb","ok":true,"kb":31572.7,"objects":["Dog"],"summary":{"nodes":1,"meshes":1,"materials":0,"images":0,"animations":0,"skins":0,"tris":385494,"extensions":[],"animation_names":[]}}],"warnings":[]}
+
+[exit 0, 1 s]

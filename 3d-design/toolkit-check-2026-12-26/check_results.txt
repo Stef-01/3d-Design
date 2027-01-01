@@ -1,0 +1,194 @@
+ADHDme_capsule_patch_A2L.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 100 x 34 x 2 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 4 parts, 18,656 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 0 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 2 mm tall on a 34 mm base, bed slows to 8.0 m/s2 up there, 7 g
+PASS    6. Colour, time and waste: 22 min, 7 g, 8 layers, 4 colours, 5 changes on 2 layers, 1.9 g wasted on colour changes. One colour: 14 min, 5 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(9 s)
+
+ADHDme_round_patch_A2L.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 88 x 88 x 2 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 4 parts, 22,180 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 0 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 2 mm tall on a 88 mm base, bed slows to 8.0 m/s2 up there, 11 g
+PASS    6. Colour, time and waste: 26 min, 11 g, 8 layers, 4 colours, 5 changes on 2 layers, 1.9 g wasted on colour changes. One colour: 19 min, 10 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(9 s)
+
+ADHDme_set_3round_3capsule_A2L.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 312 x 128 x 2 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 4 parts, 122,508 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 0 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 2 mm tall on a 128 mm base, bed slows to 8.0 m/s2 up there, 46 g
+PASS    6. Colour, time and waste: 1 h 14 min, 46 g, 8 layers, 4 colours, 5 changes on 2 layers, 1.9 g wasted on colour changes. One colour: 1 h 07 min, 44 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(45 s)
+
+JetRain_v2_A2L_plate1_planter_and_tray.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 307 x 116 x 241 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 2 parts, 318,928 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 102 mm in, 0.7 MPa, 25.8x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 241 mm tall on a 106 mm base, bed slows to 1.0 m/s2 up there, 259 g
+PASS    6. Colour, time and waste: 7 h 21 min, 259 g, 1205 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(51 s)
+
+JetRain_v2_A2L_plate2_jet_and_canopy_by_object.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 306 x 160 x 21 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 2 parts, 5,738 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: bridges 8 mm at 4.5 mm up
+PASS    4. Strong at its weak point: 10 N along z: weakest 6 mm in, 0.2 MPa, 94.3x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 6 mm tall on a 20 mm base, bed slows to 7.8 m/s2 up there, 65 g
+PASS    6. Colour, time and waste: 2 h 09 min, 65 g, 136 layers, 2 colours, 1 changes on 1 layers, 0.2 g wasted on colour changes. One colour: 2 h 08 min, 65 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+note: this file prints one object at a time, as its plate asks: check Print sequence says By object when it opens
+(8 s)
+
+JetRain_v2_A2L_test_kit.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 200 x 187 x 64 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 3 parts, 79,286 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: bridges 9 mm at 4.5 mm up
+PASS    4. Strong at its weak point: 10 N along z: weakest 14 mm in, 0.8 MPa, 22.6x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 64 mm tall on a 30 mm base, bed slows to 6.0 m/s2 up there, 51 g
+PASS    6. Colour, time and waste: 1 h 49 min, 51 g, 320 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(17 s)
+
+AirPodsMax_v4_A2L_fit_test_one_strap.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 86 x 15 x 10 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 1 part, 212 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 0 mm in, 0.5 MPa, 26.4x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 10 mm tall on a 15 mm base, bed slows to 7.7 m/s2 up there, 2 g
+PASS    6. Colour, time and waste: 13 min, 2 g, 50 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(1 s)
+
+AirPodsMax_v4_A2L_plate1_paint_version_jets_and_straps_1colour.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 286 x 136 x 10 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 4 parts, 3,516 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: bridges 10 mm at 0.5 mm up
+PASS    4. Strong at its weak point: 10 N along z: weakest 0 mm in, 0.5 MPa, 26.4x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 10 mm tall on a 15 mm base, bed slows to 7.7 m/s2 up there, 38 g
+PASS    6. Colour, time and waste: 1 h 28 min, 38 g, 50 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(6 s)
+
+AirPodsMax_v4_A2L_plate2_nopaint_jets_silver_dark_canopy_2colour.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 190 x 110 x 10 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 4 parts, 3,164 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: bridges 10 mm at 0.5 mm up
+PASS    4. Strong at its weak point: 10 N along z: weakest 9 mm in, 0.2 MPa, 67.5x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 10 mm tall on a 87 mm base, bed slows to 7.7 m/s2 up there, 42 g
+PASS    6. Colour, time and waste: 1 h 50 min, 42 g, 47 layers, 2 colours, 24 changes on 24 layers, 9.5 g wasted on colour changes. One colour: 1 h 16 min, 34 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(6 s)
+
+AirPodsMax_v4_A2L_plate3_nopaint_straps_black.3mf: 6 pass, 0 fail, 3 not run
+PASS    1. Fits the A2L: 182 x 15 x 10 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 2 parts, 424 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 0 mm in, 0.5 MPa, 26.4x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 10 mm tall on a 15 mm base, bed slows to 7.7 m/s2 up there, 4 g
+PASS    6. Colour, time and waste: 15 min, 4 g, 50 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+NOT RUN 9. Saved for the A2L: holds shapes only, no printer settings: pick the A2L 0.4 nozzle and the filament when it opens
+(2 s)
+
+Doberman_Biscoff_A2L_92pct_onecolour.3mf: 6 pass, 1 fail, 2 not run
+PASS    1. Fits the A2L: 304 x 294 x 42 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 1 part, 385,494 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: look in the preview at: unsupported overhangs were detected.
+model "biscoff doberman one colour" has 1 overhang region(s) that could not get support. try adjusting the support settings; 102.2 cm2 of steep overhang, sliced with supports
+PASS    4. Strong at its weak point: 10 N along z: weakest 2 mm in, 0.5 MPa, 28.2x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 42 mm tall on a 169 mm base with its supports, bed slows to 6.7 m/s2 up there, 193 g
+PASS    6. Colour, time and waste: 11 h 40 min, 193 g, 208 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+FAIL    9. Saved for the A2L: the file names another printer: print_compatible_printers = Bambu Lab A1 0.4 nozzle. Build it again from the A2L template
+(152 s)
+
+0_test_piece.3mf: 6 pass, 1 fail, 2 not run
+PASS    1. Fits the A2L: 113 x 73 x 6 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 8 parts, 36,782 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: look in the preview at: floating cantilever on test: sign joint a; bridges 17 mm at 2.6 mm up
+PASS    4. Strong at its weak point: 10 N along z: weakest 3 mm in, 0.2 MPa, 96.0x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 4 mm tall on a 18 mm base, bed slows to 7.9 m/s2 up there, 18 g
+PASS    6. Colour, time and waste: 59 min, 18 g, 31 layers, 2 colours, 11 changes on 10 layers, 4.7 g wasted on colour changes. One colour: 39 min, 14 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+FAIL    9. Saved for the A2L: the file names another printer: print_compatible_printers = Bambu Lab A1 0.4 nozzle. Build it again from the A2L template
+(22 s)
+
+1_full_plate.3mf: 6 pass, 1 fail, 2 not run
+PASS    1. Fits the A2L: 322 x 312 x 14 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 12 parts, 117,500 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: look in the preview at: floating cantilever on sign, left half; bridges 17 mm at 2.6 mm up
+PASS    4. Strong at its weak point: 10 N along z: weakest 1 mm in, 0.6 MPa, 33.3x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 14 mm tall on a 12 mm base, bed slows to 7.6 m/s2 up there, 198 g
+PASS    6. Colour, time and waste: 6 h 07 min, 198 g, 70 layers, 3 colours, 28 changes on 24 layers, 6.0 g wasted on colour changes. One colour: 5 h 37 min, 195 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+FAIL    9. Saved for the A2L: the file names another printer: print_compatible_printers = Bambu Lab A1 0.4 nozzle. Build it again from the A2L template
+(52 s)
+
+2_bone_tag_only.3mf: 6 pass, 1 fail, 2 not run
+PASS    1. Fits the A2L: 43 x 82 x 4 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 2 parts, 33,916 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 3 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 4 mm tall on a 42 mm base, bed slows to 7.9 m/s2 up there, 13 g
+PASS    6. Colour, time and waste: 37 min, 13 g, 21 layers, 2 colours, 4 changes on 4 layers, 2.7 g wasted on colour changes. One colour: 27 min, 11 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+FAIL    9. Saved for the A2L: the file names another printer: print_compatible_printers = Bambu Lab A1 0.4 nozzle. Build it again from the A2L template
+(28 s)
+
+3_paw_tag_only.3mf: 6 pass, 1 fail, 2 not run
+PASS    1. Fits the A2L: 57 x 64 x 5 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 2 parts, 38,344 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 4 mm in, 0.0 MPa, 99.0x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 5 mm tall on a 59 mm base, bed slows to 7.8 m/s2 up there, 16 g
+PASS    6. Colour, time and waste: 47 min, 16 g, 27 layers, 2 colours, 8 changes on 7 layers, 3.7 g wasted on colour changes. One colour: 32 min, 12 g
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+FAIL    9. Saved for the A2L: the file names another printer: print_compatible_printers = Bambu Lab A1 0.4 nozzle. Build it again from the A2L template
+(11 s)
+
+4_crown_and_cap.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 324 x 314 x 187 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 3 parts, 614,998 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 31 mm in, 0.3 MPa, 69.5x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 187 mm tall on a 160 mm base, bed slows to 2.2 m/s2 up there, 440 g
+PASS    6. Colour, time and waste: 16 h 23 min, 440 g, 915 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PETG HF @BBL A2L
+(276 s)
+

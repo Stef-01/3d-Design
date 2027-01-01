@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool auto_retopo -- --objects Dog --method decimate --tris 60000 --save /root/work/sr/figure/proof/retopology/light.blend
+
+{"ok":true,"method":"decimate","objects":{"Dog":{"low":"Dog_low","faces_before":385494,"faces_after":60000,"tris_after":60000,"uvs_kept":false}},"next":"check edge flow (look wireframe), unwrap (uv_pack.py), bake (blender-texture-baking)","saved":"/root/work/sr/figure/proof/retopology/light.blend"}
+
+[exit 0, 5 s]

@@ -1,0 +1,55 @@
+$ mesh-repair check /mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl
+
+{
+  "input_path": "/mnt/attach/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl",
+  "status": "needs_review",
+  "fingerprint": "9efb619127ab7a8c318e74812f5333d345a144d52c1a18bb002395901c08195c",
+  "checks": {
+    "topology": {
+      "status": "pass",
+      "coverage": "combinatorial_float",
+      "details": "Degenerate/duplicate faces, manifold incidence, orientability and consistent winding checked."
+    },
+    "self_intersections": {
+      "status": "unknown",
+      "coverage": "limited",
+      "details": "Includes triangles sharing vertex indices; normal shared geometry is excluded after clipping."
+    },
+    "closed": {
+      "status": "pass",
+      "boundary_edges": 0,
+      "coverage": "combinatorial"
+    }
+  },
+  "failed_checks": [],
+  "unknown_checks": [
+    "self_intersections"
+  ],
+  "review_reasons": [
+    "self-intersection check is unavailable or has limited coverage"
+  ],
+  "topology": {
+    "num_vertices": 35037,
+    "num_faces": 70090,
+    "num_components": 1,
+    "is_closed": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "inward_components": 0,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "winding_consistent": true,
+    "genus": 5,
+    "euler_characteristic": -8
+  },
+  "coverage": {
+    "intersection_search": "limited",
+    "surface_distance": "not_requested",
+    "thickness": "not_requested"
+  },
+  "next_step": "Inspect the review reasons and any incomplete checks before delivery.",
+  "scope": "geometry_only"
+}
+
+[exit 3, 17 s]

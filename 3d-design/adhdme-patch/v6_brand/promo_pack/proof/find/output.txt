@@ -1,0 +1,7 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/search.py "ADHD badge logo patch multicolor" --limit 6
+
+⚠️ MakerWorld could not be searched: could not connect (offline, DNS or TLS problem)
+⚠️ Printables could not be searched: could not connect (offline, DNS or TLS problem)
+❌ Search failed on every site; check the internet connection and try again.
+
+[exit 1, 2 s]

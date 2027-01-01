@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py stl/body.stl --printer A2L --material PLA
+
+🔍 body.stl: A2L, PLA
+Size 263.14 x 158.78 x 88.39 mm · 993.92 cm3 · 283,926 triangles · 1 body
+Score 9/10 (overhangs -1)
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+✅ Overhangs: 4.9 % of the surface (99.5 cm2) overhangs more than 45 deg from vertical.
+✅ Wall thickness: 0.1 % of the surface is thinner than 0.9 mm (thinnest 0.9 mm, 95 % at least 2.1 mm). A small share, typically sharp edges or tips.
+✅ Bed contact: 25852 mm2 lies flat on the plate (61.9 % of the footprint).
+✅ Material: PLA suits the A2L.
+
+Settings: layer height 0.28 mm (large model, faster) · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 190-240 C · bed temp 55 C · supports likely not needed
+
+➡️ Use this file: stl/body.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 26 s]

@@ -1,0 +1,30 @@
+{
+ "clip_PLA": {
+  "arm_mm": 10.9,
+  "grip_mm": 0.3,
+  "stress_MPa": 15.9,
+  "safety": 2.83,
+  "hold_force_per_clip_N": 3.5,
+  "pass_": true
+ },
+ "clip_PETG": {
+  "arm_mm": 10.9,
+  "grip_mm": 0.3,
+  "stress_MPa": 9.5,
+  "safety": 4.71,
+  "hold_force_per_clip_N": 2.1,
+  "pass_": true
+ },
+ "glue_joint": {
+  "glue_area_mm2": 594.0,
+  "lever_mm": 59.8,
+  "peel_stress_MPa": 1.26,
+  "safety_vs_3MPa_CA": 2.4,
+  "pass_": true
+ },
+ "knock_rotates_mount": {
+  "knock_moment_Nmm": 1195.0,
+  "friction_moment_PLA_Nmm": 87.0,
+  "note": "a hard knock on the tail can twist the strap on the cup before anything breaks; that is the safe failure"
+ }
+}

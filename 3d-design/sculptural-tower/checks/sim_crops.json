@@ -1,0 +1,172 @@
+{
+ "flow": {
+  "none 0": 823.5,
+  "none 0.5": 823.5,
+  "none 0.8": 823.5,
+  "sponge 0": 809.3,
+  "sponge 0.5": 771.4,
+  "sponge 0.8": 601.4,
+  "disc 0": 744.2,
+  "disc 0.5": 595.7,
+  "disc 0.8": 324.5,
+  "can 0": 536.4,
+  "can 0.5": 329.7,
+  "can 0.8": 147.8
+ },
+ "season": {
+  "lettuce": {
+   "kg": 1.81,
+   "day": 42
+  },
+  "spinach": {
+   "kg": 0.859,
+   "day": 43
+  },
+  "cabbage": {
+   "kg": 3.023,
+   "day": 53
+  },
+  "kale": {
+   "kg": 2.56,
+   "day": 48
+  },
+  "basil": {
+   "kg": 0.692,
+   "day": 42
+  },
+  "strawberry": {
+   "kg": 1.697,
+   "day": 75
+  }
+ },
+ "window": {
+  "lettuce": {
+   "kg": 1.818,
+   "day": 68
+  },
+  "spinach": {
+   "kg": 0.872,
+   "day": 70
+  },
+  "cabbage": {
+   "kg": 3.036,
+   "day": 89
+  },
+  "kale": {
+   "kg": 2.474,
+   "day": 72
+  },
+  "basil": {
+   "kg": 0.671,
+   "day": 67
+  },
+  "strawberry": {
+   "kg": 0.038,
+   "day": 75
+  }
+ },
+ "canister": {
+  "lettuce": {
+   "kg": 1.803,
+   "day": 51
+  },
+  "spinach": {
+   "kg": 0.849,
+   "day": 45
+  },
+  "cabbage": {
+   "kg": 3.004,
+   "day": 57
+  },
+  "kale": {
+   "kg": 2.537,
+   "day": 50
+  },
+  "basil": {
+   "kg": 0.698,
+   "day": 44
+  },
+  "strawberry": {
+   "kg": 1.517,
+   "day": 75
+  }
+ },
+ "warm": {
+  "lettuce": {
+   "kg": 1.832,
+   "day": 45
+  },
+  "spinach": {
+   "kg": 0.143,
+   "day": null
+  },
+  "cabbage": {
+   "kg": 3.051,
+   "day": 58
+  },
+  "kale": {
+   "kg": 2.5,
+   "day": 52
+  },
+  "basil": {
+   "kg": 0.691,
+   "day": 43
+  },
+  "strawberry": {
+   "kg": 1.307,
+   "day": 75
+  }
+ },
+ "never": {
+  "lettuce": {
+   "kg": 1.81,
+   "day": 42
+  },
+  "spinach": {
+   "kg": 0.859,
+   "day": 43
+  },
+  "cabbage": {
+   "kg": 3.023,
+   "day": 53
+  },
+  "kale": {
+   "kg": 2.56,
+   "day": 48
+  },
+  "basil": {
+   "kg": 0.692,
+   "day": 42
+  },
+  "strawberry": {
+   "kg": 1.12,
+   "day": 75
+  }
+ },
+ "big_pump": {
+  "lettuce": {
+   "kg": 1.851,
+   "day": 43
+  },
+  "spinach": {
+   "kg": 0.84,
+   "day": 44
+  },
+  "cabbage": {
+   "kg": 3.023,
+   "day": 53
+  },
+  "kale": {
+   "kg": 2.469,
+   "day": 48
+  },
+  "basil": {
+   "kg": 0.692,
+   "day": 42
+  },
+  "strawberry": {
+   "kg": 1.653,
+   "day": 75
+  }
+ }
+}

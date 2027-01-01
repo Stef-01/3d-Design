@@ -1,0 +1,99 @@
+{
+ "name": "Biscoff sign",
+ "route": "badge",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "",
+  "ncol": "3",
+  "stl": "hang_bone_1.stl",
+  "ref": "ref.png",
+  "colours": "red=250,250,260,260",
+  "scad": "model.scad",
+  "glb": "bone.glb",
+  "plate": "plate.3mf"
+ },
+ "steps": {
+  "match-colour": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/match-colour/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "ref": "0a8c08393e7a"
+   }
+  },
+  "bosl2": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/bosl2/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "scad": "c3b60478dbc2"
+   }
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "stl": "fb6ba9542022"
+   }
+  },
+  "analyze": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "stl": "fb6ba9542022"
+   }
+  },
+  "preview": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/preview/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "stl": "fb6ba9542022"
+   }
+  },
+  "kromacut": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/kromacut/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "ref": "0a8c08393e7a"
+   }
+  },
+  "colorize": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/colorize/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "glb": "b6d3b80d93de"
+   }
+  },
+  "check-design": {
+   "result": "fail",
+   "note": "with no failed line, 1",
+   "proof": "proof/check-design/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "plate": "ce60ac2c5c8a"
+   }
+  },
+  "orca": {
+   "result": "fail",
+   "note": "error_string\": \"The selected printer is not compatible with the process preset in the 3mf.",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 05:47",
+   "inputs": {
+    "plate": "ce60ac2c5c8a"
+   }
+  }
+ }
+}

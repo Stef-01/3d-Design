@@ -1,0 +1,102 @@
+$ python /mnt/project-files/skills/3d-design/_tools/b123d.py check JetRain_v2_1_planter_stream_body.stl 330x320x325
+
+== import_cad_file
+{
+  "volume": 0.0,
+  "solids": 0,
+  "faces": 1,
+  "edges": 0,
+  "vertices": 0,
+  "bbox": {
+    "xsize": 141.9998,
+    "ysize": 110.0,
+    "zsize": 241.0
+  },
+  "imported": "part",
+  "format": "stl",
+  "path": "/root/work/sr/water/JetRain_v2_1_planter_stream_body.stl",
+  "execute_name": "part",
+  "execute_example": "part"
+}
+== validate
+Validity gate: FAIL — B-rep is not well-formed (BRepCheck failed); zero/degenerate volume; closed surface but no solid body — wrap the faces in Solid() before export (warning: mesh open-edge / non-closure / refined face-tessellation NOT verified — this shape was too large for the exact stitch in-loop, so the fast fallback ran; it catches mesh non-manifold edges but CANNOT see open edges (unclosed boundary) or faces that only fail at a finer mesh. export() runs the authoritative check — test-export before trusting this PASS) — the build123d://skill/repair resource has the defect-class repair ladder
+{
+  "passes_gate": false,
+  "n_solids": 0,
+  "volume": 0.0,
+  "overlap_check": "exact",
+  "overlapping_pairs": 0,
+  "pairwise_overlap_volume": 0.0,
+  "watertight_manifold": true,
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "mesh_nonmanifold_edges": 0,
+  "mesh_nonmanifold_vertices": 0,
+  "mesh_open_edges": 0,
+  "mesh_vertex_deflection_defects": 0,
+  "untriangulated_faces": 0,
+  "refined_untriangulated_faces": 0,
+  "refined_untriangulated_faces_verified": false,
+  "mesh_check": "fast",
+  "brep_valid": false,
+  "warnings": [
+    "mesh open-edge / non-closure / refined face-tessellation NOT verified \u2014 this shape was too large for the exact stitch in-loop, so the fast fallback ran; it catches mesh non-manifold edges but CANNOT see open edges (unclosed boundary) or faces that only fail at a finer mesh. export() runs the authoritative check \u2014 test-export before trusting this PASS"
+  ],
+  "reasons": [
+    "B-rep is not well-formed (BRepCheck failed)",
+    "zero/degenerate volume",
+    "closed surface but no solid body \u2014 wrap the faces in Solid() before export"
+  ]
+}
+== measure
+{
+  "volume": 0.0,
+  "area": 134533.9064,
+  "topology": {
+    "faces": 1,
+    "edges": 0,
+    "vertices": 0
+  },
+  "bbox": {
+    "xmin": -55.0,
+    "xmax": 86.9998,
+    "ymin": -55.0,
+    "ymax": 55.0,
+    "zmin": -0.0,
+    "zmax": 241.0,
+    "xsize": 141.9998,
+    "ysize": 110.0,
+    "zsize": 241.0,
+    "center": {
+      "x": 15.9999,
+      "y": 0.0,
+      "z": 120.5
+    }
+  },
+  "center_of_mass": {
+    "x": 42.1307,
+    "y": 2.7657,
+    "z": 86.5371
+  },
+  "inertia": {
+    "Ixx": 2524915850.9681,
+    "Iyy": 2937149998.5136,
+    "Izz": 1107813483.0137,
+    "Ixy": -17958523.3174,
+    "Ixz": -303472960.221,
+    "Iyz": -108007766.621
+  },
+  "inertia_units": "mm\u2075 (volume inertia; pass density/material)",
+  "face_inventory": [
+    {
+      "type": "Other(GeomAbs_SurfaceType.GeomAbs_OtherSurface)",
+      "area": 134533.9064
+    }
+  ]
+}
+== analyze_printability
+{"error": "build_volume must be 'X Y Z' (three numbers in mm)"}
+== mesh_holes
+Error executing tool mesh_holes: ValueError: mesh has 229290 triangles (limit 200000); decimate an imported STL before loading it, or raise tolerance for a CAD solid
+
+[exit 0, 6 s]

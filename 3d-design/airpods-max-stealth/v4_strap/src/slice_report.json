@@ -1,0 +1,4 @@
+{"strap_on_side": {"exit": 0, "filament_g": 2.24, "time": "10m 55s", "layers": 83, "warnings": 0},
+ "jet_left": {"exit": 0, "filament_g": 14.43, "time": "46m 17s", "layers": 78, "warnings": 0},
+ "full_plate_2_jets_2_straps": {"exit": 0, "filament_g": 33.32, "time": "1h 54m 35s", "layers": 83, "warnings": 0},
+ "slicer": "PrusaSlicer 2.7.2 CLI, X2D approximation profile, PLA, 0.12 mm, supports auto (organic), 5 mm brim"}

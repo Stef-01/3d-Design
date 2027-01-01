@@ -1,0 +1,91 @@
+$ env PRINT3D_JOBS=/mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/likeness/jobs print3d measure logo scale top likeness/live_logo.png --ref 62.0 --points 18,500,1860,500 --look=-z --up +y && env PRINT3D_JOBS=/mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/likeness/jobs print3d measure logo outline top --mask likeness/live_logo_mask.png && env PRINT3D_JOBS=/mnt/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/likeness/jobs print3d likeness logo --mesh likeness/round_88_logo_only.stl
+
+{
+  "saved": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/likeness/jobs/logo/spec.json",
+  "entry": {
+    "photo": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/likeness/live_logo.png",
+    "look": "-z",
+    "up": "+y",
+    "scale": {
+      "ref": "62.0",
+      "ref_mm": 62.0,
+      "ref_tolerance_mm": 0.0,
+      "points": [
+        [
+          18.0,
+          500.0
+        ],
+        [
+          1860.0,
+          500.0
+        ]
+      ],
+      "ref_px": 1842.0,
+      "mm_per_px": 0.033659066232356136
+    },
+    "assumes": "The reference lies in the same plane as what is measured, and the photo is taken square-on from a distance."
+  }
+}
+{
+  "saved": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/likeness/jobs/logo/spec.json",
+  "entry": {
+    "photo": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/likeness/live_logo.png",
+    "look": "-z",
+    "up": "+y",
+    "scale": {
+      "ref": "62.0",
+      "ref_mm": 62.0,
+      "ref_tolerance_mm": 0.0,
+      "points": [
+        [
+          18.0,
+          500.0
+        ],
+        [
+          1860.0,
+          500.0
+        ]
+      ],
+      "ref_px": 1842.0,
+      "mm_per_px": 0.033659066232356136
+    },
+    "assumes": "The reference lies in the same plane as what is measured, and the photo is taken square-on from a distance.",
+    "mask": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/likeness/live_logo_mask.png"
+  }
+}
+{
+  "likeness": [
+    {
+      "view": "top",
+      "look": "-z",
+      "up": "+y",
+      "iou": 0.959,
+      "shape_iou": 0.966,
+      "photo_mm": [
+        62.06,
+        30.91
+      ],
+      "model_mm": [
+        62.0,
+        30.98
+      ],
+      "tolerance_mm": [
+        0.5,
+        0.5
+      ],
+      "tilt_deg": 0.0,
+      "overlay": "/mnt/attach/project-files/3d-design/adhdme-patch/v6_brand/promo_pack/proof/likeness/jobs/logo/likeness/top.png"
+    }
+  ],
+  "advice": [
+    {
+      "code": "likeness",
+      "severity": "note",
+      "message": "top view: the model covers the photo's outline 96% (97% on shape alone). Photo 62.1 x 30.9 mm, model 62.0 x 31.0 mm.",
+      "fix": "Matches the photo.",
+      "part": null
+    }
+  ]
+}
+
+[exit 0, 2 s]

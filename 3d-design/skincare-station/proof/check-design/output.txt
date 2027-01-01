@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/check_all.py /mnt/project-files/3d-design/skincare-station/proof/check-design/plates print_files/Skincare_dune_A2L.3mf -- --material PLA --no-render
+
+Skincare_dune_A2L.3mf: 7 pass, 0 fail, 2 not run
+1 plates checked: 1 with no failed line, 0 with at least one. 18.7 h and 467 g in all.
+
+[exit 0, 152 s]

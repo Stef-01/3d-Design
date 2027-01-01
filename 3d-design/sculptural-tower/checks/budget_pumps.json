@@ -1,0 +1,128 @@
+{
+ "Reefe RP1500LV (for comparison)": {
+  "2 levels": {
+   "low_line_L_h": 697,
+   "full_line_L_h": 719,
+   "per_plant": 116,
+   "dish_mm": 7.0
+  },
+  "4 levels": {
+   "low_line_L_h": 583,
+   "full_line_L_h": 607,
+   "per_plant": 49,
+   "dish_mm": 4.9
+  }
+ },
+ "PPH 1300, 240 V": {
+  "2 levels": {
+   "low_line_L_h": 689,
+   "full_line_L_h": 709,
+   "per_plant": 115,
+   "dish_mm": 6.9
+  },
+  "4 levels": {
+   "low_line_L_h": 589,
+   "full_line_L_h": 609,
+   "per_plant": 49,
+   "dish_mm": 5.0
+  }
+ },
+ "Sensen HJ1542, 240 V": {
+  "2 levels": {
+   "low_line_L_h": 676,
+   "full_line_L_h": 697,
+   "per_plant": 113,
+   "dish_mm": 6.6
+  },
+  "4 levels": {
+   "low_line_L_h": 564,
+   "full_line_L_h": 587,
+   "per_plant": 47,
+   "dish_mm": 4.6
+  }
+ },
+ "12 V kit, 1,100 L/h, 5 m": {
+  "2 levels": {
+   "low_line_L_h": 926,
+   "full_line_L_h": 939,
+   "per_plant": 154,
+   "dish_mm": 12.4
+  },
+  "4 levels": {
+   "low_line_L_h": 860,
+   "full_line_L_h": 872,
+   "per_plant": 72,
+   "dish_mm": 10.7
+  }
+ },
+ "12 V pump only, 800 L/h, 5 m": {
+  "2 levels": {
+   "low_line_L_h": 696,
+   "full_line_L_h": 706,
+   "per_plant": 116,
+   "dish_mm": 7.0
+  },
+  "4 levels": {
+   "low_line_L_h": 647,
+   "full_line_L_h": 657,
+   "per_plant": 54,
+   "dish_mm": 6.1
+  }
+ },
+ "PondMAX PVL1200, 24 V": {
+  "2 levels": {
+   "low_line_L_h": 483,
+   "full_line_L_h": 511,
+   "per_plant": 80,
+   "dish_mm": 3.4
+  },
+  "4 levels": {
+   "low_line_L_h": 332,
+   "full_line_L_h": 366,
+   "per_plant": 28,
+   "dish_mm": 1.6
+  }
+ },
+ "PondMAX PVL1600, 24 V": {
+  "2 levels": {
+   "low_line_L_h": 634,
+   "full_line_L_h": 660,
+   "per_plant": 106,
+   "dish_mm": 5.8
+  },
+  "4 levels": {
+   "low_line_L_h": 497,
+   "full_line_L_h": 526,
+   "per_plant": 41,
+   "dish_mm": 3.6
+  }
+ },
+ "PondMAX PVL800, 12 V": {
+  "2 levels": {
+   "low_line_L_h": 423,
+   "full_line_L_h": 445,
+   "per_plant": 70,
+   "dish_mm": 2.6
+  },
+  "4 levels": {
+   "low_line_L_h": 314,
+   "full_line_L_h": 338,
+   "per_plant": 26,
+   "dish_mm": 1.4
+  }
+ },
+ "Aqua One / HP550 class": {
+  "2 levels": {
+   "low_line_L_h": 242,
+   "full_line_L_h": 270,
+   "per_plant": 40,
+   "dish_mm": 0.8
+  },
+  "4 levels": {
+   "low_line_L_h": 94,
+   "full_line_L_h": 128,
+   "per_plant": 8,
+   "dish_mm": 0.1
+  }
+ }
+}

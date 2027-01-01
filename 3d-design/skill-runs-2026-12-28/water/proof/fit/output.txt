@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/_tools/fit_check.py JetRain_v2_1_planter_stream_body.stl JetRain_v2_1_planter_droplet_inlay.stl 0,0,1
+
+FAIL gap when home 0.0 mm; worst catch 216.9 mm3 at 5.0 mm out; catches from 0.3 to 12.5 mm 
+
+[exit 1, 2 s]

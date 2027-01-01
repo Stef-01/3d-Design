@@ -1,0 +1,11 @@
+1 Test piece - print this first | test_lower (0.28 mm, 2 walls); test_upper (0.28 mm, 2 walls); test_pocket (0.28 mm, 2 walls); test_basket_lip (0.28 mm, 1 walls); test_pipe_sleeve (0.28 mm, 2 walls) ... 6 parts
+2 Tank | tank (0.28 mm, 2 walls) 
+3 Lid, hatch and shower | tank_lid (0.28 mm, 3 walls); hatch (0.28 mm, 3 walls); shower (0.28 mm, 2 walls) 
+4 Plant level 1 of 4 | tier 1 (0.28 mm, 2 walls) 
+5 Plant level 2 of 4 | tier 2 (0.28 mm, 2 walls) 
+6 Plant level 3 of 4 | tier 3 (0.28 mm, 2 walls) 
+7 Plant level 4 of 4 | tier 4 (0.28 mm, 2 walls) 
+8 Crown and caps | crown (0.28 mm, 2 walls); top_lid (0.28 mm, 3 walls); cap (0.28 mm, 2 walls) 
+9 Baskets | basket (0.28 mm, 1 walls); basket (0.28 mm, 1 walls); basket (0.28 mm, 1 walls); basket (0.28 mm, 1 walls); basket (0.28 mm, 1 walls) ... 12 parts
+printer Bambu Lab A2L 0.4 nozzle | filament ['Bambu PETG HF @BBL A2L'] | supports 0 | prime tower 1
+FAULTS 0

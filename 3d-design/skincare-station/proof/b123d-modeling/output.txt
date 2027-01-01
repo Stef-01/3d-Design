@@ -1,0 +1,212 @@
+$ python /mnt/project-files/skills/3d-design/_tools/b123d.py check step/sleeve_exact.step 330x320x325
+
+== import_cad_file
+{
+  "volume": 9706.2633,
+  "solids": 1,
+  "faces": 103,
+  "edges": 273,
+  "vertices": 182,
+  "bbox": {
+    "xsize": 42.6,
+    "ysize": 42.6,
+    "zsize": 29.0
+  },
+  "imported": "part",
+  "format": "step",
+  "path": "/mnt/attach/project-files/3d-design/skincare-station/step/sleeve_exact.step",
+  "execute_name": "part",
+  "execute_example": "part"
+}
+== validate
+Validity gate: PASS
+{
+  "passes_gate": true,
+  "n_solids": 1,
+  "volume": 9706.2633,
+  "overlap_check": "exact",
+  "overlapping_pairs": 0,
+  "pairwise_overlap_volume": 0.0,
+  "watertight_manifold": true,
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "mesh_nonmanifold_edges": 0,
+  "mesh_nonmanifold_vertices": 0,
+  "mesh_open_edges": 0,
+  "mesh_vertex_deflection_defects": 0,
+  "untriangulated_faces": 0,
+  "refined_untriangulated_faces": 0,
+  "refined_untriangulated_faces_verified": true,
+  "mesh_check": "exact",
+  "brep_valid": true,
+  "warnings": [],
+  "reasons": []
+}
+== measure
+{
+  "volume": 9706.2633,
+  "area": 10260.644,
+  "topology": {
+    "faces": 103,
+    "edges": 273,
+    "vertices": 182,
+    "solids": 1,
+    "through_openings": 1,
+    "voids": 0
+  },
+  "bbox": {
+    "xmin": -21.3,
+    "xmax": 21.3,
+    "ymin": -21.3,
+    "ymax": 21.3,
+    "zmin": 0.0,
+    "zmax": 29.0,
+    "xsize": 42.6,
+    "ysize": 42.6,
+    "zsize": 29.0,
+    "center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 14.5
+    }
+  },
+  "center_of_mass": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 8.1352
+  },
+  "inertia": {
+    "Ixx": 2250866.3117,
+    "Iyy": 2222336.2588,
+    "Izz": 3042615.9978,
+    "Ixy": 0.0,
+    "Ixz": 0.0,
+    "Iyz": -0.0
+  },
+  "inertia_units": "mm\u2075 (volume inertia; pass density/material)",
+  "face_inventory": [
+    {
+      "type": "Cylinder",
+      "area": 2527.6612,
+      "diameter": 39.6,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "type": "Cylinder",
+      "area": 2396.0206,
+      "diameter": 42.6,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "type": "Cylinder",
+      "area": 84.446,
+      "diameter": 6.4,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "type": "Cylinder",
+      "area": 59.8945,
+      "diameter": 6.15,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "count": 2
+    },
+    {
+      "type": "Cylinder",
+      "area": 13.9487,
+      "diameter": 7.4,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 1393.1393
+    },
+    {
+      "type": "Plane",
+      "area": 1113.4433
+    },
+    {
+      "type": "Plane",
+      "area": 201.9824,
+      "count": 6
+    },
+    {
+      "type": "Plane",
+      "area": 33.2075,
+      "count": 12
+    },
+    {
+      "type": "Plane",
+      "area": 32.6945,
+      "count": 12
+    },
+    {
+      "type": "Plane",
+      "area": 29.7057,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 20.0,
+      "count": 6
+    },
+    {
+      "type": "Plane",
+      "area": 17.5567,
+      "count": 6
+    },
+    {
+      "type": "Plane",
+      "area": 13.3027,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 13.168,
+      "count": 6
+    },
+    {
+      "type": "Plane",
+      "area": 12.6949,
+      "count": 6
+    },
+    {
+      "type": "Plane",
+      "area": 12.4386,
+      "count": 6
+    },
+    {
+      "type": "Plane",
+      "area": 3.5359,
+      "count": 6
+    },
+    {
+      "type": "Plan
+== analyze_printability
+1 finding(s): 1 warning
+
+{"findings": [{"kind": "thin_wall", "severity": "warning", "message": "Wall as thin as 0.50 mm; below 2 perimeters at a 0.4 mm nozzle (0.8 mm)", "area": null, "location": null}]}
+== find_holes
+{"count": 3, "holes": [{"axis": [0.0, 0.0, -1.0], "location": [0.0, 0.0, 29.0], "diameter": 6.4, "depth": 4.2, "bottom": "through", "cbore": {"diameter": 39.6, "depth": 24.8}, "spotface": null}, {"axis": [0.0, 0.0, -1.0], "location": [-11.0, 0.0, 4.2], "diameter": 6.15, "depth": 3.1, "bottom": "flat", "cbore": null, "spotface": {"diameter": 7.4, "depth": 0.6}}, {"axis": [0.0, 0.0, -1.0], "location": [11.0, 0.0, 4.2], "diameter": 6.15, "depth": 3.1, "bottom": "flat", "cbore": null, "spotface": {"diameter": 7.4, "depth": 0.6}}]}
+
+[exit 0, 7 s]

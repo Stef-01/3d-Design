@@ -1,0 +1,82 @@
+[
+ {
+  "cand": "sculpt",
+  "feed": "top",
+  "tilt": 2.0,
+  "film": "drip",
+  "roots": "seedling",
+  "dry": 0,
+  "cv": 0.117,
+  "worst": 0.76,
+  "hits_per_parcel": 1.64,
+  "outside_pct": 0.0,
+  "stuck_pct": 0.0,
+  "per_level": [
+   0.94,
+   1.01,
+   0.97,
+   1.08
+  ],
+  "levels": 4
+ },
+ {
+  "cand": "sculpt",
+  "feed": "top",
+  "tilt": 2.0,
+  "film": "drip",
+  "roots": "grown",
+  "dry": 0,
+  "cv": 0.112,
+  "worst": 0.78,
+  "hits_per_parcel": 1.69,
+  "outside_pct": 0.0,
+  "stuck_pct": 0.0,
+  "per_level": [
+   0.95,
+   1.05,
+   0.95,
+   1.05
+  ],
+  "levels": 4
+ },
+ {
+  "cand": "sculpt",
+  "feed": "top",
+  "tilt": 2.0,
+  "film": "cling",
+  "roots": "seedling",
+  "dry": 0,
+  "cv": 0.128,
+  "worst": 0.75,
+  "hits_per_parcel": 1.63,
+  "outside_pct": 0.0,
+  "stuck_pct": 0.0,
+  "per_level": [
+   0.92,
+   1.03,
+   0.97,
+   1.09
+  ],
+  "levels": 4
+ },
+ {
+  "cand": "sculpt",
+  "feed": "top",
+  "tilt": 2.0,
+  "film": "cling",
+  "roots": "grown",
+  "dry": 0,
+  "cv": 0.111,
+  "worst": 0.8,
+  "hits_per_parcel": 1.69,
+  "outside_pct": 0.0,
+  "stuck_pct": 0.0,
+  "per_level": [
+   0.94,
+   1.05,
+   0.95,
+   1.05
+  ],
+  "levels": 4
+ }
+]

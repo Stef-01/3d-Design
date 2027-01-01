@@ -1,0 +1,70 @@
+{
+ "material": {
+  "name": "PETG, 3 walls and 20 % infill (cautious)",
+  "E_MPa": 1300,
+  "nu": 0.38,
+  "yield_MPa": 25
+ },
+ "fixtures": [
+  {
+   "faces": [
+    "bar_front/f:bar_front.f_combine1~ab2953606456;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~4363229f5a23;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~b17614e3585b;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~9740f9df3ee3;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~122b6434a289;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~324654e2887e;Ge:bar_front.p"
+   ]
+  }
+ ],
+ "loads": [
+  {
+   "faces": [
+    "bar_front/f:bar_front.f_combine1~a7a4a025e1bc;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~fc19171a2c74;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~c45ba79ef253;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~955e1f45852b;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~fcee9d8e3acc;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~38526095a31a;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~c8fecbcc04db;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~e13da6493167;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~33cc72262f56;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~425e27d68604;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~f5be28d4e3a3;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~a21ea1e4defc;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~6681cf263bd4;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~d44cc03e2ce2;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~ad7294a23b73;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~3a2caba37d30;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~da26f7d5f423;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~644a6cd716da;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~805225214351;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~977ac583a1d2;Ge:bar_front.p",
+    "bar_front/f:bar_front.f_combine1~5f71f92d44b0;Ge:bar_front.p"
+   ],
+   "type": "force",
+   "vector_N": [
+    0,
+    0,
+    80
+   ]
+  }
+ ],
+ "margin": 2,
+ "mesh": {
+  "size_mm": 3
+ },
+ "checks": [
+  {
+   "kind": "stress"
+  },
+  {
+   "kind": "displacement",
+   "limit_mm": 1.5,
+   "faces": [
+    "bar_front/f:bar_front.f_combine1~f5be28d4e3a3;Ge:bar_front.p"
+   ],
+   "label": "front of the neck"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+$ kromacut process ref.png --max-size 500 --colors 3 -o /root/work/sr/badge/proof/kromacut/reduced.png && kromacut export /root/work/sr/badge/proof/kromacut/reduced.png -o /root/work/sr/badge/proof/kromacut/layers.3mf --instructions /root/work/sr/badge/proof/kromacut/swaps.txt
+
+Wrote /root/work/sr/badge/proof/kromacut/reduced.png
+  resize
+  quantize
+500×250 px, 3 colors
+Wrote /root/work/sr/badge/proof/kromacut/layers.3mf (216.7 KiB, 3 objects, 20692 triangles, watertight)
+Manual stack, total height 0.440 mm
+  #C30116  0.000–0.200 mm (from layer 1)
+  #DB626A  0.200–0.320 mm (from layer 2)
+  #FEFEFE  0.320–0.440 mm (from layer 3)
+
+3D print instructions
+---------------------
+Layer height: 0.120 mm
+First layer height: 0.200 mm
+Smooth meshing: None
+Recommended: Layer loops: 1; Infill: 100%
+
+Start with color: #c30116
+
+Color swap plan:
+1. Start with #c30116
+2. Swap to #db626a at layer 2 (~0.320 mm)
+3. Swap to #fefefe at layer 3 (~0.440 mm)
+
+Notes: Heights are approximate. Confirm in slicer before printing.
+
+---------------------
+Made with Kromacut by vycdev!
+Resized 1774×887 → 500×250
+Reducing colors: 0%
+Reducing colors: 100%
+Building model: 0%
+Building model: 100%
+Writing 3MF: 100%
+Saved instructions to /root/work/sr/badge/proof/kromacut/swaps.txt
+
+[exit 0, 1 s]

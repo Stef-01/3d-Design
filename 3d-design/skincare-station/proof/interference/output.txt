@@ -1,0 +1,5 @@
+$ cad step interference step/rings_in_place.step
+
+OK rings_in_place: no two parts share volume (4 parts at 1 pose, the boxes of 2 pairs met: 1 kept, 1 measured, in 2.11 s, the result kept from the last check of this document)
+
+[exit 0, 0 s]

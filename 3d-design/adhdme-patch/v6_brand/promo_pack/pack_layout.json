@@ -1,0 +1,269 @@
+{
+ "mode": "A",
+ "gap_mm": 4.0,
+ "edge_mm": 4.0,
+ "tower_keepout": [
+  279.0,
+  214.0,
+  324.0,
+  258.0
+ ],
+ "test": {
+  "pieces": 5,
+  "closest_gap_mm": 4.5,
+  "all_inside": true,
+  "tower_clear": true,
+  "filled_percent": 16.3,
+  "count": {
+   "test_dog_flex custard": 1,
+   "test_lettering custard": 1,
+   "test_lettering lilac": 1,
+   "test_swatch custard": 1,
+   "test_swatch lilac": 1
+  }
+ },
+ "pack": {
+  "pieces": 17,
+  "closest_gap_mm": 4.5,
+  "all_inside": true,
+  "tower_clear": true,
+  "filled_percent": 69.7,
+  "count": {
+   "big_round custard": 1,
+   "big_round lilac": 1,
+   "capsule custard": 1,
+   "pill lilac": 1,
+   "tagline lilac": 1,
+   "pill custard": 2,
+   "tagline custard": 2,
+   "capsule lilac": 2,
+   "butterfly lilac": 2,
+   "butterfly custard": 2,
+   "round lilac": 1,
+   "round custard": 1
+  }
+ },
+ "dog": {
+  "pieces": 6,
+  "closest_gap_mm": 4.5,
+  "all_inside": true,
+  "tower_clear": true,
+  "filled_percent": 79.1,
+  "count": {
+   "dog custard": 1,
+   "dog lilac": 1,
+   "round custard": 1,
+   "round lilac": 1,
+   "capsule custard": 1,
+   "butterfly lilac": 1
+  }
+ },
+ "simple_rows_for_comparison": {
+  "pieces": 7,
+  "filled_percent": 47.7
+ },
+ "placed": {
+  "test": [
+   [
+    "test_dog_flex",
+    "custard",
+    0,
+    6.37,
+    6.37
+   ],
+   [
+    "test_lettering",
+    "custard",
+    0,
+    160.87,
+    6.38
+   ],
+   [
+    "test_lettering",
+    "lilac",
+    0,
+    128.87,
+    52.88
+   ],
+   [
+    "test_swatch",
+    "custard",
+    0,
+    265.37,
+    6.37
+   ],
+   [
+    "test_swatch",
+    "lilac",
+    0,
+    287.87,
+    40.37
+   ]
+  ],
+  "pack": [
+   [
+    "big_round",
+    "custard",
+    0,
+    6.37,
+    6.37
+   ],
+   [
+    "big_round",
+    "lilac",
+    0,
+    130.87,
+    6.37
+   ],
+   [
+    "capsule",
+    "custard",
+    90,
+    289.38,
+    6.37
+   ],
+   [
+    "pill",
+    "lilac",
+    90,
+    317.88,
+    6.37
+   ],
+   [
+    "tagline",
+    "lilac",
+    0,
+    216.87,
+    108.87
+   ],
+   [
+    "pill",
+    "custard",
+    90,
+    321.38,
+    88.87
+   ],
+   [
+    "tagline",
+    "custard",
+    0,
+    90.37,
+    110.37
+   ],
+   [
+    "capsule",
+    "lilac",
+    90,
+    40.38,
+    118.87
+   ],
+   [
+    "butterfly",
+    "lilac",
+    90,
+    212.97,
+    134.87
+   ],
+   [
+    "butterfly",
+    "custard",
+    90,
+    89.47,
+    145.37
+   ],
+   [
+    "round",
+    "lilac",
+    0,
+    125.37,
+    180.87
+   ],
+   [
+    "round",
+    "custard",
+    0,
+    33.37,
+    195.37
+   ],
+   [
+    "tagline",
+    "custard",
+    0,
+    201.87,
+    237.37
+   ],
+   [
+    "capsule",
+    "lilac",
+    0,
+    99.37,
+    275.38
+   ],
+   [
+    "pill",
+    "custard",
+    0,
+    6.37,
+    287.88
+   ],
+   [
+    "butterfly",
+    "lilac",
+    180,
+    260.87,
+    228.47
+   ],
+   [
+    "butterfly",
+    "custard",
+    90,
+    323.47,
+    264.37
+   ]
+  ],
+  "dog": [
+   [
+    "dog",
+    "custard",
+    0,
+    6.37,
+    6.37
+   ],
+   [
+    "dog",
+    "lilac",
+    0,
+    6.37,
+    160.87
+   ],
+   [
+    "round",
+    "custard",
+    0,
+    230.87,
+    6.37
+   ],
+   [
+    "round",
+    "lilac",
+    0,
+    224.87,
+    98.87
+   ],
+   [
+    "capsule",
+    "custard",
+    90,
+    264.88,
+    188.37
+   ],
+   [
+    "butterfly",
+    "lilac",
+    90,
+    306.47,
+    262.37
+   ]
+  ]
+ }
+}

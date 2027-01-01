@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py stl/dog_squircle_220x150_custard_all_colours.stl --printer A2L --material PLA
+
+🔍 dog_squircle_220x150_custard_all_colours.stl: A2L, PLA
+Size 220 x 150 x 1.4 mm · 33.89 cm3 · 48,164 triangles · 1 body
+Score 9.8/10 (wall_thickness -0.2)
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+✅ Overhangs: 0.2 % of the surface (1.3 cm2) overhangs more than 45 deg from vertical.
+✅ Wall thickness: 0.9 % of the surface is thinner than 0.9 mm (thinnest 0.2 mm, 95 % at least 1 mm). A small share, typically sharp edges or tips.
+✅ Bed contact: 30462 mm2 lies flat on the plate (92.3 % of the footprint).
+✅ Material: PLA suits the A2L.
+
+Settings: layer height 0.28 mm (large model, faster) · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 190-240 C · bed temp 55 C · supports likely not needed
+
+➡️ Use this file: stl/dog_squircle_220x150_custard_all_colours.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 14 s]

@@ -1,0 +1,235 @@
+{
+ "mesh_planter_body": {
+  "result": "PASS",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 502.96
+ },
+ "mesh_planter_inlay": {
+  "result": "PASS",
+  "watertight": true,
+  "bodies": 24,
+  "volume_cm3": 0.37
+ },
+ "mesh_jet": {
+  "result": "PASS",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 164.93
+ },
+ "mesh_canopy_cap": {
+  "result": "PASS",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 2.42
+ },
+ "mesh_tray": {
+  "result": "PASS",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 39.58
+ },
+ "assembly_no_interference": {
+  "result": "PASS",
+  "overlap_mm3": {
+   "planter_body x jet": 0.0,
+   "planter_body x canopy_cap": 0.0,
+   "planter_body x tray": 0.0,
+   "planter_inlay x jet": 0.0,
+   "planter_inlay x canopy_cap": 0.0,
+   "planter_inlay x tray": 0.0,
+   "jet x canopy_cap": 0.0,
+   "jet x tray": 0.0,
+   "canopy_cap x tray": 0.0
+  }
+ },
+ "bed_fit_X2D": {
+  "result": "PASS",
+  "sizes_mm": {
+   "planter_body": [
+    142.0,
+    110.0,
+    241.0
+   ],
+   "planter_inlay": [
+    57.9,
+    48.0,
+    106.6
+   ],
+   "jet": [
+    196.0,
+    160.0,
+    21.0
+   ],
+   "canopy_cap": [
+    35.3,
+    19.9,
+    6.3
+   ],
+   "tray": [
+    148.0,
+    116.0,
+    12.0
+   ]
+  }
+ },
+ "wall_thickness": {
+  "result": "PASS",
+  "note": "1st percentile of inward ray distance; >=0.8 mm = two 0.4 mm lines",
+  "mm": {
+   "planter_body": {
+    "p1": 3.18,
+    "p5": 3.18,
+    "share_under_0_8mm": 0.03
+   },
+   "jet": {
+    "p1": 1.26,
+    "p5": 3.91,
+    "share_under_0_8mm": 0.18
+   },
+   "canopy_cap": {
+    "p1": 2.55,
+    "p5": 3.04,
+    "share_under_0_8mm": 0.17
+   },
+   "tray": {
+    "p1": 1.98,
+    "p5": 1.98,
+    "share_under_0_8mm": 0.0
+   }
+  }
+ },
+ "overhangs_no_supports": {
+  "result": "PASS",
+  "mm2": {
+   "planter_body": {
+    "bridge_mm2": 756.9,
+    "steep_mm2": 74.4
+   },
+   "planter_inlay": {
+    "bridge_mm2": 0.0,
+    "steep_mm2": 53.4
+   },
+   "jet": {
+    "bridge_mm2": 87.4,
+    "steep_mm2": 0.3
+   },
+   "canopy_cap": {
+    "bridge_mm2": 0.0,
+    "steep_mm2": 0.0
+   },
+   "tray": {
+    "bridge_mm2": 419.9,
+    "steep_mm2": 0.0
+   }
+  },
+  "note": "small steep areas are droplet pocket edges and hole roofs"
+ },
+ "water_path_connected": {
+  "result": "PASS",
+  "fluid_components": 1,
+  "outlet_height_above_rim_by_bore": {
+   "155.0": 54.6,
+   "180.0": 73.8,
+   "205.0": 93.0
+  }
+ },
+ "water_path_no_traps": {
+  "result": "PASS",
+  "trapped_ml": 0.0,
+  "funnel_capacity_ml": 3.0
+ },
+ "bore_cross_section": {
+  "result": "PASS",
+  "min_mm2_per_bore": [
+   12.53,
+   12.53,
+   12.53
+  ],
+  "design_mm2": 12.57
+ },
+ "drops_land_on_plant": {
+  "result": "PASS",
+  "landing": {
+   "155.0": {
+    "first_hit_z": 3.2,
+    "x": 40.5,
+    "y": 6.8,
+    "inside_box": true,
+    "clearance_to_wall_mm": 11.3
+   },
+   "180.0": {
+    "first_hit_z": 3.2,
+    "x": 39.0,
+    "y": 0.0,
+    "inside_box": true,
+    "clearance_to_wall_mm": 12.8
+   },
+   "205.0": {
+    "first_hit_z": 3.2,
+    "x": 40.5,
+    "y": -6.8,
+    "inside_box": true,
+    "clearance_to_wall_mm": 11.3
+   }
+  },
+  "note": "first hit is the box floor, so nothing but soil and plant is in the way"
+ },
+ "tip_over_stability": {
+  "result": "PASS",
+  "cases": {
+   "empty": {
+    "mass_g": 348,
+    "com": [
+     34.2,
+     2.2,
+     117.6
+    ],
+    "inside_footprint": true,
+    "min_edge_dist_mm": 44.2,
+    "tip_angle_deg": 20.6,
+    "side_push_to_tip_at_jet_N": 0.6
+   },
+   "planted_10cm_pot_700g": {
+    "mass_g": 1048,
+    "com": [
+     11.3,
+     0.7,
+     69.1
+    ],
+    "inside_footprint": true,
+    "min_edge_dist_mm": 52.6,
+    "tip_angle_deg": 37.3,
+    "side_push_to_tip_at_jet_N": 2.14
+   }
+  },
+  "note": "10 deg is the usual minimum for a desk object; push force is a sideways push at jet height"
+ },
+ "jet_joint_holds": {
+  "result": "PASS",
+  "jet_com_x": 0.3,
+  "top_face_x": [
+   29.4,
+   55.0
+  ],
+  "tipping_moment_Nm": 0.0194,
+  "with_5N_on_tail_Nm": 0.536,
+  "screw_tension_needed_N": 27.4,
+  "m3_pullout_in_PETG_N": 707,
+  "note": "without the screw the jet tips tail-down: pins only locate it"
+ },
+ "stream_bending_strength": {
+  "result": "PASS",
+  "worst_section_height_above_rim_mm": 2.0,
+  "area_mm2": 1597.9,
+  "max_stress_MPa": 0.12,
+  "safety_factor_vs_15MPa_layer_bond": 125.0,
+  "note": "jet + water weight plus a 5 N sideways knock at jet height"
+ },
+ "pin_joint_clearance": {
+  "result": "PASS",
+  "radial_clearance_mm": 0.2,
+  "socket_extra_depth_mm": 0.5,
+  "note": "0.2 mm suits PETG on a 0.4 nozzle; the test kit checks 0.10 to 0.30 before the big print"
+ }
+}

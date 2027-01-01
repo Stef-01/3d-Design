@@ -1,0 +1,41 @@
+{
+ "inlay_z_band_mm": [
+  3.38,
+  8.39
+ ],
+ "inlay_volume_cm3": 0.172,
+ "plates": {
+  "A2L_plate1_paint_version_jets_and_straps_1colour": {
+   "fits_A2L_bed": true,
+   "footprint_mm": [
+    285.7,
+    135.7
+   ],
+   "parts": 4
+  },
+  "A2L_plate2_nopaint_jets_silver_dark_canopy_2colour": {
+   "fits_A2L_bed": true,
+   "footprint_mm": [
+    189.7,
+    110.3
+   ],
+   "parts": 4
+  },
+  "A2L_plate3_nopaint_straps_black": {
+   "fits_A2L_bed": true,
+   "footprint_mm": [
+    182.0,
+    15.4
+   ],
+   "parts": 2
+  },
+  "A2L_fit_test_one_strap": {
+   "fits_A2L_bed": true,
+   "footprint_mm": [
+    86.0,
+    15.4
+   ],
+   "parts": 1
+  }
+ }
+}

@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/_tools/match_colour.py ref.png red=250,250,260,260
+
+red: #C40216 -> PLA Lite Red #C6001A (difference 0.9); PLA Translucent Red #B50011 (difference 3.1); PLA Basic Red #C12E1F (difference 3.4)
+
+[exit 0, 0 s]

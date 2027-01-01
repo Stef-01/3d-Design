@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py /mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl --printer A2L --material PETG
+
+🔍 left_as_printed.stl: A2L, PETG
+Size 272.76 x 161.84 x 86.4 mm · 1381.96 cm3 · 70,090 triangles · 1 body
+Score 7/10 (overhangs -3)
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+⚠️ Overhangs: 14.9 % of the surface (237.7 cm2) overhangs more than 45 deg from vertical. Probably needs supports (tree supports work well).
+✅ Wall thickness: 0.2 % of the surface is thinner than 0.9 mm (thinnest 0.12 mm, 95 % at least 8.26 mm). A small share, typically sharp edges or tips.
+✅ Bed contact: 20719 mm2 lies flat on the plate (46.9 % of the footprint).
+✅ Material: PETG suits the A2L.
+
+Settings: layer height 0.28 mm (large model, faster) · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 230-270 C · bed temp 70 C · supports needed for the overhangs
+
+➡️ Use this file: /mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 14 s]

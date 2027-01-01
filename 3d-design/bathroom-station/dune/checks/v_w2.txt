@@ -1,0 +1,7 @@
+    model printing time: 1d 7h 52m 30s; total estimated time: 1d 7h 59m 24s
+    total layer number: 953
+    total filament length [mm] : 231594.67,3407.45
+    total filament volume [cm^3] : 557050.46,8195.87
+    total filament weight [g] : 696.31,10.24
+    filament_notes = 
+w2 {'wall_loops': '2'}  32.0 h, 707 g, model 659 g; tool changes 93 warnings [] Success.

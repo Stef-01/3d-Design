@@ -1,0 +1,15 @@
+$ cad step solve step/strap_3.step --study src/study.json --out /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/fea/fea
+
+solved strap_3 of step/strap_3.step: 36132 tets, 195324 DOF, 0.6141 mm elements; solver calculix 2.23 (C3D10)
+max von Mises 15.8395 MPa (Gauss 14.5113 MPa), yield 45.0 MPa, safety factor 2.8
+check 'bead': 0.449589 mm against a 0.46 mm limit, 0.98× it, close
+max displacement 0.488652 mm at [-43.0, 14.0, 5.0]
+applied [0.0, 0.0, 0.0] N, reactions [0.0, 0.0, 0.0] N
+wrote result.json, result.glb, result.vtu into proof/fea/fea (deformation x9.0 in result.glb and the pictures)
+warning: solver_note: 151917 degrees of freedom: expect a slow solve; a larger mesh.size_mm is usually enough
+warning: solver_note: the automatic finer check used 195324 degrees of freedom, so this study took longer
+warning: solver_note: no pictures were drawn (no X display for OpenGL: OCP's Linux build draws through GLX on an X server, and neither the request (DISPLAY) nor the engine has one: install Xvfb and Mesa's OpenGL (Debian, Ubuntu: sudo apt-get install xvfb libgl1 libgl1-mesa-dri; Fedora: sudo dnf install xorg-x11-server-Xvfb mesa-libGL mesa-dri-drivers), and the engine starts Xvfb itself (run cad stop, then try again); or set DISPLAY); result.glb and the numbers are written
+[fea] solved with calculix 2.23 (C3D10) in 6.5s
+[fea] solved with calculix 2.23 (C3D10) in 9.1s
+
+[exit 0, 25 s]

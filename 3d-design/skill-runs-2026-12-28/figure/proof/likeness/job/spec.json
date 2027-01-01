@@ -1,0 +1,30 @@
+{
+  "views": {
+    "front": {
+      "photo": "/root/work/sr/figure/ref.png",
+      "look": "-y",
+      "up": "+z",
+      "scale": {
+        "ref": "382.8",
+        "ref_mm": 382.8,
+        "ref_tolerance_mm": 0.0,
+        "points": [
+          [
+            50.0,
+            560.0
+          ],
+          [
+            1726.0,
+            560.0
+          ]
+        ],
+        "ref_px": 1676.0,
+        "mm_per_px": 0.22840095465393795
+      },
+      "assumes": "The reference lies in the same plane as what is measured, and the photo is taken square-on from a distance.",
+      "mask": "/root/work/sr/figure/mask.png"
+    }
+  },
+  "dims": {},
+  "unknowns": []
+}

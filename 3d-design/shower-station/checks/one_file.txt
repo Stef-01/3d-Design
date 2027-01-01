@@ -1,0 +1,9 @@
+PASS  One file: 1 print files in the folder
+PASS  Set up for the A2L: 0.20mm Standard @BBL A2L, 2 filaments saved inside
+PASS  Plates named and numbered: 1 Fit test - print first | 2 The ledge
+PASS  Test piece on plate 1: yes
+PASS  Every part on a plate: 25 parts on 2 plates
+PASS  Opens and slices in Bambu Studio: all 2 plates, no warnings, 23 h 45 and 797 g. 1: 6.0 h 197 g, 2: 17.8 h 600 g
+PASS  Fewest plates: 2, and no layout tried does it on fewer
+note: colour changes only on plate 2
+ONE FILE: READY

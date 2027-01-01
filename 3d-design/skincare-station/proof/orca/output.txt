@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py print_files/Skincare_dune_A2L.3mf /mnt/attach/project-files/3d-design/skincare-station/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /mnt/attach/project-files/3d-design/skincare-station/proof/orca/orca.3mf /mnt/attach/project-files/3d-design/skincare-station/proof/orca/orca 0; grep -s error_string /mnt/attach/project-files/3d-design/skincare-station/proof/orca/orca/result.json
+
+plate_1.gcode: ; model printing time: 19h 18m 8s; total estimated time: 19h 25m 3s ; filament used [g] = 459.77, 5.56
+	"error_string": "Success.",
+
+[exit 0, 47 s]

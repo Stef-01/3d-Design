@@ -1,0 +1,53 @@
+{
+ "material": {
+  "name": "PLA along layers",
+  "E_MPa": 3000,
+  "nu": 0.35,
+  "yield_MPa": 45
+ },
+ "fixtures": [
+  {
+   "faces": [
+    "strap_3/f:strap.outer~9cfaf8395cc9;Ge:strap.p"
+   ]
+  }
+ ],
+ "loads": [
+  {
+   "faces": [
+    "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p"
+   ],
+   "type": "force",
+   "vector_N": [
+    -3.65,
+    0,
+    0
+   ]
+  },
+  {
+   "faces": [
+    "strap_3/f:strap.p_fuse1~65004800f5b7;Ge:strap.p"
+   ],
+   "type": "force",
+   "vector_N": [
+    3.65,
+    0,
+    0
+   ]
+  }
+ ],
+ "margin": 2,
+ "mesh": {
+  "size_mm": 0.7
+ },
+ "checks": [
+  {
+   "kind": "displacement",
+   "limit_mm": 0.46,
+   "faces": [
+    "strap_3/f:strap.p_fuse1~cc98b698b3aa;Ge:strap.p"
+   ],
+   "label": "bead"
+  }
+ ]
+}

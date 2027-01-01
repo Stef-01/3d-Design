@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/_tools/match_colour.py ref.png body=700,350,720,370
+
+body: #FCEEDD -> ASA White #FFFAF2 (difference 5.1); PLA Basic Beige #F7E6DE (difference 5.1); ASA Aero White #F5F1DD (difference 5.3)
+
+[exit 0, 0 s]

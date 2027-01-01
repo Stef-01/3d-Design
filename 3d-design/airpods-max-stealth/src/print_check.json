@@ -1,0 +1,133 @@
+{
+ "left": {
+  "file": "AirPodsMax_stealth_cover_left.stl",
+  "size_mm": [
+   88.4,
+   97.4,
+   19.5
+  ],
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 44.19,
+  "layers": 163,
+  "empty_layers": [
+   19.5
+  ],
+  "invalid_layers": [],
+  "thin_feature_layers": 11,
+  "thin_examples": [
+   [
+    17.82,
+    1.22
+   ],
+   [
+    17.94,
+    1.07
+   ],
+   [
+    18.06,
+    2.17
+   ],
+   [
+    18.18,
+    0.9
+   ]
+  ],
+  "support_area_cm2": 76.6,
+  "support_zones_z_mm": [
+   1.0,
+   2.0,
+   8.0,
+   10.0
+  ],
+  "est_filament_g": 14.6,
+  "pocket_0p8mm_below_cupface_mm": [
+   80.7,
+   89.7
+  ],
+  "pocket_target_mm": [
+   83.6,
+   92.6
+  ],
+  "clip_x_extent_at_z5_mm": [
+   1.6,
+   1.6
+  ]
+ },
+ "right": {
+  "file": "AirPodsMax_stealth_cover_right.stl",
+  "size_mm": [
+   88.4,
+   97.4,
+   19.5
+  ],
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 44.19,
+  "layers": 163,
+  "empty_layers": [
+   19.5
+  ],
+  "invalid_layers": [],
+  "thin_feature_layers": 11,
+  "thin_examples": [
+   [
+    17.82,
+    1.22
+   ],
+   [
+    17.94,
+    1.07
+   ],
+   [
+    18.06,
+    2.17
+   ],
+   [
+    18.18,
+    0.9
+   ]
+  ],
+  "support_area_cm2": 76.6,
+  "support_zones_z_mm": [
+   1.0,
+   2.0,
+   8.0,
+   10.0
+  ],
+  "est_filament_g": 14.6,
+  "pocket_0p8mm_below_cupface_mm": [
+   80.7,
+   89.7
+  ],
+  "pocket_target_mm": [
+   83.6,
+   92.6
+  ],
+  "clip_x_extent_at_z5_mm": [
+   1.6,
+   1.6
+  ]
+ },
+ "gauge": {
+  "file": "AirPodsMax_fit_gauge_rings_x3.stl",
+  "size_mm": [
+   89.5,
+   98.5,
+   3.0
+  ],
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 3.33,
+  "layers": 25,
+  "empty_layers": [],
+  "invalid_layers": [],
+  "thin_feature_layers": 0,
+  "thin_examples": [],
+  "support_area_cm2": 0.0,
+  "support_zones_z_mm": [],
+  "est_filament_g": 4.1
+ },
+ "plate_covers_fits_bed": true,
+ "plate_gauge_fits_bed": true
+}

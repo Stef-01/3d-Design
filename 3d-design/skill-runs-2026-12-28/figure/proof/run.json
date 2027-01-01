@@ -1,0 +1,145 @@
+{
+ "name": "Doberman",
+ "route": "figure",
+ "files": {
+  "mat": "PLA",
+  "matl": "pla",
+  "check": "",
+  "ncol": "4",
+  "blend": "dog.blend",
+  "obj": "Dog",
+  "stl": "dog.stl",
+  "ref": "ref.png",
+  "mask": "mask.png",
+  "upright": "dog_up.stl",
+  "ref_mm": "382.8",
+  "ref_points": "50,560,1726,560",
+  "look": "-y",
+  "colours": "body=700,350,720,370",
+  "plate": "plate.3mf",
+  "gn": "gn.json",
+  "glb": "Dog.glb"
+ },
+ "steps": {
+  "match-colour": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/match-colour/output.txt",
+   "at": "2026-12-28 05:35",
+   "inputs": {
+    "ref": "e791e6648645"
+   }
+  },
+  "blender-core": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/blender-core/output.txt",
+   "at": "2026-12-28 05:35",
+   "inputs": {
+    "blend": "3a2ae4877d5c"
+   }
+  },
+  "sculpting": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/sculpting/output.txt",
+   "at": "2026-12-28 05:35",
+   "inputs": {
+    "blend": "3a2ae4877d5c"
+   }
+  },
+  "retopology": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/retopology/output.txt",
+   "at": "2026-12-28 05:35",
+   "inputs": {
+    "blend": "3a2ae4877d5c"
+   }
+  },
+  "likeness": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/likeness/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "mask": "e1328d123cac",
+    "ref": "e791e6648645",
+    "upright": "fe0f2bd6bd70"
+   }
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 05:38",
+   "inputs": {
+    "stl": "520f07ff7600"
+   }
+  },
+  "asset-qa": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/asset-qa/output.txt",
+   "at": "2026-12-28 05:36",
+   "inputs": {
+    "blend": "3a2ae4877d5c"
+   }
+  },
+  "analyze": {
+   "result": "fail",
+   "note": "Score 5/10",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 05:38",
+   "inputs": {
+    "stl": "520f07ff7600"
+   }
+  },
+  "check-design": {
+   "result": "fail",
+   "note": "with no failed line, 1",
+   "proof": "proof/check-design/output.txt",
+   "at": "2026-12-28 05:37",
+   "inputs": {
+    "plate": "8167e4f5a1db"
+   }
+  },
+  "orca": {
+   "result": "fail",
+   "note": "error_string\": \"The selected printer is not compatible with the process preset in the 3mf.",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 05:38",
+   "inputs": {
+    "plate": "8167e4f5a1db"
+   }
+  },
+  "colorize": {
+   "result": "fail",
+   "note": "exit 1",
+   "proof": "proof/colorize/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "glb": "5756ec0441b7"
+   }
+  },
+  "geometry-nodes": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/geometry-nodes/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "blend": "3a2ae4877d5c",
+    "gn": "ea56ecb66634"
+   }
+  },
+  "export": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/export/output.txt",
+   "at": "2026-12-28 05:39",
+   "inputs": {
+    "blend": "3a2ae4877d5c"
+   }
+  }
+ }
+}

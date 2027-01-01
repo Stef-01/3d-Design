@@ -1,0 +1,130 @@
+{
+  "status": "needs_review",
+  "reason": "checks_incomplete",
+  "details": [],
+  "language": "en",
+  "input_path": "/root/work/sr/edit/dog0.stl",
+  "output_path": null,
+  "report_path": "/root/work/sr/edit/proof/auto-repair/repair/report.html",
+  "json_path": "/root/work/sr/edit/proof/auto-repair/repair/report.json",
+  "mode": "repair",
+  "profile": "solid",
+  "acceptance": {},
+  "scope": "geometry_only",
+  "operations": [
+    "clean",
+    "orient"
+  ],
+  "guard": {
+    "status": "accepted",
+    "reasons": [],
+    "shape_method": "corresponding_vertices",
+    "exact_indexed_surface": true
+  },
+  "export_verified": false,
+  "before": {
+    "input_path": "/root/work/sr/edit/dog0.stl",
+    "status": "needs_review",
+    "fingerprint": "c6e5a762788b81aef7230973cbb319bb91e8b831769cb1370cd6273ab894abd7",
+    "checks": {
+      "topology": {
+        "status": "pass",
+        "coverage": "combinatorial_float",
+        "details": "Degenerate/duplicate faces, manifold incidence, orientability and consistent winding checked."
+      },
+      "self_intersections": {
+        "status": "unknown",
+        "coverage": "limited",
+        "details": "Includes triangles sharing vertex indices; normal shared geometry is excluded after clipping."
+      },
+      "closed": {
+        "status": "pass",
+        "boundary_edges": 0,
+        "coverage": "combinatorial"
+      }
+    },
+    "failed_checks": [],
+    "unknown_checks": [
+      "self_intersections"
+    ],
+    "review_reasons": [
+      "closed components face inward",
+      "self-intersection check is unavailable or has limited coverage"
+    ],
+    "topology": {
+      "num_vertices": 67214,
+      "num_faces": 134424,
+      "num_components": 1,
+      "is_closed": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "inward_components": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "winding_consistent": true,
+      "genus": 0,
+      "euler_characteristic": 2,
+      "unused_vertices": 0,
+      "duplicate_vertices": 0
+    },
+    "coverage": {
+      "intersection_search": "limited",
+      "surface_distance": "not_requested",
+      "thickness": "not_requested"
+    },
+    "next_step": "Inspect the review reasons and any incomplete checks before delivery."
+  },
+  "after": {
+    "input_path": "/root/work/sr/edit/dog0.stl",
+    "status": "needs_review",
+    "fingerprint": "f6ae7be2f3ec9c0e354e1c3aee0b97a5a8b1b6dc24420b47a9c0c17fc5cac932",
+    "checks": {
+      "topology": {
+        "status": "pass",
+        "coverage": "combinatorial_float",
+        "details": "Degenerate/duplicate faces, manifold incidence, orientability and consistent winding checked."
+      },
+      "self_intersections": {
+        "status": "unknown",
+        "coverage": "limited",
+        "details": "Includes triangles sharing vertex indices; normal shared geometry is excluded after clipping."
+      },
+      "closed": {
+        "status": "pass",
+        "boundary_edges": 0,
+        "coverage": "combinatorial"
+      }
+    },
+    "failed_checks": [],
+    "unknown_checks": [
+      "self_intersections"
+    ],
+    "review_reasons": [
+      "self-intersection check is unavailable or has limited coverage"
+    ],
+    "topology": {
+      "num_vertices": 67214,
+      "num_faces": 134424,
+      "num_components": 1,
+      "is_closed": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "inward_components": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "winding_consistent": true,
+      "genus": 0,
+      "euler_characteristic": 2,
+      "unused_vertices": 0,
+      "duplicate_vertices": 0
+    },
+    "coverage": {
+      "intersection_search": "limited",
+      "surface_distance": "not_requested",
+      "thickness": "not_requested"
+    },
+    "next_step": "Inspect the review reasons and any incomplete checks before delivery."
+  }
+}

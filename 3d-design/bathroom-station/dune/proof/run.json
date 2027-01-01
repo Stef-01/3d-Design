@@ -1,0 +1,128 @@
+{
+ "name": "Bathroom pair, dune",
+ "route": "holder",
+ "files": {
+  "mat": "PLA",
+  "matl": "petg",
+  "check": "",
+  "why": "",
+  "ncol": "4",
+  "stl": "stl/teeth_body.stl",
+  "src": "src/dune.py",
+  "plate": "print_file/Bathroom_station_A2L.3mf",
+  "step": "stl/teeth_body.stl"
+ },
+ "steps": {
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "stl": "1d2ea90b6b37"
+   }
+  },
+  "analyze": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/analyze/output.txt",
+   "at": "2026-12-28 13:17",
+   "inputs": {
+    "stl": "1d2ea90b6b37"
+   }
+  },
+  "orca": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 13:20",
+   "inputs": {
+    "plate": "f6d0b760d0b2"
+   }
+  },
+  "brief": {
+   "result": "pass",
+   "note": "Claude: all seven written in ../README.md",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "find": {
+   "result": "pass",
+   "note": "Claude: squeezers searched and read on the web, see ../RESEARCH.md",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "picture": {
+   "result": "pass",
+   "note": "Claude: Stefan said yes to the dune shape on Dec 28",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "trace": {
+   "result": "skipped",
+   "note": "nothing was traced, sizes come from measured numbers",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "cad": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP or p3d file to read; checks/ answers the fit question",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "b123d-modeling": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP or p3d file to read; checks/ answers the fit question",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "p3d": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP or p3d file to read; checks/ answers the fit question",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "interference": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP or p3d file to read; checks/ answers the fit question",
+   "proof": "",
+   "at": "2026-12-28 13:05"
+  },
+  "fit": {
+   "result": "pass",
+   "note": "Claude: tests.py slides every part and thing in and out, all pass",
+   "proof": "/mnt/project-files/3d-design/bathroom-station/dune/checks/t_b.txt",
+   "at": "2026-12-28 13:17"
+  },
+  "look": {
+   "result": "pass",
+   "note": "Claude: no labels, ribs run to the foot, calm, read straight on",
+   "proof": "/mnt/project-files/3d-design/bathroom-station/dune/pictures/2_straight_on.png",
+   "at": "2026-12-28 13:17"
+  },
+  "check-design": {
+   "result": "pass",
+   "note": "Claude: check_design.py on plate 2, 7 pass and 0 fail; plate 1 is byte for byte the same parts that passed 7 of 7",
+   "proof": "/mnt/project-files/3d-design/bathroom-station/dune/checks/cd2.txt",
+   "at": "2026-12-28 13:17"
+  },
+  "one-file": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/one-file/output.txt",
+   "at": "2026-12-28 13:19",
+   "inputs": {
+    "plate": "f6d0b760d0b2"
+   }
+  },
+  "dfm": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/dfm/output.txt",
+   "at": "2026-12-28 13:20",
+   "inputs": {
+    "step": "1d2ea90b6b37"
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+$ python /mnt/project-files/skills/3d-design/_tools/match_colour.py ref.png custard=450,270,500,300 lilac=40,360,90,380 plum=28,34,34,40 purple=536,492,542,498
+
+custard: #FFF0B5 -> TPU 75A (2.85mm) Dark Ivory #f1e6b2 (difference 2.9); PVA Clear #F0F1A8 (difference 5.5); PLA Translucent Mellow Yellow #F5DBAB (difference 6.3)
+lilac: #D5BCFE -> PETG Translucent Translucent Purple #D6ABFF (difference 5.1); TPU 90A Grape Jelly #D6ABFF (difference 5.1); PLA Translucent Lavender #B8ACD6 (difference 7.8)
+plum: #2A193E -> PLA Basic Indigo Purple #482960 (difference 8.2); PETG-CF Violet Purple #583061 (difference 11.0); ABS Navy Blue #0C2340 (difference 12.6)
+purple: #7238B1 -> ABS Lavender #7248BD (difference 4.3); PLA Translucent Purple #8344B0 (difference 4.6); PLA Basic Purple #5E43B7 (difference 4.9)
+
+[exit 0, 0 s]

@@ -1,0 +1,11 @@
+7_cloak_upper.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 163 x 124 x 132 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 1 part, 215,084 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: 5.8 cm2 of steep overhang, sliced with supports
+PASS    4. Strong at its weak point: 10 N along z: weakest 7 mm in, 0.1 MPa, 99.0x margin
+PASS    5. Stays up on the moving bed: 132 mm tall on a 111 mm base with its supports, bed slows to 3.9 m/s2 up there, 149 g
+PASS    6. Colour, time and waste: 5 h 59 min, 149 g, 662 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PLA Basic @BBL A2L 0.4 nozzle
+(135 s, report in ck/7_cloak_upper)

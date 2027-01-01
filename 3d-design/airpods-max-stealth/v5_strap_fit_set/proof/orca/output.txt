@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/_tools/orca_file.py AirPods_strap_fit_set_A2L.3mf /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca.3mf && bash /mnt/project-files/skills/3d-design/_tools/orca_slice.sh /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca.3mf /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca 0; grep -s error_string /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca/result.json
+
+plate_1.gcode: ; model printing time: 14m 40s; total estimated time: 21m 34s ; filament used [g] = 5.62
+	"error_string": "Success.",
+
+[exit 0, 2 s]

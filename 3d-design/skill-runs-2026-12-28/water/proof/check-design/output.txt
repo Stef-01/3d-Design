@@ -1,0 +1,6 @@
+$ python /mnt/project-files/skills/3d-design/check_all.py /root/work/sr/water/proof/check-design/plates plate.3mf -- --material PETG
+
+plate.3mf: 7 pass, 0 fail, 2 not run
+1 plates checked: 1 with no failed line, 0 with at least one. 7.9 h and 305 g in all.
+
+[exit 0, 38 s]

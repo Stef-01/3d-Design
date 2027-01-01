@@ -1,0 +1,32 @@
+$ python /mnt/project-files/skills/3d-design/parametric-3d-printing__flowful-ai/run_cadquery_model.py src/strap_cq.py --preview --strict --bed 330x320x325
+
+{
+  "success": true,
+  "script": "src/strap_cq.py",
+  "stls": [
+    "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/src/strap_cq.stl"
+  ],
+  "stl": "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/src/strap_cq.stl",
+  "previews": [
+    "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/src/strap_cq_preview.png"
+  ],
+  "preview": "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/src/strap_cq_preview.png",
+  "threemfs": [],
+  "threemf": null,
+  "steps": [],
+  "step": null,
+  "watertight": true,
+  "bboxes": [
+    [
+      86.5,
+      15.4,
+      10.0
+    ]
+  ],
+  "fits_bed": true,
+  "stdout": "",
+  "stderr": "",
+  "returncode": 0
+}
+
+[exit 0, 4 s]

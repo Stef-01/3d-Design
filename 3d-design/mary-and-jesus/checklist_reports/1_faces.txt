@@ -1,0 +1,11 @@
+1_faces.3mf: 5 pass, 2 fail, 2 not run
+PASS    1. Fits the A2L: 113 x 50 x 51 mm on 330 x 320 x 325, with room for the purge tower
+PASS    2. Closed mesh: 8 parts, 276,816 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: 7.3 cm2 of steep overhang, sliced with supports
+FAIL    4. Strong at its weak point: 3 N along z: weakest 3 mm in, 40.7 MPa, 0.3x margin, needs 2x
+PASS    5. Stays up on the moving bed: 51 mm tall on a 35 mm base with its supports, bed slows to 6.4 m/s2 up there, 88 g
+FAIL    6. Colour, time and waste: 6 h 22 min, 88 g, 320 layers, 4 colours, 138 changes on 113 layers, 55.3 g wasted on colour changes. One colour: 2 h 44 min, 33 g. waste is over half the weight of the part: print several at once or cut the colour layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.16mm High Quality @BBL A2L, Bambu PLA Matte @BBL A2L 0.4 nozzle, Bambu PLA Basic @BBL A2L 0.4 nozzle
+(80 s, report in ck/1_faces)

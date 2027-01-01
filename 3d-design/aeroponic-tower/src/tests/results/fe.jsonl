@@ -1,0 +1,17 @@
+{"case": "hubarm_leafy", "edge_mm": 5.0, "tets": 6567, "defl_mm": 0.68, "vm_999": 4.2, "vm_99": 3.1, "layerpull_999": 1.3, "layerpull_99": 0.4, "force_N": 89, "s": 9}
+{"case": "hubarm_leafy", "edge_mm": 3.5, "tets": 14835, "defl_mm": 0.69, "vm_999": 4.1, "vm_99": 3.1, "layerpull_999": 1.2, "layerpull_99": 0.4, "force_N": 89, "s": 15}
+{"case": "hubarm_heavy", "edge_mm": 4.0, "tets": 10687, "defl_mm": 1.37, "vm_999": 8.3, "vm_99": 6.3, "layerpull_999": 2.3, "layerpull_99": 0.7, "force_N": 176, "s": 12}
+{"case": "lid_leafy", "edge_mm": 9.0, "tets": 31616, "defl_mm": 0.36, "vm_999": 2.7, "vm_99": 1.3, "layerpull_999": 0.6, "layerpull_99": 0.2, "s": 58}
+{"case": "lid_leafy", "edge_mm": 6.5, "tets": 39980, "defl_mm": 0.36, "vm_999": 2.6, "vm_99": 1.2, "layerpull_999": 0.6, "layerpull_99": 0.2, "s": 89}
+{"case": "lid_heavy", "edge_mm": 8.0, "tets": 33488, "defl_mm": 0.8, "vm_999": 5.9, "vm_99": 2.7, "layerpull_999": 1.4, "layerpull_99": 0.5, "s": 78}
+{"case": "zip_pot", "edge_mm": 5.0, "tets": 21114, "defl_mm": 0.74, "vm_999": 5.7, "vm_99": 4.2, "layerpull_999": 5.7, "layerpull_99": 3.4, "s": 141}
+{"case": "our_cup", "edge_mm": 4.0, "tets": 12522, "defl_mm": 0.03, "vm_999": 1.0, "vm_99": 0.7, "layerpull_999": 0.9, "layerpull_99": 0.5, "s": 45}
+{"case": "zip_pot", "edge_mm": 3.5, "tets": 25266, "defl_mm": 0.75, "vm_999": 6.2, "vm_99": 4.3, "layerpull_999": 5.8, "layerpull_99": 3.5, "s": 157}
+{"case": "our_cup", "edge_mm": 3.0, "tets": 15336, "defl_mm": 0.03, "vm_999": 1.0, "vm_99": 0.7, "layerpull_999": 0.8, "layerpull_99": 0.5, "s": 43}
+{"case": "our_port", "edge_mm": 9.0, "tets": 67273, "defl_mm": 0.1, "vm_999": 0.5, "vm_99": 0.3, "layerpull_999": 0.3, "layerpull_99": 0.1, "s": 452}
+{"case": "cover_hand", "edge_mm": 5.0, "tets": 8410, "defl_mm": 3.42, "vm_999": 7.3, "vm_99": 4.6, "layerpull_999": 0.5, "layerpull_99": 0.2, "s": 14}
+{"case": "cover_hand", "edge_mm": 3.5, "tets": 17355, "defl_mm": 3.48, "vm_999": 7.3, "vm_99": 4.7, "layerpull_999": 0.4, "layerpull_99": 0.2, "s": 33}
+{"case": "pocket", "edge_mm": 2.2, "tets": 26958, "defl_mm": 1.04, "vm_999": 5.6, "vm_99": 3.2, "layerpull_999": 2.5, "layerpull_99": 1.6, "s": 247}
+{"case": "pocket_push", "edge_mm": 2.2, "tets": 27425, "defl_mm": 2.56, "vm_999": 13.5, "vm_99": 7.9, "layerpull_999": 6.6, "layerpull_99": 4.0, "s": 91}
+{"case": "pipe_leafy", "edge_mm": 4.0, "vm_999": 8.9, "vm_99": 5.2}
+{"case": "pipe_heavy", "edge_mm": 4.0, "vm_999": 17.3, "vm_99": 10.1}

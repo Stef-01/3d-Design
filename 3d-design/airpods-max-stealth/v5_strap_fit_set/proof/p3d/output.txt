@@ -1,0 +1,16 @@
+$ p3d build src/strap_p3d.py --printer 330x320x325 --out /mnt/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/p3d/p3d
+
+== strap on custom 330x320x325 (330.0, 320.0, 325.0): OK
+
+[result] 86.0 x 15.4 x 10.0 mm, 1.6 cm3, ~2.0 g PLA if solid
+  wall_min_mm=1.2, wall_min_at=[-41.8, 2.94, 2.96], wall_p5_mm=1.2, overhang_area_mm2=0.0, bed_contact_mm2=159.1
+  info  thin_spot: Thinnest spot is 1.20 mm at (-41.8, 2.9, 3.0), under 1.2 mm (3 perimeters). Prints, but is weak; often a sliver left between a cutout and an edge. Check whether it is intended.
+
+Files:
+  /mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/p3d/p3d/strap.stl
+  /mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/p3d/p3d/strap.3mf
+  /mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/p3d/p3d/strap.step
+  /mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/p3d/p3d/preview.png
+  /mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/proof/p3d/p3d/report.json
+
+[exit 0, 3 s]

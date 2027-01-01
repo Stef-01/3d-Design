@@ -1,0 +1,21 @@
+$ python /mnt/project-files/skills/3d-design/3d-printing-bambu__TrillyD13/scripts/smart_scale.py strap.stl /root/work/sr/edit/proof/smart-scale/scaled.3mf --scale 0.8 --mode project
+
+{
+  "scale": 0.8,
+  "mode": "project",
+  "protected_features": 0,
+  "dims_before_mm": [
+    86.0,
+    15.4,
+    10.0
+  ],
+  "dims_after_mm": [
+    68.8,
+    12.32,
+    8.0
+  ],
+  "watertight": true,
+  "output": "/root/work/sr/edit/proof/smart-scale/scaled.3mf"
+}
+
+[exit 0, 1 s]

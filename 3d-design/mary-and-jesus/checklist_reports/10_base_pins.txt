@@ -1,0 +1,11 @@
+10_base_pins.3mf: 6 pass, 1 fail, 2 not run
+PASS    1. Fits the A2L: 232 x 238 x 35 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 10 parts, 282,760 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: 0.0 cm2 of steep overhang, sliced with supports
+FAIL    4. Strong at its weak point: 10 N along z: weakest 3 mm in, 117.4 MPa, 0.1x margin, needs 2x
+PASS    5. Stays up on the moving bed: 21 mm tall on a 6 mm base with its supports, bed slows to 7.3 m/s2 up there, 174 g
+PASS    6. Colour, time and waste: 3 h 53 min, 174 g, 176 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PLA Matte @BBL A2L 0.4 nozzle
+(28 s, report in ck/10_base_pins)

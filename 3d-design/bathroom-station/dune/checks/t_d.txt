@@ -1,0 +1,29 @@
+PASS teeth: "Brushes" is centred on its item, -0.00 mm off, 3.4 mm from its nearest to its farthest letter face
+PASS teeth: "Floss" is centred on its item, +0.00 mm off, 3.5 mm from its nearest to its farthest letter face
+PASS teeth: "Toothpaste" is centred on its item, +0.00 mm off, 4.6 mm from its nearest to its farthest letter face
+PASS teeth: "Mouthwash" is centred on its item, +0.00 mm off, 8.0 mm from its nearest to its farthest letter face
+PASS teeth: row at z 9.0: gaps between names [34.3, 19.8, 20.1] mm, to the ends 26.0 and 19.5 mm; letters 7.0 mm high, all at one height
+PASS shave: "Hand soap" is centred on its item, +0.00 mm off, 7.8 mm from its nearest to its farthest letter face
+PASS shave: "Shaving cream" is centred on its item, +0.00 mm off, 4.2 mm from its nearest to its farthest letter face
+PASS shave: "Clippers" is centred on its item, +0.00 mm off, 3.8 mm from its nearest to its farthest letter face
+PASS shave: "Razor" is centred on its item, +0.00 mm off, 3.0 mm from its nearest to its farthest letter face
+PASS shave: "Comb" is centred on its item, +0.00 mm off, 3.0 mm from its nearest to its farthest letter face
+PASS shave: "Straight razor" is centred on its item, +0.00 mm off, 3.3 mm from its nearest to its farthest letter face
+PASS shave: row at z 9.0: gaps between names [24.1, 39.0, 51.1] mm, to the ends 23.0 and 39.3 mm; letters 7.0 mm high, all at one height
+PASS shave: row at z 60.0: gaps between names [8.3] mm, to the ends 150.5 and 85.8 mm; letters 7.0 mm high, all at one height
+PASS comb 2.5 mm thick: leaf bends 0.3 mm, holds with 0.09 N, about 0.05 N extra to pull out, strain 0.03% (PETG yields near 4%), 3.7 mm left behind it
+PASS comb 3 mm thick: leaf bends 0.8 mm, holds with 0.24 N, about 0.15 N extra to pull out, strain 0.09% (PETG yields near 4%), 3.2 mm left behind it
+PASS comb 4 mm thick: leaf bends 1.8 mm, holds with 0.54 N, about 0.33 N extra to pull out, strain 0.21% (PETG yields near 4%), 2.2 mm left behind it
+PASS comb 5.25 mm thick: leaf bends 3.0 mm, holds with 0.92 N, about 0.55 N extra to pull out, strain 0.35% (PETG yields near 4%), 0.9 mm left behind it
+PASS comb 5.5 mm thick: leaf bends 3.3 mm, holds with 1.00 N, about 0.60 N extra to pull out, strain 0.38% (PETG yields near 4%), 0.7 mm left behind it
+      teeth: faces hanging more than 50 degrees past upright 2.1 cm2 [[35.0, -59.0, 6.0], [101.0, -54.0, 11.0], [217.0, 37.0, 120.0]]
+      teeth: faces hanging more than 60 degrees past upright 1.2 cm2 [[35.0, -59.0, 6.0], [116.0, -55.0, 11.0], [217.0, 37.0, 120.0]]
+      teeth: faces hanging more than 75 degrees past upright 0.6 cm2 [[39.0, -59.0, 6.0], [136.0, -56.0, 11.0], [217.0, 34.0, 120.0]]
+      teeth: flat roofs of the sand rooms 154 cm2
+PASS teeth: body is one closed piece
+      shave: faces hanging more than 50 degrees past upright 1.9 cm2 [[34.0, -59.0, 6.0], [168.0, -54.0, 11.0], [263.0, 34.0, 155.0]]
+      shave: faces hanging more than 60 degrees past upright 1.0 cm2 [[34.0, -59.0, 6.0], [175.0, -54.0, 11.0], [264.0, 31.0, 155.0]]
+      shave: faces hanging more than 75 degrees past upright 0.7 cm2 [[34.0, -59.0, 6.0], [161.0, -54.0, 11.0], [263.0, 2.0, 64.0]]
+      shave: flat roofs of the sand rooms 186 cm2
+PASS shave: body is one closed piece
+ALL PASS

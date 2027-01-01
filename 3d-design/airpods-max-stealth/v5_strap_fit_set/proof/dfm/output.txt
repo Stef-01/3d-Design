@@ -1,0 +1,6 @@
+$ cad $([[ step/strap_3.step == *.stl ]] && echo stl || echo step) dfm step/strap_3.step --process printing --material pla --technology fdm --build-volume 330x320x325 --layer-height 0.2 --nozzle 0.4
+
+info: rules_general at rules: the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits Hint: for a named shop, compare the measurements with its own published limits
+OK step/strap_3.step: printing fdm: 1603.05 mm3, 1 body(ies); overhangs under 45 deg 0 mm2; walls min 1.2, p05 1.2, median 1.4 mm; support ~0 mm3
+
+[exit 0, 0 s]

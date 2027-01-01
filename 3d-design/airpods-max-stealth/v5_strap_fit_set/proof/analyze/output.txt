@@ -1,0 +1,20 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/analyze.py stl/strap_3.stl --printer A2L --material PLA
+
+🔍 strap_3.stl: A2L, PLA
+Size 86.5 x 15.4 x 10 mm · 1.6 cm3 · 316 triangles · 1 body
+Score 10/10
+
+✅ Mesh: Watertight, with consistent outward-facing normals.
+✅ Build volume: Fits the A2L (320 x 310 x 325 mm usable, a safety margin inside the printer's spec).
+✅ Floating parts: One body, resting on the plate.
+✅ Overhangs: No surface overhangs more than 45 deg from vertical.
+✅ Wall thickness: No wall thinner than 0.9 mm found at 2000 points (95 % of the surface is at least 1.2 mm).
+✅ Bed contact: 160 mm2 lies flat on the plate (12 % of the footprint).
+✅ Material: PLA suits the A2L.
+
+Settings: layer height 0.20 mm · infill 15-30 % (depends on what the part is for) · walls >= 3 · top layers >= 5 · nozzle temp 190-240 C · bed temp 55 C · supports likely not needed
+
+➡️ Use this file: stl/strap_3.stl
+Units: assumed millimetres (the file does not say).
+
+[exit 0, 1 s]

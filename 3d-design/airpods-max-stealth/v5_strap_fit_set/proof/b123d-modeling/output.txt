@@ -1,0 +1,174 @@
+$ python /mnt/project-files/skills/3d-design/_tools/b123d.py check step/strap_3.step 330x320x325
+
+== import_cad_file
+{
+  "volume": 1603.053,
+  "solids": 1,
+  "faces": 24,
+  "edges": 66,
+  "vertices": 44,
+  "bbox": {
+    "xsize": 86.5,
+    "ysize": 15.4,
+    "zsize": 10.0
+  },
+  "imported": "part",
+  "format": "step",
+  "path": "/mnt/attach/project-files/3d-design/airpods-max-stealth/v5_strap_fit_set/step/strap_3.step",
+  "execute_name": "part",
+  "execute_example": "part"
+}
+== validate
+Validity gate: PASS
+{
+  "passes_gate": true,
+  "n_solids": 1,
+  "volume": 1603.053,
+  "overlap_check": "exact",
+  "overlapping_pairs": 0,
+  "pairwise_overlap_volume": 0.0,
+  "watertight_manifold": true,
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "mesh_nonmanifold_edges": 0,
+  "mesh_nonmanifold_vertices": 0,
+  "mesh_open_edges": 0,
+  "mesh_vertex_deflection_defects": 0,
+  "untriangulated_faces": 0,
+  "refined_untriangulated_faces": 0,
+  "refined_untriangulated_faces_verified": true,
+  "mesh_check": "exact",
+  "brep_valid": true,
+  "warnings": [],
+  "reasons": []
+}
+== measure
+{
+  "volume": 1603.053,
+  "area": 2614.5352,
+  "topology": {
+    "faces": 24,
+    "edges": 66,
+    "vertices": 44,
+    "solids": 1,
+    "through_openings": 0,
+    "voids": 0
+  },
+  "bbox": {
+    "xmin": -43.0,
+    "xmax": 43.5,
+    "ymin": -1.4,
+    "ymax": 14.0,
+    "zmin": 0.0,
+    "zmax": 10.0,
+    "xsize": 86.5,
+    "ysize": 15.4,
+    "zsize": 10.0,
+    "center": {
+      "x": 0.25,
+      "y": 6.3,
+      "z": 5.0
+    }
+  },
+  "center_of_mass": {
+    "x": 0.3176,
+    "y": 1.189,
+    "z": 5.0
+  },
+  "inertia": {
+    "Ixx": 37447.7202,
+    "Iyy": 1465157.9944,
+    "Izz": 1475888.165,
+    "Ixy": -2449.1835,
+    "Ixz": 0.0,
+    "Iyz": -0.0
+  },
+  "inertia_units": "mm\u2075 (volume inertia; pass density/material)",
+  "face_inventory": [
+    {
+      "type": "Cylinder",
+      "area": 25.2603,
+      "diameter": 1.8,
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "count": 2
+    },
+    {
+      "type": "Cylinder",
+      "area": 15.708,
+      "diameter": 1.0,
+      "axis": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "count": 3
+    },
+    {
+      "type": "Plane",
+      "area": 836.0
+    },
+    {
+      "type": "Plane",
+      "area": 796.0
+    },
+    {
+      "type": "Plane",
+      "area": 160.3053,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 130.0
+    },
+    {
+      "type": "Plane",
+      "area": 85.1259,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 55.0
+    },
+    {
+      "type": "Plane",
+      "area": 36.0555,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 26.8328,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 25.0
+    },
+    {
+      "type": "Plane",
+      "area": 12.0,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 10.0,
+      "count": 2
+    },
+    {
+      "type": "Plane",
+      "area": 7.1259,
+      "count": 2
+    }
+  ]
+}
+== analyze_printability
+0 findings — part looks printable
+
+{"findings": []}
+== find_holes
+{"count": 0, "holes": []}
+
+[exit 0, 3 s]

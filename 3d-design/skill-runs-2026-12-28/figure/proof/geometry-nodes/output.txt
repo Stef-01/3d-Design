@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/blender-skills__EL4CTEO/blender-core/scripts/run_in_blender.py --blend dog.blend --tool gn_builder -- --spec gn.json --apply Dog --save /root/work/sr/figure/proof/geometry-nodes/pattern.blend
+
+{"ok":true,"tree":"GN_VoxelShell","nodes":4,"links":4,"evaluated":{"verts":1552,"faces":1528},"modifier":"GN_VoxelShell","saved":"/root/work/sr/figure/proof/geometry-nodes/pattern.blend"}
+
+[exit 0, 2 s]

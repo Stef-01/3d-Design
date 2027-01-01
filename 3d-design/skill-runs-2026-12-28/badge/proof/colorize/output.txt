@@ -1,0 +1,12 @@
+$ python /mnt/project-files/skills/3d-design/bambu-studio-ai__heyixuan2/scripts/colorize bone.glb --max-colors 4 -o /root/work/sr/badge/proof/colorize/painted.3mf
+
+🎨 bone.glb: 2 filaments, 42593.3 x 4200 x 81996.6 mm, 33,916 triangles
+  1. #E27662   74.5 %  ≈ PLA Matte Scarlet Red #DE4343 (ΔE 11.2)
+  2. #FFFFFF   25.6 %  ≈ PLA Basic Jade White #FFFFFF (ΔE 0.0)
+Suggestions use CIEDE2000: under ~3 looks the same, over ~10 is visibly different.
+⚠️ the model is 81996.6 mm across, which looks like a unit mismatch; pass --height to set its printed height
+Open it in Bambu Studio: the 2 filaments are already listed; map them to your AMS slots there.
+Preview: /root/work/sr/badge/proof/colorize/painted_preview.png
+➡️ Use this file: /root/work/sr/badge/proof/colorize/painted.3mf
+
+[exit 0, 2 s]

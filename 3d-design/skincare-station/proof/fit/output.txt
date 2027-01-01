@@ -1,0 +1,5 @@
+$ python /mnt/project-files/skills/3d-design/_tools/fit_check.py stl/body.stl stl/fit_check_sleeve_resting_003mm_up.stl 0,0,1
+
+PASS gap when home 0.03 mm; slides clear all the way (under 0.1 mm will need sanding)
+
+[exit 0, 2 s]

@@ -1,0 +1,323 @@
+# What was left out
+
+Files that exist in the working folder but not in this repository, as of 1 January 2027. Nothing was deleted there.
+
+## Private phone number on the back of the paw tag
+17 files, 17.7 MB
+
+- `3d-design/biscoff-sign-and-tags/print_files/0_test_piece.3mf`
+- `3d-design/biscoff-sign-and-tags/print_files/1_full_plate.3mf`
+- `3d-design/biscoff-sign-and-tags/print_files/3_paw_tag_only.3mf`
+- `3d-design/biscoff-sign-and-tags/renders/paw_tag_both_sides.png`
+- `3d-design/biscoff-sign-and-tags/renders/plate.png`
+- `3d-design/biscoff-sign-and-tags/renders/side_by_side_with_your_pictures.png`
+- `3d-design/biscoff-sign-and-tags/stl/hang_paw_2.stl`
+- `3d-design/biscoff-sign-and-tags/stl/hang_paw_3.stl`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/alternative_one_piece/3_one_piece_sign_plate.3mf`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/print_files/0_test_piece.3mf`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/print_files/1_full_plate.3mf`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/print_files/2_tags_only.3mf`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/renders/paw_tag_both_sides.png`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/renders/plate.png`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/stl/hang_paw_1.stl`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/stl/hang_paw_2.stl`
+- `3d-design/biscoff-sign-and-tags/v1_black_cream_brown/stl/hang_paw_3.stl`
+
+## Doberman models: maker and licence of the uploaded file not known
+80 files, 639.5 MB
+
+- `3d-design/doberman/Doberman_hanger_fullsize_part1_front.stl`
+- `3d-design/doberman/Doberman_hanger_fullsize_part2_rear.stl`
+- `3d-design/doberman/Doberman_hanger_fullsize_pins_x2.stl`
+- `3d-design/doberman/Doberman_hanger_fullsize_plate1_front.3mf`
+- `3d-design/doberman/Doberman_hanger_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/Doberman_hanger_onepiece_74pct.3mf`
+- `3d-design/doberman/Doberman_hanger_onepiece_74pct.stl`
+- `3d-design/doberman/Doberman_original.stl`
+- `3d-design/doberman/Doberman_refined_fullsize_unsplit.stl`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_lettering-only.3mf`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_lettering-only_black.stl`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_lettering-only_tan.stl`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_multicolour.3mf`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_multicolour_black.stl`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_multicolour_tan.stl`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_onecolour.3mf`
+- `3d-design/doberman/a2l_combo/Doberman_Biscoff_A2L_92pct_onecolour.stl`
+- `3d-design/doberman/a2l_combo/PrusaSlicer_project_full_markings.3mf`
+- `3d-design/doberman/a2l_combo/PrusaSlicer_project_lettering_only.3mf`
+- `3d-design/doberman/a2l_combo/test_hook_92pct.stl`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_fullsize_part1_front.stl`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_fullsize_part2_rear.stl`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_fullsize_pins_x2.stl`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_fullsize_unsplit.stl`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_onepiece_73pct.3mf`
+- `3d-design/doberman/v2_floppy_ears_long_tail/Doberman_floppy_onepiece_73pct.stl`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_fullsize_part1_front.stl`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_fullsize_part2_rear.stl`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_fullsize_pins_x2.stl`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_fullsize_unsplit.stl`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_onepiece_78pct.3mf`
+- `3d-design/doberman/v2_reference_match/Doberman_ref_onepiece_78pct.stl`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_fullsize_part1_front.stl`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_fullsize_part2_rear.stl`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_fullsize_pins_x2.stl`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_fullsize_unsplit.stl`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_onepiece_74pct.3mf`
+- `3d-design/doberman/v3_final_floppy_biscoff/Doberman_Biscoff_onepiece_74pct.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_fullsize_part1_front.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_fullsize_part2_rear.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_fullsize_pins_x2.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_fullsize_unsplit.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_onepiece_74pct.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/Doberman_Biscoff_Playfair_onepiece_74pct.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_fullsize_part1_front.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_fullsize_part2_rear.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_fullsize_pins_x2.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_fullsize_unsplit.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_onepiece_74pct.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_cormorant/Doberman_Biscoff_Cormorant_onepiece_74pct.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_fullsize_part1_front.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_fullsize_part2_rear.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_fullsize_pins_x2.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_fullsize_unsplit.stl`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_onepiece_74pct.3mf`
+- `3d-design/doberman/v4_final_biscoff_italic/alt_greatvibes/Doberman_Biscoff_GreatVibes_onepiece_74pct.stl`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_fullsize_part1_front.stl`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_fullsize_part2_rear.stl`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_fullsize_pins_x2.stl`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_fullsize_plate1_front.3mf`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_fullsize_plate2_rear_and_pins.3mf`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_fullsize_unsplit.stl`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_onepiece_71pct.3mf`
+- `3d-design/doberman/v5_sleek_tested/Doberman_Biscoff_v5_onepiece_71pct.stl`
+- `3d-design/doberman/v5_sleek_tested/test_hook_71pct.3mf`
+- `3d-design/doberman/v5_sleek_tested/test_hook_71pct.stl`
+- `3d-design/doberman/v5_sleek_tested/test_lettering_71pct.3mf`
+- `3d-design/doberman/v5_sleek_tested/test_lettering_71pct.stl`
+
+## Other people's pictures, or website screenshots with them in
+17 files, 8.7 MB
+
+- `3d-design/adhdme-patch/earlier_versions/v5_old_logo_dec23/src/live_site_header_2026-12-23.png`
+- `3d-design/adhdme-patch/v6_brand/promo_pack/ref.png`
+- `3d-design/adhdme-patch/v6_brand/src/live_site_2026-12-28.jpg`
+- `3d-design/doberman/src/v2/relief_map.png`
+- `3d-design/doberman/v2_compare_side_vs_reference.png`
+- `3d-design/flow-style/reference/above.jpg`
+- `3d-design/flow-style/reference/back.jpg`
+- `3d-design/flow-style/reference/detail.jpg`
+- `3d-design/flow-style/reference/front.jpg`
+- `3d-design/flow-style/reference/in_use.jpg`
+- `3d-design/flow-style/reference/plate.png`
+- `3d-design/mary-and-jesus/pictures/round2/round2_beside_your_picture.png`
+- `3d-design/mary-and-jesus/reference/mother-mary-and-baby-jesus-pixmagic-1.png`
+- `3d-design/sculptural-tower/renders/1_side_by_side.png`
+- `3d-design/skill-runs-2026-12-28/badge/proof/kromacut/reduced.png`
+- `3d-design/skill-runs-2026-12-28/doberman_against_your_picture.png`
+- `3d-design/skill-runs-2026-12-28/figure/proof/likeness/job/likeness/front.png`
+
+## Shopping list naming local shops
+1 file, 0.0 MB
+
+- `3d-design/sculptural-tower/SHOPPING_LIST.md`
+
+## Skill with no stated licence (get it from https://github.com/swh/openscad-skill)
+11 files, 0.1 MB
+
+- `skills/3d-design/openscad-bosl2__swh/SKILL.md`
+- `skills/3d-design/openscad-bosl2__swh/references/bosl2-rounding.md`
+- `skills/3d-design/openscad-bosl2__swh/references/bosl2-shapes.md`
+- `skills/3d-design/openscad-bosl2__swh/references/bosl2-transforms.md`
+- `skills/3d-design/openscad-bosl2__swh/references/bosl2-tutorials.md`
+- `skills/3d-design/openscad-bosl2__swh/references/customizer.md`
+- `skills/3d-design/openscad-bosl2__swh/references/printers.md`
+- `skills/3d-design/openscad-bosl2__swh/tools/openscad-check`
+- `skills/3d-design/openscad-bosl2__swh/tools/openscad-render`
+- `skills/3d-design/openscad-bosl2__swh/tools/openscad-show`
+- `skills/3d-design/openscad-bosl2__swh/tools/template-seed.scad`
+
+## Slicer output, caches and temporary copies that the scripts or Bambu Studio make again
+163 files, 911.8 MB
+
+- `3d-design/adhdme-patch/src/__pycache__/render.cpython-312.pyc`
+- `3d-design/adhdme-patch/src/__pycache__/render.raster-5.py312.1.nbc`
+- `3d-design/adhdme-patch/src/__pycache__/render.raster-5.py312.2.nbc`
+- `3d-design/adhdme-patch/src/__pycache__/render.raster-5.py312.nbi`
+- `3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca.3mf`
+- `3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca/plate_1.gcode`
+- `3d-design/adhdme-patch/v6_brand/promo_pack/proof/orca/orca/sliced.gcode.3mf`
+- `3d-design/adhdme-patch/v6_brand/src/__pycache__/brand.cpython-312.pyc`
+- `3d-design/adhdme-patch/v6_brand/src/__pycache__/family.cpython-312.pyc`
+- `3d-design/adhdme-patch/v6_brand/src/__pycache__/geom.cpython-312.pyc`
+- `3d-design/adhdme-patch/v6_brand/src/__pycache__/pack.cpython-312.pyc`
+- `3d-design/adhdme-patch/v6_brand/src/__pycache__/pictures.cpython-312.pyc`
+- `3d-design/adhdme-patch/v6_brand/src/__pycache__/raster.cpython-312.pyc`
+- `3d-design/aeroponic-tower/src/__pycache__/assemblies.cpython-313.pyc`
+- `3d-design/aeroponic-tower/src/__pycache__/cad.cpython-313.pyc`
+- `3d-design/aeroponic-tower/src/__pycache__/pipe.cpython-313.pyc`
+- `3d-design/aeroponic-tower/src/__pycache__/write3mf.cpython-313.pyc`
+- `3d-design/aeroponic-tower/src/tests/__pycache__/water.cpython-313.pyc`
+- `3d-design/airpods-max-stealth/src/__pycache__/build.cpython-312.pyc`
+- `3d-design/airpods-max-stealth/v3_sleek/src/__pycache__/build_v3.cpython-312.pyc`
+- `3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca.3mf`
+- `3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca/plate_1.gcode`
+- `3d-design/airpods-max-stealth/v5_strap_fit_set/proof/orca/orca/sliced.gcode.3mf`
+- `3d-design/bathroom-station/dune/proof/orca/orca.3mf`
+- `3d-design/bathroom-station/dune/proof/orca/orca/plate_1.gcode`
+- `3d-design/bathroom-station/dune/proof/orca/orca/plate_2.gcode`
+- `3d-design/bathroom-station/dune/proof/orca/orca/sliced.gcode.3mf`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/bath.cpython-312.pyc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/shapes.cpython-312.pyc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/shapes.cpython-313.pyc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/things.cpython-312.pyc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.dih-26.py312.1.nbc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.dih-26.py312.nbi`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.nrm-125.py312.1.nbc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.nrm-125.py312.nbi`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.push-40.py312.1.nbc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.push-40.py312.nbi`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.rest-30.py312.1.nbc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.rest-30.py312.nbi`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.run-46.py312.1.nbc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.run-46.py312.nbi`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.vol-35.py312.1.nbc`
+- `3d-design/bathroom-station/earlier/v4_slots_and_winder/src/__pycache__/tube_sim.vol-35.py312.nbi`
+- `3d-design/bathroom-station/src/__pycache__/bath.cpython-312.pyc`
+- `3d-design/bathroom-station/src/__pycache__/shapes.cpython-312.pyc`
+- `3d-design/bathroom-station/src/__pycache__/shapes.cpython-313.pyc`
+- `3d-design/bathroom-station/src/__pycache__/things.cpython-312.pyc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.dih-26.py312.1.nbc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.dih-26.py312.nbi`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.nrm-125.py312.1.nbc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.nrm-125.py312.nbi`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.push-40.py312.1.nbc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.push-40.py312.nbi`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.rest-30.py312.1.nbc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.rest-30.py312.nbi`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.run-46.py312.1.nbc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.run-46.py312.nbi`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.vol-35.py312.1.nbc`
+- `3d-design/bathroom-station/src/__pycache__/tube_sim.vol-35.py312.nbi`
+- `3d-design/jet-rain-planter/tests/slice/canopy_cap.gcode`
+- `3d-design/jet-rain-planter/tests/slice/jet.gcode`
+- `3d-design/jet-rain-planter/tests/slice/kit_A_pins_male.gcode`
+- `3d-design/jet-rain-planter/tests/slice/kit_B_sockets_0p15_0p20_0p25.gcode`
+- `3d-design/jet-rain-planter/tests/slice/kit_C_drip_section.gcode`
+- `3d-design/jet-rain-planter/tests/slice/planter_body.gcode`
+- `3d-design/jet-rain-planter/tests/slice/tray.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/canopy_cap.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/jet.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/kit_A.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/kit_B.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/kit_C.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/planter_body.gcode`
+- `3d-design/jet-rain-planter/tests/slice_a2l/tray.gcode`
+- `3d-design/shower-station/checks/holder_route/proof/orca/orca.3mf`
+- `3d-design/shower-station/checks/holder_route/proof/orca/orca/plate_1.gcode`
+- `3d-design/shower-station/checks/holder_route/proof/orca/orca/plate_2.gcode`
+- `3d-design/shower-station/checks/holder_route/proof/orca/orca/sliced.gcode.3mf`
+- `3d-design/shower-station/earlier/first_shape_dec28_replaced/checklist_holder/proof/orca/orca.3mf`
+- `3d-design/shower-station/earlier/first_shape_dec28_replaced/checklist_water/proof/orca/orca.3mf`
+- `3d-design/shower-station/earlier/ribbed_ledge_dec29_replaced/checks/holder_route/proof/orca/orca.3mf`
+- `3d-design/shower-station/earlier/ribbed_ledge_dec29_replaced/checks/holder_route/proof/orca/orca/plate_1.gcode`
+- `3d-design/shower-station/earlier/ribbed_ledge_dec29_replaced/checks/holder_route/proof/orca/orca/plate_2.gcode`
+- `3d-design/shower-station/earlier/ribbed_ledge_dec29_replaced/checks/holder_route/proof/orca/orca/sliced.gcode.3mf`
+- `3d-design/skincare-station/earlier/two_row_lockbar/proof/orca/orca.3mf`
+- `3d-design/skincare-station/earlier/two_row_lockbar/proof/orca/orca/plate_1.gcode`
+- `3d-design/skincare-station/earlier/two_row_lockbar/proof/orca/orca/plate_2.gcode`
+- `3d-design/skincare-station/earlier/two_row_lockbar/proof/orca/orca/sliced.gcode.3mf`
+- `3d-design/skincare-station/proof/orca/orca.3mf`
+- `3d-design/skincare-station/proof/orca/orca/plate_1.gcode`
+- `3d-design/skincare-station/proof/orca/orca/sliced.gcode.3mf`
+- `skills/3d-design/_check/__pycache__/a2l_project.cpython-312.pyc`
+- `skills/3d-design/_check/__pycache__/bambu_flush.cpython-312.pyc`
+- `skills/3d-design/_check/__pycache__/bbl_profile.cpython-312.pyc`
+- `skills/3d-design/_tools/__pycache__/overhang_scan.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/__pycache__/common.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/__pycache__/common.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/__pycache__/__init__.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/__pycache__/__init__.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/__pycache__/_json.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/__pycache__/_json.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/__pycache__/hardware.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/__pycache__/hardware.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/__init__.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/__init__.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/_backend.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/_backend.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/checks.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/checks.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/load.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/load.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/orient.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/orient.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/profiles.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/profiles.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/rays.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/rays.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/repair.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/repair.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/report.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/report.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/result.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/result.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/score.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/score.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/thickness.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/thickness.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/topology.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/topology.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/units.cpython-312.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/scripts/bambu_studio_ai/mesh/__pycache__/units.cpython-313.pyc`
+- `skills/3d-design/bambu-studio-ai__heyixuan2/tests/fixtures/slicing/plate_1_header.gcode`
+- `skills/3d-design/blender-skills__EL4CTEO/blender-asset-qa/scripts/__pycache__/_bpyx.cpython-313.pyc`
+- `skills/3d-design/print3d-blender-x2d__mfranzon/src/print3d.egg-info/PKG-INFO`
+- `skills/3d-design/print3d-blender-x2d__mfranzon/src/print3d.egg-info/SOURCES.txt`
+- `skills/3d-design/print3d-blender-x2d__mfranzon/src/print3d.egg-info/dependency_links.txt`
+- `skills/3d-design/print3d-blender-x2d__mfranzon/src/print3d.egg-info/entry_points.txt`
+- `skills/3d-design/print3d-blender-x2d__mfranzon/src/print3d.egg-info/requires.txt`
+- `skills/3d-design/print3d-blender-x2d__mfranzon/src/print3d.egg-info/top_level.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit-0.2.1.dist-info/METADATA`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit-0.2.1.dist-info/WHEEL`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit-0.2.1.dist-info/entry_points.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit-0.2.1.dist-info/licenses/LICENSE`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit-0.2.1.dist-info/top_level.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit/render.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/bdist.linux-x86_64/wheel/print3d_kit/validate.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/__init__.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/cli.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/export.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/mesh.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/parts/__init__.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/parts/brackets.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/parts/enclosures.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/parts/fasteners.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/place.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/printers.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/render.py`
+- `skills/3d-design/print3d-kit__skurzynowski/build/lib/print3d_kit/validate.py`
+- `skills/3d-design/print3d-kit__skurzynowski/src/print3d_kit.egg-info/PKG-INFO`
+- `skills/3d-design/print3d-kit__skurzynowski/src/print3d_kit.egg-info/SOURCES.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/src/print3d_kit.egg-info/dependency_links.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/src/print3d_kit.egg-info/entry_points.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/src/print3d_kit.egg-info/requires.txt`
+- `skills/3d-design/print3d-kit__skurzynowski/src/print3d_kit.egg-info/top_level.txt`
+
+## Stored compressed
+Three working files of the statue, kept as `.xz`:
+
+- `3d-design/mary-and-jesus/src/final.pkl.xz`
+- `3d-design/mary-and-jesus/src/ict.npz.xz`
+- `3d-design/mary-and-jesus/src/pieces.pkl.xz`

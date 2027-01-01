@@ -1,0 +1,178 @@
+{
+ "printer": "Bambu Lab A2L Combo (Bambu Studio profile: 0.4 nozzle, 330 x 320 x 325 mm)",
+ "bed": {
+  "size": [
+   330,
+   320
+  ],
+  "height": 325,
+  "excluded_areas": "none in the A2L profile",
+  "prime_tower": "35 mm wide, only when colours change by layer",
+  "by_object_limits": "objects printed first must stay under 25 mm (gantry rod) and 73 mm from the next object (toolhead radius)"
+ },
+ "flush_mm3": {
+  "stone->blue": 209,
+  "stone->charcoal": 152,
+  "blue->stone": 322,
+  "blue->charcoal": 205,
+  "charcoal->stone": 492,
+  "charcoal->blue": 460
+ },
+ "swap_seconds": {
+  "stone->blue": 52,
+  "stone->charcoal": 45,
+  "blue->stone": 52,
+  "blue->charcoal": 52,
+  "charcoal->stone": 60,
+  "charcoal->blue": 60
+ },
+ "parts": {
+  "planter_body": {
+   "grams": 283.74,
+   "time": "6h 38m 29s",
+   "seconds": 23909,
+   "layers": 1205,
+   "empty_layers": 0,
+   "warnings": []
+  },
+  "tray": {
+   "grams": 46.48,
+   "time": "1h 5m 51s",
+   "seconds": 3951,
+   "layers": 60,
+   "empty_layers": 0,
+   "warnings": []
+  },
+  "jet": {
+   "grams": 64.72,
+   "time": "1h 41m 58s",
+   "seconds": 6118,
+   "layers": 105,
+   "empty_layers": 0,
+   "warnings": []
+  },
+  "canopy_cap": {
+   "grams": 1.8,
+   "time": "4m 39s",
+   "seconds": 279,
+   "layers": 31,
+   "empty_layers": 0,
+   "warnings": []
+  },
+  "kit_A": {
+   "grams": 8.36,
+   "time": "15m 50s",
+   "seconds": 950,
+   "layers": 90,
+   "empty_layers": 0,
+   "warnings": []
+  },
+  "kit_B": {
+   "grams": 16.99,
+   "time": "38m 48s",
+   "seconds": 2328,
+   "layers": 40,
+   "empty_layers": 0,
+   "warnings": []
+  },
+  "kit_C": {
+   "grams": 34.85,
+   "time": "1h 19m 54s",
+   "seconds": 4794,
+   "layers": 320,
+   "empty_layers": 0,
+   "warnings": []
+  }
+ },
+ "plates": {
+  "Plate 1: planter + tray, stone, one colour (recommended)": {
+   "plan": "one colour",
+   "swaps": 0,
+   "print_g": 330.2,
+   "purge_g": 0.0,
+   "total_g": 330.2,
+   "time": "7 h 44 min",
+   "swap_time": "0 h 00 min",
+   "seconds": 27860
+  },
+  "Plate 1 alt: planter with blue droplet inlays (two colours, X2D style)": {
+   "plan": "two colours by layer",
+   "swaps": 558,
+   "print_g": 330.2,
+   "purge_g": 219.6,
+   "total_g": 549.8,
+   "time": "15 h 52 min",
+   "swap_time": "8 h 08 min",
+   "seconds": 57155
+  },
+  "Plate 2: jet charcoal + canopy blue, print by object (recommended)": {
+   "plan": "two colours, by object",
+   "swaps": 1,
+   "print_g": 66.5,
+   "purge_g": 0.3,
+   "total_g": 66.8,
+   "time": "1 h 47 min",
+   "swap_time": "0 h 00 min",
+   "seconds": 6450
+  },
+  "Plate 2 alt: same, printed by layer (Bambu default)": {
+   "plan": "two colours by layer",
+   "swaps": 62,
+   "print_g": 66.5,
+   "purge_g": 29.7,
+   "total_g": 96.3,
+   "time": "2 h 44 min",
+   "swap_time": "0 h 58 min",
+   "seconds": 9884
+  },
+  "Plate 2 alt: jet and canopy both charcoal": {
+   "plan": "one colour",
+   "swaps": 0,
+   "print_g": 66.5,
+   "purge_g": 0.0,
+   "total_g": 66.5,
+   "time": "1 h 46 min",
+   "swap_time": "0 h 00 min",
+   "seconds": 6397
+  },
+  "Test kit, one colour": {
+   "plan": "one colour",
+   "swaps": 0,
+   "print_g": 60.2,
+   "purge_g": 0.0,
+   "total_g": 60.2,
+   "time": "2 h 14 min",
+   "swap_time": "0 h 00 min",
+   "seconds": 8072
+  }
+ },
+ "totals": {
+  "recommended": {
+   "time": "9 h 31 min",
+   "grams": 397.0,
+   "purge_g": 0.3,
+   "swaps": 1
+  },
+  "all_one_colour": {
+   "time": "9 h 30 min",
+   "grams": 396.7
+  },
+  "x2d_style_all_colour_on_A2L": {
+   "time": "18 h 37 min",
+   "grams": 646.1
+  }
+ },
+ "inlay_layers": 279,
+ "canopy_layers": 31,
+ "moving_bed": {
+  "planter_mass_g": 284,
+  "com_height_mm": 86.5,
+  "footprint_mm2": 12568,
+  "inertial_tip_moment_Nm": 0.196,
+  "gravity_restoring_Nm": 0.141,
+  "edge_peel_force_needed_N": 0.55,
+  "stream_sway_at_8m_s2_mm": 0.0018,
+  "note": "The planter base is 12,500 mm2 of PETG on textured PEI; its adhesion is far above the 0.6 N edge load, so no risk. The stream sways far less than a layer. Kit C (small footprint, 64 mm tall) gets a 6 mm brim."
+ },
+ "caveat": "Times are PrusaSlicer 2.7 estimates with Bambu A2L/PETG HF values; purge and swap time follow Bambu Studio formulas. Bambu Studio will differ somewhat."
+}

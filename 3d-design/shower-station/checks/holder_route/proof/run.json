@@ -1,0 +1,124 @@
+{
+ "name": "Shower ledge",
+ "route": "holder",
+ "files": {
+  "mat": "PETG",
+  "matl": "petg",
+  "check": "",
+  "why": "",
+  "ncol": "4",
+  "stl": "/mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl",
+  "step": "/mnt/project-files/3d-design/shower-station/stl/ledge/left_as_printed.stl",
+  "plate": "/mnt/project-files/3d-design/shower-station/print_files/Shower_station_smooth_A2L.3mf",
+  "fixed": "/mnt/project-files/3d-design/shower-station/stl/ledge/right.stl",
+  "moving": "/mnt/project-files/3d-design/shower-station/stl/ledge/post.stl",
+  "way": "0,0,1"
+ },
+ "steps": {
+  "dfm": {
+   "result": "fail",
+   "note": "Claude: its errors are the 0.46 mm feet of the snap-out props, thin on purpose. A real slice is on the fit test",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "check-cad": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/check-cad/output.txt",
+   "at": "2026-12-28 15:04",
+   "inputs": {
+    "stl": "7d1fc3dc7b01"
+   }
+  },
+  "analyze": {
+   "result": "fail",
+   "note": "Claude: 7 of 10, it asks for supports under the propped seat walls and the 12 mm glue channels",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "orca": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/orca/output.txt",
+   "at": "2026-12-28 15:05",
+   "inputs": {
+    "plate": "ba9726cfd8f8"
+   }
+  },
+  "one-file": {
+   "result": "pass",
+   "note": "",
+   "proof": "proof/one-file/output.txt",
+   "at": "2026-12-28 15:05",
+   "inputs": {
+    "plate": "ba9726cfd8f8"
+   }
+  },
+  "brief": {
+   "result": "pass",
+   "note": "Claude: printer, use and load, size, form, colours, filament and reference are in README.md",
+   "proof": "../../README.md",
+   "at": "2026-12-28 15:07"
+  },
+  "find": {
+   "result": "pass",
+   "note": "Claude: compared shop shower shelves and the pen holder Stefan sent, and drew own shapes",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "picture": {
+   "result": "pass",
+   "note": "Stefan: asked for this shape without ribs on Dec 29, for cleaning",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "look": {
+   "result": "pass",
+   "note": "Claude, by eye: one plain front, names level and centred, rims even. Creases, notch and screw holes found in close-ups are gone",
+   "proof": "../../flow/pictures/Shower_ledge_smooth_front.png",
+   "at": "2026-12-28 15:07"
+  },
+  "fit": {
+   "result": "pass",
+   "note": "Claude: flow/src/lcheck.py lifts every bottle and scrubber in and out, all clear, checks/fit.txt",
+   "proof": "../fit.txt",
+   "at": "2026-12-28 15:07"
+  },
+  "check-design": {
+   "result": "fail",
+   "note": "Claude: one failed line on each plate, a wide flat ceiling. It does not count the snap-out props. A real slice is on the fit test",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "cad": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP, p3d or Blender file for it to read",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "b123d-modeling": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP, p3d or Blender file for it to read",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "p3d": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP, p3d or Blender file for it to read",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "interference": {
+   "result": "skipped",
+   "note": "the shape is a mesh drawn as a distance field, so there is no STEP, p3d or Blender file for it to read",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  },
+  "trace": {
+   "result": "skipped",
+   "note": "no photo of the bottles on a mat, so the sizes come from product pages",
+   "proof": "",
+   "at": "2026-12-28 15:07"
+  }
+ }
+}

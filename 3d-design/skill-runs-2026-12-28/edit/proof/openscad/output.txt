@@ -1,0 +1,103 @@
+$ python /mnt/project-files/skills/3d-design/openscad__andreahaku/scripts/openscad-profile-extract.py strap.stl --output /root/work/sr/edit/proof/openscad/profile.scad --json /root/work/sr/edit/proof/openscad/profile.json && openscad --export-format binstl -o /root/work/sr/edit/proof/openscad/rebuilt.stl /root/work/sr/edit/proof/openscad/profile.scad && bash /mnt/project-files/skills/3d-design/openscad__andreahaku/scripts/openscad-stl-compare.sh strap.stl /root/work/sr/edit/proof/openscad/rebuilt.stl /root/work/sr/edit/proof/openscad/compare
+
+Loading: strap.stl
+Mesh: 108 verts, 212 faces, vol=1579.1mm³
+Bounds: [-43.   -1.4   0. ] to [43. 14. 10.]
+Dimensions: 86.000 x 15.400 x 10.000 mm
+
+Detecting extrusion axis (64 slices per axis)...
+  Axis X: stability=0.0000, extent=10.0mm, non-empty=64/64
+  Axis Y: stability=0.7963, extent=15.4mm, non-empty=64/64
+  Axis Z: stability=0.1679, extent=86.0mm, non-empty=64/64
+
+Best extrusion axis: X (stability=0.0000, extent=10.0mm)
+Extracting dominant profile...
+Profile: 24 points, 0 holes, area=157.8mm²
+Analyzing feature variations along extrusion axis...
+Found 0 slices with different features
+
+OpenSCAD saved to: /root/work/sr/edit/proof/openscad/profile.scad
+Analysis saved to: /root/work/sr/edit/proof/openscad/profile.json
+=== STL Mesh Comparison ===
+A (original):       /root/work/sr/edit/strap.stl
+B (reconstruction): /root/work/sr/edit/proof/openscad/rebuilt.stl
+Output:             /root/work/sr/edit/proof/openscad/compare
+
+--- Dimensional Comparison ---
+                  Original         Reconstruction   Delta
+Triangles:             212               92
+X dimension:       86.0000 mm        86.0000 mm     0.0000 mm
+Y dimension:       15.4000 mm        15.4000 mm     0.0000 mm
+  Center offset: 6.3000 mm
+Z dimension:       10.0000 mm        10.0000 mm     0.0000 mm
+Total dim delta:                                     0.0000 mm
+
+--- Boolean Difference Renders ---
+  Rendering A-B (in original, missing from reconstruction)...
+Geometries in cache: 2
+Geometry cache size in bytes: 22192
+CGAL Polyhedrons in cache: 1
+CGAL cache size in bytes: 103728
+Total rendering time: 0:00:00.060
+   Top level object is a 3D object:
+   Simple:        yes
+   Vertices:       76
+   Halfedges:     228
+   Edges:         114
+   Halffacets:     88
+   Facets:         44
+   Volumes:         4
+  Rendering B-A (in reconstruction, not in original)...
+Geometries in cache: 2
+Geometry cache size in bytes: 22192
+CGAL Polyhedrons in cache: 1
+CGAL cache size in bytes: 92976
+Total rendering time: 0:00:00.062
+   Top level object is a 3D object:
+   Simple:        yes
+   Vertices:       68
+   Halfedges:     204
+   Edges:         102
+   Halffacets:     80
+   Facets:         40
+   Volumes:         4
+  Rendering overlay...
+Compiling design (CSG Products normalization)...
+Normalized CSG tree has 1 elements
+Compiling background (1 CSG Trees)...
+Geometries in cache: 2
+Geometry cache size in bytes: 22192
+CGAL Polyhedrons in cache: 0
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.048
+
+--- Difference Volume Analysis ---
+Original volume:            1579.06 mm³
+Reconstruction volume:      1577.92 mm³
+Volume delta:                  1.15 mm³ (0.07%)
+
+A-B (missing from recon):    1389.46 mm³ (140 triangles)
+B-A (extra in recon):        1388.32 mm³ (124 triangles)
+
+Total error volume:          2777.78 mm³
+Geometric accuracy:           -75.91%
+
+Result: Needs significant refinement
+
+--- Output Files ---
+-rw-r--r-- 1 root root  7996 Dec 28 05:47 /root/work/sr/edit/proof/openscad/compare/diff-A-minus-B.png
+-rw-r--r-- 1 root root  8204 Dec 28 05:47 /root/work/sr/edit/proof/openscad/compare/diff-B-minus-A.png
+-rw-r--r-- 1 root root 22617 Dec 28 05:47 /root/work/sr/edit/proof/openscad/compare/overlay.png
+
+View difference images to see WHERE the models differ.
+  diff-A-minus-B.png = geometry in original but MISSING from reconstruction
+  diff-B-minus-A.png = EXTRA geometry in reconstruction not in original
+Geometries in cache: 3
+Geometry cache size in bytes: 14016
+CGAL Polyhedrons in cache: 0
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.000
+   Top level object is a 3D object:
+   Facets:         92
+
+[exit 0, 2 s]
