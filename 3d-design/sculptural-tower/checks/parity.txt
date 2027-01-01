@@ -1,0 +1,52 @@
+PASS  20 W flow  823.53  824
+PASS  40 W flow  1247.53  1248
+PASS  40 W lifting  2.63  2.63
+PASS  20 W heat  17.66  17.7
+PASS  Moray flow  940.92  941
+PASS  start depth  6.12  6.1
+PASS  48 holes need  649.92  650
+PASS  48 holes spill  1532.34  1532
+PASS  36 holes need  487.44  487
+PASS  36 holes spill  1149.26  1149
+PASS  24 holes need  324.96  325
+PASS  24 holes spill  766.17  766
+PASS  12 holes need  162.48  162
+PASS  12 holes spill  383.09  383
+PASS  light 16, water 23 C day 7  13.17  13
+PASS  light 16, water 23 C day 14  44.23  44
+PASS  light 16, water 23 C day 21  102.42  102
+PASS  light 16, water 23 C day 28  151.28  151
+PASS  light 16, water 23 C day 35  172.24  172
+PASS  light 16, water 30 C day 7  12.16  12
+PASS  light 16, water 30 C day 14  38.77  39
+PASS  light 16, water 30 C day 21  91.17  91
+PASS  light 16, water 30 C day 28  142.22  142
+PASS  light 16, water 30 C day 35  168.14  168
+PASS  light 8, water 23 C day 7  9.10  9
+PASS  light 8, water 23 C day 14  23.23  23
+PASS  light 8, water 23 C day 21  52.49  52
+PASS  light 8, water 23 C day 28  95.50  95
+PASS  light 8, water 23 C day 35  135.74  136
+PASS  light 4, water 23 C day 7  6.93  7
+PASS  light 4, water 23 C day 14  13.93  14
+PASS  light 4, water 23 C day 21  26.89  27
+PASS  light 4, water 23 C day 28  48.35  48
+PASS  light 4, water 23 C day 35  77.93  78
+PASS  dry 5 g head, 22 C air  417.94  418
+PASS  dry 5 g head, 28 C air  247.30  247
+PASS  dry 5 g head, 35 C air  167.51  168
+PASS  dry 40 g head, 22 C air  97.06  97
+PASS  dry 40 g head, 28 C air  57.43  57
+PASS  dry 40 g head, 35 C air  38.90  39
+PASS  dry 150 g head, 22 C air  239.12  239
+PASS  dry 150 g head, 28 C air  141.49  141
+PASS  dry 150 g head, 35 C air  95.84  96
+PASS  peak 40 W always  34.75  34.8
+PASS  peak 20 W 15/45  29.11  29.1
+PASS  tips leafy nearly_empty  24.39  24.4
+PASS  tips heavy nearly_empty  21.11  21.1
+PASS  tips leafy at_low_line  32.06  32.1
+PASS  tips heavy at_low_line  26.77  26.8
+PASS  tips leafy full  34.97  35
+PASS  tips heavy full  29.64  29.6
+51 of 51 match

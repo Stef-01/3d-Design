@@ -1,0 +1,128 @@
+{
+ "Reefe RP2400LV (original), maker table": {
+  "at_top": 1248,
+  "per_plant": 104,
+  "shower_mm": 22.5,
+  "overflows": false,
+  "if_20pc_weak": 1091,
+  "watts": 40,
+  "continuous_warmup_C": 6.5
+ },
+ "Reefe RP2400 240V, maker table": {
+  "at_top": 1248,
+  "per_plant": 104,
+  "shower_mm": 22.5,
+  "overflows": false,
+  "if_20pc_weak": 1091,
+  "watts": 40,
+  "continuous_warmup_C": 6.5
+ },
+ "Reefe RP1500 240V, maker table": {
+  "at_top": 824,
+  "per_plant": 69,
+  "shower_mm": 9.8,
+  "overflows": false,
+  "if_20pc_weak": 715,
+  "watts": 20,
+  "continuous_warmup_C": 3.2
+ },
+ "Aquapro AP3000, line": {
+  "at_top": 1220,
+  "per_plant": 102,
+  "shower_mm": 21.6,
+  "overflows": false,
+  "if_20pc_weak": 1063,
+  "watts": 60,
+  "continuous_warmup_C": 9.8
+ },
+ "Sicce 2.0, lab": {
+  "at_top": 937,
+  "per_plant": 78,
+  "shower_mm": 12.7,
+  "overflows": false,
+  "if_20pc_weak": 807,
+  "watts": 32,
+  "continuous_warmup_C": 5.2
+ },
+ "Sicce 2.5, lab": {
+  "at_top": 1101,
+  "per_plant": 92,
+  "shower_mm": 17.6,
+  "overflows": false,
+  "if_20pc_weak": 956,
+  "watts": 40,
+  "continuous_warmup_C": 6.5
+ },
+ "Sicce 3.0, lab": {
+  "at_top": 1296,
+  "per_plant": 108,
+  "shower_mm": 24.3,
+  "overflows": false,
+  "if_20pc_weak": 1134,
+  "watts": 45,
+  "continuous_warmup_C": 7.3
+ },
+ "Moray 2300, line": {
+  "at_top": 941,
+  "per_plant": 78,
+  "shower_mm": 12.8,
+  "overflows": false,
+  "if_20pc_weak": 795,
+  "watts": 30,
+  "continuous_warmup_C": 4.9
+ },
+ "Moray 3600, line": {
+  "at_top": 1501,
+  "per_plant": 125,
+  "shower_mm": 32.6,
+  "overflows": false,
+  "if_20pc_weak": 1324,
+  "watts": 79,
+  "continuous_warmup_C": 12.8
+ },
+ "PPH 3000, line": {
+  "at_top": 1434,
+  "per_plant": 120,
+  "shower_mm": 29.8,
+  "overflows": false,
+  "if_20pc_weak": 1277,
+  "watts": 50,
+  "continuous_warmup_C": 8.1
+ },
+ "Jebao DCP-3500, line": {
+  "at_top": 1508,
+  "per_plant": 126,
+  "shower_mm": 32.9,
+  "overflows": false,
+  "if_20pc_weak": 1334,
+  "watts": 28,
+  "continuous_warmup_C": 4.5
+ },
+ "PondMAX PVL2200, line": {
+  "at_top": 1007,
+  "per_plant": 84,
+  "shower_mm": 14.7,
+  "overflows": false,
+  "if_20pc_weak": 867,
+  "watts": 36,
+  "continuous_warmup_C": 5.9
+ },
+ "RP2400 as if only a line": {
+  "at_top": 1017,
+  "per_plant": 85,
+  "shower_mm": 15.0,
+  "overflows": false,
+  "if_20pc_weak": 872,
+  "watts": 40,
+  "continuous_warmup_C": 6.5
+ },
+ "RP1500 as if only a line": {
+  "at_top": 710,
+  "per_plant": 59,
+  "shower_mm": 7.3,
+  "overflows": false,
+  "if_20pc_weak": 591,
+  "watts": 20,
+  "continuous_warmup_C": 3.2
+ }
+}

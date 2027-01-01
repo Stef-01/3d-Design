@@ -1,0 +1,10 @@
+2_tank_lid_hatch_shower.3mf: 6 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 319 x 308 x 37 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 3 parts, 19,658 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 25 N along z: weakest 34 mm in, 0.1 MPa, 99.0x margin
+PASS    5. Stays up on the moving bed: 37 mm tall on a 155 mm base, bed slows to 6.8 m/s2 up there, 372 g
+PASS    6. Colour, time and waste: 10 h 15 min, 372 g, 185 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+(85 s, report in chk/2_tank_lid_hatch_shower)

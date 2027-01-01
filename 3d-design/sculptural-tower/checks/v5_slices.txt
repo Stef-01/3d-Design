@@ -1,0 +1,9 @@
+plate 2: 19.79 h  1172 g  | Inner wall 356  Outer wall 345  Internal solid infill 252  Sparse infill 80  Travel 62  Bottom surface 35  Top surface 35  Bridge 19  Custom 7  Brim 4 min | 
+plate 1: 4.18 h  161 g  | Outer wall 79  Inner wall 46  Sparse infill 37  Travel 30  Internal solid infill 27  Bridge 10  Top surface 9  Custom 7  Bottom surface 7  Brim 6 min | 
+plate 3: 7.66 h  402 g  | Inner wall 95  Internal solid infill 95  Bridge 64  Outer wall 60  Sparse infill 41  Top surface 36  Bottom surface 36  Travel 27  Custom 7  Brim 4 min | 
+plate 4: 10.60 h  345 g  | Outer wall 244  Inner wall 177  Travel 82  Sparse infill 81  Internal solid infill 32  Bridge 11  Custom 7  Top surface 5  Brim 2  Bottom surface 1 min | 
+plate 9: 8.85 h  244 g  | Outer wall 240  Travel 111  Internal solid infill 82  Top surface 29  Bridge 23  Sparse infill 21  Bottom surface 18  Custom 7  Brim 4  Gap infill 1 min | 
+plate 8: 12.13 h  423 g  | Outer wall 288  Inner wall 254  Travel 55  Internal solid infill 45  Sparse infill 42  Bridge 21  Bottom surface 12  Top surface 8  Custom 7  Brim 3 min | 
+plate 5: 10.60 h  345 g  | Outer wall 244  Inner wall 177  Travel 82  Sparse infill 81  Internal solid infill 32  Bridge 11  Custom 7  Top surface 5  Brim 2  Bottom surface 1 min | 
+plate 6: 10.59 h  345 g  | Outer wall 244  Inner wall 177  Travel 82  Sparse infill 81  Internal solid infill 32  Bridge 11  Custom 7  Top surface 5  Brim 2  Bottom surface 1 min | 
+plate 7: 10.61 h  345 g  | Outer wall 244  Inner wall 177  Travel 82  Sparse infill 81  Internal solid infill 33  Bridge 11  Custom 7  Top surface 5  Brim 2  Bottom surface 1 min | 

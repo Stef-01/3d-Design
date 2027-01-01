@@ -1,0 +1,99 @@
+pass gap across Sydney clocks going forward 
+pass gap across clocks going back 
+pass leap day 
+pass new year 
+pass local date late evening 
+pass local date just after midnight 
+pass lettuce from seed: goes into the tower once, on day 14 
+pass lettuce from seed: never more than 5 jobs besides looking 
+pass lettuce from seed: water tested at least every 3 days 
+pass lettuce from seed: harvest appears on day 42 
+pass lettuce from seed: weighed weekly 
+pass lettuce from seed: top ups keep pace with 22 L drunk 
+pass lettuce from seedling: goes into the tower once, on day 14 
+pass lettuce from seedling: never more than 5 jobs besides looking 
+pass lettuce from seedling: water tested at least every 3 days 
+pass lettuce from seedling: harvest appears on day 42 
+pass lettuce from seedling: weighed weekly 
+pass lettuce from seedling: top ups keep pace with 22 L drunk 
+pass spinach from seed: goes into the tower once, on day 14 
+pass spinach from seed: never more than 5 jobs besides looking 
+pass spinach from seed: water tested at least every 3 days 
+pass spinach from seed: harvest appears on day 43 
+pass spinach from seed: weighed weekly 
+pass spinach from seed: top ups keep pace with 14 L drunk 
+pass spinach from seedling: goes into the tower once, on day 14 
+pass spinach from seedling: never more than 5 jobs besides looking 
+pass spinach from seedling: water tested at least every 3 days 
+pass spinach from seedling: harvest appears on day 43 
+pass spinach from seedling: weighed weekly 
+pass spinach from seedling: top ups keep pace with 14 L drunk 
+pass cabbage from seed: goes into the tower once, on day 14 
+pass cabbage from seed: never more than 5 jobs besides looking 
+pass cabbage from seed: water tested at least every 3 days 
+pass cabbage from seed: harvest appears on day 53 
+pass cabbage from seed: weighed weekly 
+pass cabbage from seed: top ups keep pace with 37 L drunk 
+pass cabbage from seedling: goes into the tower once, on day 14 
+pass cabbage from seedling: never more than 5 jobs besides looking 
+pass cabbage from seedling: water tested at least every 3 days 
+pass cabbage from seedling: harvest appears on day 53 
+pass cabbage from seedling: weighed weekly 
+pass cabbage from seedling: top ups keep pace with 37 L drunk 
+pass kale from seed: goes into the tower once, on day 21 
+pass kale from seed: never more than 5 jobs besides looking 
+pass kale from seed: water tested at least every 3 days 
+pass kale from seed: harvest appears on day 48 
+pass kale from seed: weighed weekly 
+pass kale from seed: top ups keep pace with 31 L drunk 
+pass kale from seedling: goes into the tower once, on day 21 
+pass kale from seedling: never more than 5 jobs besides looking 
+pass kale from seedling: water tested at least every 3 days 
+pass kale from seedling: harvest appears on day 48 
+pass kale from seedling: weighed weekly 
+pass kale from seedling: top ups keep pace with 31 L drunk 
+pass basil from seed: goes into the tower once, on day 14 
+pass basil from seed: never more than 5 jobs besides looking 
+pass basil from seed: water tested at least every 3 days 
+pass basil from seed: harvest appears on day 42 
+pass basil from seed: weighed weekly 
+pass basil from seed: top ups keep pace with 11 L drunk 
+pass basil from seedling: goes into the tower once, on day 14 
+pass basil from seedling: never more than 5 jobs besides looking 
+pass basil from seedling: water tested at least every 3 days 
+pass basil from seedling: harvest appears on day 42 
+pass basil from seedling: weighed weekly 
+pass basil from seedling: top ups keep pace with 11 L drunk 
+pass strawberry from seed: goes into the tower once, on day 0 
+pass strawberry from seed: never more than 5 jobs besides looking 
+pass strawberry from seed: water tested at least every 3 days 
+pass strawberries: brushing starts with the flowers 
+pass strawberry from seed: top ups keep pace with 135 L drunk 
+pass 1.3 of the expected weight reads ahead 
+pass 1.1 of the expected weight reads ok 
+pass 0.85 of the expected weight reads ok 
+pass 0.7 of the expected weight reads watch 
+pass 0.3 of the expected weight reads behind 
+pass exactly on the line is ready on the simulated day 
+pass lighter plants are ready later 
+pass one zero weight does not break it 
+pass names warm water as the likely cause 
+pass a bad pH shows even without a weight 
+pass an old bad reading is dropped 
+pass a newer good reading replaces a bad one 
+pass says the simulation could be the one that is wrong 
+pass future start counts down 
+pass starting the diary late asks for no old jobs 
+pass a small plant is not told to harvest 
+pass far past the end still works 
+pass a ticked job stays listed so it can be unticked 
+pass a missed top up keeps asking 
+pass ph 5.8 is fine 
+pass ph 7 is flagged 
+pass ec 1.8 is fine 
+pass ec 2.4 is flagged 
+pass temp 21 is fine 
+pass temp 31 is flagged 
+pass temp 8 is flagged 
+pass the week ahead has only later days 
+98 of 98 pass

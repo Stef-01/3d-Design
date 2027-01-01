@@ -1,0 +1,10 @@
+7_optional_cap_for_ring_light.3mf: 6 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 302 x 182 x 50 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 4 parts, 15,144 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: look in the preview at: long bridging extrusions; bridges 16 mm at 46.0 mm up
+PASS    4. Strong at its weak point: 5 N along z: weakest 2 mm in, 1.0 MPa, 20.0x margin
+PASS    5. Stays up on the moving bed: 42 mm tall on a 28 mm base, bed slows to 6.7 m/s2 up there, 156 g
+PASS    6. Colour, time and waste: 3 h 52 min, 156 g, 250 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked [no picture: skipped]
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+(20 s, report in chk/7_optional_cap_for_ring_light)

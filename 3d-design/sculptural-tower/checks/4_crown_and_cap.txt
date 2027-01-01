@@ -1,0 +1,11 @@
+4_crown_and_cap.3mf: 7 pass, 0 fail, 2 not run
+PASS    1. Fits the A2L: 324 x 314 x 187 mm on 330 x 320 x 325
+PASS    2. Closed mesh: 3 parts, 614,998 faces, closed, no parts overlapping
+PASS    3. Walls and overhangs: no supports needed
+PASS    4. Strong at its weak point: 10 N along z: weakest 31 mm in, 0.3 MPa, 69.5x margin (assumed knock at the top: give the real load with --load)
+PASS    5. Stays up on the moving bed: 187 mm tall on a 160 mm base, bed slows to 2.2 m/s2 up there, 423 g
+PASS    6. Colour, time and waste: 12 h 15 min, 423 g, 668 layers
+NOT RUN 7. Looks right (person): open look.png, judge it, then rerun with --looked
+NOT RUN 8. Test piece printed (person): make a small piece of the riskiest joint, clip or letter and pass it with --test-piece
+PASS    9. Saved for the A2L: Bambu Lab A2L 0.4 nozzle, 0.20mm Standard @BBL A2L, Bambu PETG HF @BBL A2L
+(427 s, report in chk/v5_4_crown_and_cap)
